@@ -14,7 +14,7 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 16 |
+| Wiki URLs with documented retrieval attempt | 17 |
 | Wiki pages individually recovered | 0 |
 | Project/culture register entries | 88 |
 | Project dossiers initiated / complete | 26 / 0 |
@@ -146,3 +146,6 @@ Read controlling plans, source/requirements registers, status, doctrine, prior c
 
 ## Palette release gate — 2026-12-04
 Prior source aafe0b0d9792fd5cc1af8f6cd52a24011510e503 verification and Pages runs 47396375513/47396375508 completed successfully. Added check_palette.py to both verification and Pages workflows (724a4f7, 5aa15b3). Earlier independent calculations passed 20 selected source pairs; committed Python execution and new workflow results pending. No CSS, UI or archive changes; counts remain 249/249 texts, 88 entries, 26 incomplete dossiers, 16/80 wiki attempts. Next verify gate logs, then rendered accessibility and closure dossier research. No full accessibility claim.
+
+## Post-census dossier closure audit — 2026-12-04
+Parent d278002770fa41059eba85dd8123fe171fd7d1ea. Refetched pinned S001; all 249 canonical identifiers/dates/HTML lengths matched. Reexamined relevant closing passages, including full available 242/248 text. Added source-grounded closing evidence to P007/P010/P013/P016/P019/P020/P021 and voices, distinguishing reported challenge, funding and delivery outcomes from verified artifacts; no dossier counted complete. The singular Sports_Racer exact wiki URL and public Wayback listing were inaccessible (17/80 attempted, zero recovered; 63 untouched). S068 and negative targeted Tanga result recorded. All 80 exact URLs remain unique. 249 written reviews, 88 entries, 26 initiated/zero complete dossiers; no new video or manuscript verification. Automated palette gate run 47397745706 still in progress when checked; new archive publication and structural CI pending. Prototype unchanged. Next: annotate 15 early records for source fidelity, batch remaining wiki investigations, deepen dossiers and synthesize historical principles; independently verify latest palette and Pages runs. No member processing or outreach.
