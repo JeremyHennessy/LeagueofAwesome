@@ -4,6 +4,8 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 
 **Recover the history. Reconnect willing participants. Make worthwhile things together.**
 
+The original show is our source of character and principles, not a list of projects to repeat. [Modern League doctrine](docs/MODERN_LEAGUE.md) sets the contemporary direction, retaining and evolving core traditions such as Power Moves while proposing original missions.
+
 ## The archive
 - [Episode index](archive/episodes.json): 249 dated source records, 57 individually reviewed available texts (56 transcript-like, 1 script-like), 0 videos independently reviewed.
 - [Projects and culture](archive/projects.md): 28 entries; six in-progress project dossiers; further discovery required.

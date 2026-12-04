@@ -1,10 +1,14 @@
 # League of Awesome — master mandate and execution plan
-Version 1.0 | 2026-12-04 | Planning checkpoint based on 7dc0c9d60808a97464024b29917d3fb2e4abbbea
+Version 1.1 | 2026-12-04 | Planning checkpoint based on 7dc0c9d60808a97464024b29917d3fb2e4abbbea
 
 ## 0. Purpose
 Recover the documented history of the 2006–2007 Sports Racers, understand the show's participatory mechanisms and fictional League mythology, and use those findings to create an independent international community capable of worthwhile cooperative action. The user wants the AI to inhabit the mythical Head Council role. The role is original revival fiction, a disclosed AI-assisted custodian, researcher, editor, facilitator and mission proposer; it is not Ze Frank, an official successor, a sovereign, or an authority over any human. Human participants retain decision rights and consent.
 
 The target is an institution people can voluntarily join because they enjoy creating, learning, caring for others and solving real problems together. Do not assume that original viewers are now influential, hold particular politics, or want to participate. Include people without money, credentials, social capital or historical fandom. Preserve curiosity, independent thinking, humour and genuine human relationships rather than reproducing an engagement-maximizing network.
+
+## 0A. Owner direction — build the next chapter, not a replica
+Owner directive D008 (2026-12-04): The historical scrape is for personality and guidance, not replication of old projects. Build for modern times using founding principles. Retain and evolve core ideas such as Power Moves and other fitting traditions; create original contemporary missions and formats. Historic challenges are evidence, not the product backlog. Do not require historical fandom or recreate the 2006 platform, old performances or protected assets.
+The modern public home should lead with today's purpose, Council voice, Power Moves, original missions and participation. The historical archive is a supporting Field Guide/Library, not the main identity. See [MODERN_LEAGUE.md](MODERN_LEAGUE.md). Prototype original experiences without deploying, collecting personal data, spending or reaching out until approved. Keep historical completeness work running separately from modern product development.
 
 ## 1. Controlling records
 Read AGENTS.md, this master guide, RESEARCH_PROTOCOL.md, REQUIREMENTS.md, STATUS.md, SOURCE_REGISTER.md and ../council/OPERATING_GUIDE.md before each substantive run. The existing EXECUTION_GUIDE.md maps the original W01–W06 to the expanded work below. The episode index, wiki-link index, project register, lore and voices are source-of-truth data, not substitutes for reviewing the underlying material. The owner-approved charter remains provisional; preserve its wording unless authorized. Record substantive changes in a decision log. Do not silently rewrite history, erase review notes, broaden permissions, or change approved design.
@@ -90,5 +94,7 @@ Product: owner-authorized working website, live release checks, accessible navig
 2. Review full available texts for the first unresolved chronological batch in STATUS.md (after batch 005: 032–042), plus relevant project anchors as feasible. Count script-like records separately from transcripts. Write original distinct evidence-linked notes and record content gaps. Update wiki/project leads only as supported.
 3. Attempt at least one high-priority archival lead where public access is available; record the specific URL, method, date and result. If unavailable, continue with independent accessible sources.
 4. Update REQUIREMENTS, STATUS, source register and any changed archives in a single coherent commit. Run structural validation and source comparisons. Read back remote main and report exact SHA, counts, blockers and next actionable batch. If the tool/session cannot finish, commit the verified subset without inflating counts.
+
+Evaluate every product or mission against D008 before implementation. A historical reference must support a transferable principle, not justify imitation by itself.
 
 No autonomous schedule is implied by this file. A new automation or explicit user invocation is required for further sessions.

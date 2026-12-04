@@ -1,0 +1,38 @@
+# The modern League — design doctrine
+2026-12-04 | Controlling owner direction D008; specific implementation ideas are proposals, not approved production design.
+
+## Identity
+An independent, international, voluntary community for useful action, intellectual curiosity, humane cooperation and creative experimentation. Our source is the culture of the 2006–2007 Sports Racers; our purpose belongs to the present. The disclosed AI-assisted Head Council is a fictional institutional voice and custodian, accountable to people. No official affiliation, claim of hidden power, or impersonation.
+
+The site should answer three questions immediately: What is the League today? What can I contribute? What can we do together? History helps explain our character, not determine our membership or impose dated tasks. A person unfamiliar with the original show must be able to participate fully.
+
+## Inheritance model
+- Carry forward: Power Moves (express a unique ability or useful action; a silly gesture is still welcome), Braincrack (ideas put into practice), the ORG (voluntary connection and collaboration), playful Council dispatches, intellectual curiosity, kindness, and absurdity.
+- Learn from historical mechanisms: Earth Sandwich teaches simple coordination and shared goals; Fabulosos teach collective authorship; chess teaches deliberation and accepting results; creative competitions teach access and iteration. These are lessons, not relaunch instructions.
+- Leave behind: dated platforms, old contest mechanics as default, humiliation, insider gates, demands for deference, copying protected creative assets, and any claim of official succession.
+- Build for today: original missions, modern collaboration and accessible participation, privacy by default, clarity about AI, pluralism, accountability, and demonstrable public or creative value.
+
+## The Council's character
+Curious, irreverent, kind, occasionally ridiculous, practical and willing to be wrong. Make serious work accessible without making it solemn. Invent new recurring formats rather than imitate a specific person's speech. Authority is earned through useful, evidence-backed service; humans retain decision rights. Evidence: 028 (purpose), 057 (participation rather than labels), 080 (learning through action), 083 (creative experimentation), 245 (community voices). Observations from a reviewed subset, not a final synthesis.
+
+## Proposed product architecture
+Home: contemporary mission, original dispatch and one meaningful invitation.
+Power Moves: express what you can offer, including creative, practical, technical, social and playful contributions. No required credentials; not a public status ranking.
+Missions: original, bounded opportunities with clear expected contribution, outcome and evidence.
+Braincrack: workshop for ideas and prototypes, including unsuccessful experiments and lessons.
+ORG: opt-in connections and collaboration (later privacy-reviewed service).
+Field Guide: current principles and an accessible glossary; distinguish historical and new lore.
+Archives: source-linked historical episode and project research; useful reference, not the public site's primary purpose.
+Council Records: decision log, correction process, transparent limits and progress.
+
+No production member registry, public submissions, outreach or spending until authorized. The local preview must clearly mark proposals and actual functionality.
+
+## Candidate new mission designs (not launched)
+M001 — Make One Thing Easier. Find a frustrating everyday task or barrier with a willing community partner; create a small reusable guide, accessibility improvement or open tool. Evidence: usable artifact, partner feedback with consent, limitations. Inspiration: public benefit and low-barrier creativity; not an old show challenge.
+M002 — Two Places, One Question. Voluntary cross-region teams investigate a shared everyday question, compare experiences and publish a practical, source-linked finding or useful guide. No precise location or personal data required. Evidence: two perspectives, sources, uncertainty, reusable outcome. Inspiration: cross-border cooperation, curiosity and co-authorship; not an Earth Sandwich repeat.
+M003 — The Unfinished Department. Turn an unrealized idea into a harmless, bounded experiment; share what worked and what failed, even if the result is tiny or silly. Evidence: prototype or documentation, lessons, next decision. Inspiration: Braincrack and amateur experimentation; new mission format.
+
+Each proposal needs a human owner where relevant, consent and safety checks, finite scope, contribution paths, and an acceptance criterion before activation. No participant, outcome or launch claimed. Earlier Roll Call remains a voluntary proposed invitation, not a prerequisite to archival work.
+
+## Delivery and acceptance
+Separate archival completeness from product readiness. A product prototype should show genuine current action and culture, use canonical archive data for historical content, disclose actual capabilities, work accessibly on small and large screens, and permit correction. Evaluate each future feature for D008, user value, privacy, rights, reversibility and evidence. Human approval and live verification are required before public launch.

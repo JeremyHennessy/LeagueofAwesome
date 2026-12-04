@@ -46,3 +46,6 @@ Initial codebook: curiosity/skepticism, creative experimentation, participation,
 
 ## Search saturation
 Track corpus, original site, public archives, wiki, ORG/forum public traces, participant artifacts, contemporary independent press/scholarship, and retrospective corroboration as distinct source classes. Two full follow-up sweeps without new material projects after all known leads have dispositions may close the bounded project-discovery phase. This is not a claim to have recovered all historical Internet activity.
+
+## Owner-directed use of historical research (D008)
+Distinguish historical fact, extracted principle, recognizable tradition, contemporary need and original proposed design. Historical project dossiers preserve evidence and mechanics; no historical project is a default relaunch task. Retain previous notes and distinguish new interpretations from creator intent. Cultivate the Council's own original personality rather than impersonate the host or replay old scripts.

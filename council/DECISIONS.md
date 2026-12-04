@@ -10,5 +10,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 | D005 | 2026-12-04 | Suggested March 17, 2027 anniversary milestone, conditional on readiness | Proposed only | Meaningful date; do not promise launch or sacrifice safeguards. |
 | D006 | 2026-12-04 | Prefer a low-cost static read-only prototype before member infrastructure | Proposed only | Minimizes irreversible costs/data processing; owner may choose another approach. |
 | D007 | 2026-12-04 | Adopt expanded workstreams and requirements as the execution plan | Owner requested plan; implementation choices provisional | Preserve old evidence and charter; update plan transparently as findings change. |
+| D008 | 2026-12-04 | Historical research informs personality and guidance; create an original modern League, retain/evolve core traditions including Power Moves rather than replicating old projects | Explicit owner directive (current conversation) | Supersedes archive-as-relaunch-backlog interpretation. Preserve archive and charter; apply across mission, identity and product decisions. |
 
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.
