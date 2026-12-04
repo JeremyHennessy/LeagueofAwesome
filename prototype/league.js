@@ -1,0 +1,73 @@
+
+"use strict";
+function isReviewed(e){return e.review_status==="transcript_reviewed"||e.review_status==="script_reviewed"}
+
+function counts(episodes){return {total:episodes.length,reviewed:episodes.filter(isReviewed).length,video:episodes.filter(e=>e.video_review_status==="reviewed").length}}
+
+function searchItems(items,query,fields){const terms=query.toLowerCase().trim().split(/\s+/).filter(Boolean);return items.filter(item=>{const hay=fields.map(k=>Array.isArray(item[k])?item[k].join(" "):String(item[k]??"")).join(" ").toLowerCase();return terms.every(t=>hay.includes(t))})}
+
+function filterEpisodes(items,query,status){return searchItems(items.filter(e=>status==="all"||(status==="reviewed"?isReviewed(e):e.review_status===status)),query,["id","date","review_note","themes","review_motifs"])}
+
+function plainMarkdown(s){return s.replace(/\[([^\]]+)\]\([^)]+\)/g,"$1").replace(/\*\*/g,"")}
+
+function projectRows(markdown){return markdown.split(/\r?\n/).filter(s=>s.startsWith("| ")).slice(1).map(line=>{const c=line.trim().slice(1,-1).split("|").map(x=>x.trim());if(c.length!==5)throw Error("Unexpected project register row");const source=c[3].match(/\[[^\]]+\]\((https?:\/\/[^)]+)\)/);const dossier=c[4].match(/\[[^\]]+\]\((projects\/P\d{3}-[a-z0-9-]+\.md)\)/);return {name:plainMarkdown(c[0]),status:plainMarkdown(c[1]),evidence:plainMarkdown(c[2]),source:source?source[1]:null,note:plainMarkdown(c[4]),dossier:dossier?dossier[1]:null}})}
+
+function powerDraft(skill,benefit,firstStep){return "My power move: "+(skill.trim()||"Something I can offer")+"\nWho or what it could help: "+(benefit.trim()||"Still exploring")+"\nOne small next step: "+(firstStep.trim()||"Try one manageable experiment")}
+
+const el=id=>document.getElementById(id);
+function node(tag,content,className){const n=document.createElement(tag);if(content!==undefined)n.textContent=content;if(className)n.className=className;return n}
+function link(label,href){const n=node("a",label);n.href=href;return n}
+function episodeCard(e){
+ const item=node("article",undefined,"result");
+ item.append(node("h3",e.date+" · "+e.id));
+ const statuses={transcript_reviewed:"Transcript-like record reviewed",script_reviewed:"Script-like record reviewed",indexed_not_reviewed:"Indexed; awaiting review",unavailable_documented:"Unavailable; documented"};
+ item.append(node("p",(statuses[e.review_status]||"Review status unknown")+" · "+(e.video_review_status==="reviewed"?"Video reviewed":"Video not fully reviewed"),"metadata"));
+ item.append(node("p",e.review_note||"No individual analytical review recorded yet."));
+ if(e.themes)item.append(node("p","Themes: "+e.themes,"small"));
+ if(e.transcript_completeness==="partial_known")item.append(node("p","Known partial source; not a complete original transcript.","small"));
+ if(/^https?:\/\//.test(e.archive_item_url||""))item.append(link("Candidate archive item (availability unverified)",e.archive_item_url));
+ return item;
+}
+function projectCard(p){
+ const item=node("article",undefined,"result");
+ item.append(node("h3",p.name),node("p",p.status+" · Episode references: "+p.evidence,"metadata"),node("p",p.note));
+ const links=node("p");
+ if(p.source)links.append(link("Historical source / lead",p.source));
+ if(p.dossier){if(p.source)links.append(document.createTextNode(" · "));links.append(link("Research dossier","../archive/"+p.dossier))}
+ if(links.childNodes.length)item.append(links);
+ return item;
+}
+let episodes=[],projects=[],limit=24;
+function renderEpisodes(){
+ const found=filterEpisodes(episodes,el("episode-search").value,el("review-filter").value);
+ el("episode-count").textContent="Showing "+Math.min(limit,found.length)+" of "+found.length+" matching records.";
+ el("episode-list").replaceChildren(...found.slice(0,limit).map(episodeCard));
+ el("more").hidden=found.length<=limit;
+}
+function renderProjects(){
+ const found=searchItems(projects,el("project-search").value,["name","status","evidence","note"]);
+ el("project-count").textContent=found.length+" historical entries match.";
+ el("project-list").replaceChildren(...found.map(projectCard));
+}
+el("power-form").addEventListener("submit",e=>{e.preventDefault();el("draft").value=powerDraft(el("skill").value,el("benefit").value,el("step").value)});
+el("episode-search").addEventListener("input",()=>{limit=24;renderEpisodes()});
+el("review-filter").addEventListener("change",()=>{limit=24;renderEpisodes()});
+el("more").addEventListener("click",()=>{limit+=24;renderEpisodes()});
+el("project-search").addEventListener("input",renderProjects);
+async function load(){
+ try{
+  const [episodeResponse,projectResponse]=await Promise.all([fetch("../archive/episodes.json"),fetch("../archive/projects.md")]);
+  if(!episodeResponse.ok||!projectResponse.ok)throw Error("Archive files unavailable");
+  const data=await episodeResponse.json();
+  if(!Array.isArray(data.episodes))throw Error("Invalid episode index");
+  episodes=data.episodes;
+  projects=projectRows(await projectResponse.text());
+  const metric=counts(episodes);
+  el("total").textContent=metric.total;el("reviewed").textContent=metric.reviewed;el("video").textContent=metric.video;el("projects-total").textContent=projects.length;
+  renderEpisodes();renderProjects();
+ }catch(error){
+  el("episode-count").textContent="Archive could not load. Open the preview via a local HTTP server from the repository root, or use the source register.";
+  el("project-count").textContent="Project data could not load.";
+ }
+}
+load();

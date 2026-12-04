@@ -6,6 +6,9 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 
 The original show is our source of character and principles, not a list of projects to repeat. [Modern League doctrine](docs/MODERN_LEAGUE.md) sets the contemporary direction, retaining and evolving core traditions such as Power Moves while proposing original missions.
 
+## Digital home (internal concept)
+[Prototype code and local preview instructions](prototype/README.md). Modern missions and Power Moves lead the experience; archive data powers the research library. Model checks passed; browser QA and release approval pending. Not deployed.
+
 ## The archive
 - [Episode index](archive/episodes.json): 249 dated source records, 86 individually reviewed available texts (85 transcript-like, 1 script-like), 0 videos independently reviewed.
 - [Projects and culture](archive/projects.md): 37 entries; six in-progress project dossiers; further discovery required.

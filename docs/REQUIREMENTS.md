@@ -21,8 +21,8 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W06.1 | Repeatable repository validation | IN_PROGRESS | One-time full index/link consistency audit; portable validator added | Run validator on actual files; repeat on every material batch |
 | W06.2 | Provenance/retrieval record | IN_PROGRESS | SOURCE_REGISTER.md expanded with retrieved and unavailable sources | Record actual dates/outcomes, rights, version and source quality |
 | W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 6 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
-| W07.1 | Website information architecture and design | PROPOSED | D008 modern doctrine and evidence mapping; no application files | Internal preview and owner review |
-| W07.2 | Searchable archive and project atlas | OPEN | No site | Working static prototype using actual archive |
+| W07.1 | Website information architecture and design | IN_PROGRESS | D008 modern-first prototype at prototype/; not browser-tested or owner-approved | Local browser preview, accessibility checks and owner review |
+| W07.2 | Searchable archive and project atlas | IN_PROGRESS | Implemented static data-driven search, filters, pagination; 12/12 pure model checks passed against canonical archive | Browser execution and end-to-end UI verification pending |
 | W07.3 | Live deployment and accessibility QA | PROPOSED | 0 deployments | Authorization, real browser/device tests, rollback checkpoint |
 | W08.1 | Permission and affiliation clearance | OPEN | No endorsement or rights clearance | Draft respectful request; send only with authorization |
 | W08.2 | Voluntary community reconnection | PROPOSED | No outreach and no member census | Approved public invitation, opt-in and consent |
@@ -31,6 +31,6 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W09.2 | Actual completed mission | PROPOSED | 0 executed | Document consented outcome and lessons; no fabricated impact |
 | W10.1 | Sustainable operations and release discipline | IN_PROGRESS | Git baseline, initial operating plan | Costs, governance, incidents, rollback, public corrections |
 | W10.2 | March 17 anniversary milestone | PROPOSED | Planning target only | Launch only if gates pass; otherwise honest progress report |
-| W07.4 | Enforce contemporary identity and modern-purpose design | IN_PROGRESS | Owner directive D008; docs/MODERN_LEAGUE.md | Retain/evolve core rituals, use historical evidence as guidance, original missions and current purpose lead product; no reenactment backlog; verify prototype and owner review |
+| W07.4 | Enforce contemporary identity and modern-purpose design | IN_PROGRESS | Owner directive D008; docs/MODERN_LEAGUE.md and modern-first prototype | Retain/evolve core rituals, use historical evidence as guidance, original missions and current purpose lead product; no reenactment backlog; verify prototype and owner review |
 
 Do not mark complete merely because a plan, file, commit or mockup exists. Update with specific acceptance evidence, exact commit/artifact/source and remaining caveats. Open historical gaps can be closed as documented unavailable only after actual retrieval attempts; preserve denominators and availability separately. The historical discovery phase is bounded, while community stewardship remains ongoing.
