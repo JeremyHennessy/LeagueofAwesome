@@ -99,6 +99,22 @@ try:
         expect(page.locator("#project-list .result")).to_have_count(projects)
         passed("Project search and complete register")
         if os.environ.get("LEAGUE_QA_SERVE_ROOT"):
+            journal = json.loads((ROOT / "council/transmissions.json").read_text(encoding="utf-8"))["entries"]
+            latest = journal[-1]
+            expect(page.get_by_role("heading", level=1)).to_have_text(latest["title"])
+            expect(page.locator("#dispatch-title")).to_have_text(latest["title"])
+            for paragraph in latest["paragraphs"]:
+                expect(page.locator("#dispatch")).to_contain_text(paragraph)
+            expect(page.get_by_role("link", name="Permanent link", exact=True)).to_have_attribute("href", "transmissions/#" + latest["id"])
+            journal_page = ctx.new_page()
+            journal_page.goto(url + "transmissions/")
+            expect(journal_page.get_by_role("heading", level=1)).to_have_text("Transmissions")
+            expect(journal_page.locator("article")).to_have_count(len(journal))
+            for entry in journal:
+                expect(journal_page.locator("#" + entry["id"] + " h2")).to_have_text(entry["title"])
+            assert journal_page.locator("article").first.get_attribute("id") == latest["id"]
+            journal_page.close()
+            passed("Canonical latest transmission, permanent links and complete editorial memory")
             from urllib.parse import urlsplit
             local_links = page.locator("a[href]").evaluate_all("(links) => links.map(a => a.href)")
             for target in sorted(set(local_links)):
