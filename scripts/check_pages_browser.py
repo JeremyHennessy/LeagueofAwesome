@@ -30,12 +30,12 @@ with sync_playwright() as p:
     page.get_by_role("link", name="Plan a small act of help", exact=True).click()
     expect(page.locator("#idea")).to_have_value("Make one confusing everyday task easier")
     page.get_by_role("button", name="Draft my small experiment", exact=True).click()
-    expect(page.locator("#experiment-draft")).to_contain_text("M001 proposed mission starter")
+    assert "M001 proposed mission starter" in page.locator("#experiment-draft").input_value()
     page.get_by_role("button", name="Clear experiment fields", exact=True).click()
     page.get_by_role("link", name="Plan a shared question", exact=True).click()
     expect(page.locator("#idea")).to_have_value("Compare one everyday question from two perspectives")
     page.get_by_role("button", name="Draft my small experiment", exact=True).click()
-    expect(page.locator("#experiment-draft")).to_contain_text("M002 proposed mission starter")
+    assert "M002 proposed mission starter" in page.locator("#experiment-draft").input_value()
     assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
     assert len(requests) == before, requests[before:]
     assert not errors, errors
