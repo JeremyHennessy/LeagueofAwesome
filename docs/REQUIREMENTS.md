@@ -31,6 +31,8 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W09.2 | Actual completed mission | PROPOSED | 0 executed | Document consented outcome and lessons; no fabricated impact |
 | W10.1 | Sustainable operations and release discipline | IN_PROGRESS | Git baseline, initial operating plan | Costs, governance, incidents, rollback, public corrections |
 | W10.2 | March 17 anniversary milestone | PROPOSED | Planning target only | Launch only if gates pass; otherwise honest progress report |
-| W07.4 | Enforce contemporary identity and modern-purpose design | IN_PROGRESS | Owner directive D008; docs/MODERN_LEAGUE.md and modern-first prototype | Retain/evolve core rituals, use historical evidence as guidance, original missions and current purpose lead product; no reenactment backlog; verify prototype and owner review |
+| W07.4 | Enforce contemporary identity and modern-purpose design | IN_PROGRESS | Owner directive D008; docs/MODERN_LEAGUE.md and modern-first prototype | D018: original editorial conversation and living character lead product; tools secondary; no reenactment or synthetic members; verify actual experience and owner review |
+
+| W07.5 | Living Council personality and editorial continuity | IN_PROGRESS | D018; council/PERSONALITY.md synthesizes all 249 existing notes; first original transmission leads preview | Actual new writing, real response-driven evolution when authorized, honest interaction capabilities; no fake dynamic behavior |
 
 Do not mark complete merely because a plan, file, commit or mockup exists. Update with specific acceptance evidence, exact commit/artifact/source and remaining caveats. Open historical gaps can be closed as documented unavailable only after actual retrieval attempts; preserve denominators and availability separately. The historical discovery phase is bounded, while community stewardship remains ongoing.
