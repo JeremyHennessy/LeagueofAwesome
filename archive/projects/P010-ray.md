@@ -25,3 +25,6 @@ Episode 172 (November 22, 2006) explicitly thanks contributors for remixes and h
 
 ## Batch 019
 218 renews the request for media and names ORG projects as a contribution route; 220 clarifies the following day's deadline and simple-photo pathway; 221 repeats the request. These reinforce the February 7 deadline and low-barrier design, not actual individual submissions.
+
+## Closure evidence — February/March 2007
+230 (February 20) congratulates video contributors, describes a snippet and reports completion; 235 (February 27) anticipates delivery the next day. 236 documents the reported handover and recipient's response; 242 (March 8) calls the Ray story finished. 249's finale includes a retrospective clip label dated February 27; the clip itself is unviewed, so retain the discrepancy with the February 28 delivery record rather than changing the timeline. This supports a source-reported completed collaborative project, not verified media, complete credits, consent or independent artifact custody. Keep the modern permission boundary.
