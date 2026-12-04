@@ -39,7 +39,25 @@
         "zefrank-theshow-103",
         "zefrank-theshow-109"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/Sports_Racer",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "Inaccessible through web tool; HTTP status unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200607*/http://www.zefrank.com/thewiki/Sports_Racer",
+          "method": "public Wayback listing",
+          "outcome": "Inaccessible through web tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json",
+        "https://arcanecode.com/2007/03/16/"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/Power_Move",
