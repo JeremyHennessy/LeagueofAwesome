@@ -23,6 +23,8 @@ jobs:
           persist-credentials: false
       - name: Structural archive validation
         run: python3 scripts/validate_archive.py
+      - name: Check source palette contrast
+        run: python3 scripts/check_palette.py
       - name: Install test dependency
         run: |
           python3 -m venv .qa-venv
