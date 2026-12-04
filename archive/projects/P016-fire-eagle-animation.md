@@ -17,3 +17,6 @@ Invite a range of voluntary creative contributions in original formats; specify 
 
 ## Batch 016
 182 describes a Line Rider-based Friday opening; 187 also describes an animated opening. Evidence of variety and continued use, not independently observed artwork or attribution.
+
+## Batch 017
+195 renews the request for animations, and 199 describes a Friday intro. Continued invitations and source-described results do not prove attribution, rights or artifact recovery.

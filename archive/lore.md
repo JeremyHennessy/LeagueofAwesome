@@ -161,3 +161,11 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Consent counterexample (187–190): good intentions do not establish consent. Modern welcoming must be opt-in.
 - Baseline (189): changing capacity suggests flexible, low-pressure contributions; anecdotal, not medical guidance.
 - Learning together (180): rest and explaining links between ideas are a personal approach, not a universal claim.
+
+## Seventeenth review batch — acceptance, outcomes and intellectual humility
+- Holiday initiative (191–192): the presenter reports mixed recipient responses, including refusal; welcome cannot be measured solely in requests or acceptance. No recipient motives, benefit or gifts independently verified.
+- ORG (195): roughly 3,000 reported sign-ups and expansion of test access, not audited active membership or successful rollout.
+- Relay (191,193,195,199): ongoing logistical gaps and a planned closing meetup; distinguish plans, requests and completed journeys.
+- Music collaboration (197–199): an explicit invitation and reported submissions, with peer help for beginners. Preserve rights and individual choice.
+- Consciousness (200–201): historical inquiry into agency, social cognition and self-deception; no scientific doctrine imposed on the League.
+- Induction hiatus (202): comic institutional authority is fictional; modern participation must not depend on approval by the Council.

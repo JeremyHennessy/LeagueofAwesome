@@ -60,3 +60,5 @@ Batch 014: next 166,167,168,169,170,171,172,173,174,176,177,178. Prior batch 013
 Batch 015: next 179,180,181,182,183,184,185,186,187,188,189,190. Prior batch 014 CI passed; latest data requires own CI. Gratitude, ORG testing, creative association and Fire Eagle animation evidence recorded; original media inaccessible. Follow canonical status.
 
 Batch 016: next 191,192,193,194,195,196,197,198,199,200,201,202. Batch 015 CI passed; new data requires own CI. Consent-first welcome, ORG cohort invitation, transcription and relay chronology documented; exact holiday wiki inaccessible.
+
+Batch 017: next 203,204,205,206,207,209,210,211,212,213,214,215. Batch 016 CI passed; new data requires own CI. Mixed recipient response, ORG expanded-test report and January musical collaboration documented; discussion wiki unavailable.

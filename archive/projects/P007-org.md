@@ -30,3 +30,6 @@ Episode 178 (December 4, 2006) announces a test invitation capped at the first h
 
 ## Batch 016 — cohort access and social trust
 185 (December 13, 2006) tells the initial sign-up cohort to explore the ORG and mentions points and relay-photo submissions. More concrete than 178's test invitation; no observed interface, actual participant count or verified broader rollout. 186 (December 14) discusses open play spaces, portable trusted groups and online privacy; quack pack is a metaphor, not an established feature. S035 and S009 support later collaborative activity. Modern opt-in groups, understandable controls and exit rights are proposed, not implemented.
+
+## Batch 017 — expansion of reported test access
+195 (December 29, 2006): presenter reports roughly 3,000 sign-ups after seeking 100 volunteers, announces access for the expanded cohort and conditions wider availability on testing. This is the host's report, not a verified active-user count, actual access, feedback record or successful rollout. Use as evidence of interest and the need for capacity/consent safeguards, not a target for a modern platform.

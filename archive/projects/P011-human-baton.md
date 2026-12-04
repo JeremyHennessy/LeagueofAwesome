@@ -22,3 +22,6 @@ Episode 172 (November 22, 2006) thanks Sports Racers for helping with the upcomi
 
 ## Batch 016 — departure and ongoing reports
 182 (December 8) announces departure; 183 (December 11) and 185 (December 13) contain source-described participant greetings and updates; 184 requests documentation, and 187–188 report continued travel. These anchors strengthen chronology before completion reports S008/S040. No exact route, original photos, lodging arrangements or image permission independently verified.
+
+## Batch 017 — progress, remaining gaps and planned closure
+191 describes ongoing relay and pinning images; 193 and 195 report unresolved transport/lodging needs; 199 (January 5, 2007) reports the relay nearing completion and a planned meetup on January 6. S008/S040 corroborate eventual completion, but these dated updates alone do not prove individual handoffs, meetup attendance or original artifact availability.

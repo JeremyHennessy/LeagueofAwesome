@@ -1,0 +1,12 @@
+# P019 — General viewer music remixes and January invitation
+
+Historical dossier in progress; original rights and recordings remain unresolved. Distinct from the Ray-specific collaboration P010.
+
+## Evidence
+- S001 episode 197 (2007-01-03): host announces a downloadable instrumental and asks viewers to create their own words or melody, with gallery sharing and forum assistance for novices. The original sung portion is absent from the available record.
+- 198 (January 4): the host says remixes are coming in; 199 (January 5) credits the audience for both music and greetings. This supports reported contributions, not counts, individual recordings or permission to reuse.
+- S009 p. 1 documents participatory creative practices, including music.
+- The Ray-specific remix and seasonal invitations have separate contexts. The contemporary Zechorales lead S047 remains a distinct lead; do not identify it with this project without evidence.
+
+## Unknowns and modern lesson
+Exact music, backing track, submissions, authorship, licenses and later outcomes unverified. Provide original, permissioned prompts and beginner-friendly pathways; enable optional collaboration and attribution rather than assuming a license to adapt historical work.

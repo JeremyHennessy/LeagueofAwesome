@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 195,
+    "transcript_reviews": 207,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 196,
-    "known_partial_text_reviews": 16,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–016 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 208,
+    "known_partial_text_reviews": 18,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–017 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -3862,10 +3862,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3138,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter reports a vote and expands the holiday social-network project to all three finalists, makes gifts conditional on acceptance, and closes with holiday wishes and a relay update. The available record exposes personal profile details, which are deliberately not reproduced. An invitation and proposed gift are not recipient consent or proof of benefit. The linked discussion wiki was inaccessible.",
+      "themes": "belonging; recipient agency; holiday kindness; consent counterexample",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racer holiday MySpace adoption",
+        "Human Baton / Running Fool"
+      ]
     },
     {
       "id": "zefrank-theshow-192",
@@ -3874,10 +3882,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3559,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A personal reflection on returning home describes how familiar cues can collapse the felt distance between childhood and adulthood and prompt a wish to finish meaningful projects. The host then reports markedly mixed responses to the surprise social-network initiative, including one finalist accepting no requests, and offers gifts. Counts and motives are not independently verified; nonacceptance is not a failure by the recipient. No gift delivery established.",
+      "themes": "identity; completion; mixed outcomes; consent",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racer holiday MySpace adoption"
+      ]
     },
     {
       "id": "zefrank-theshow-193",
@@ -3886,10 +3901,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3265,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host plays with recurring Worst Ever humour and transitions between science and conservation news before announcing unresolved logistical needs in the volunteer relay. These dated requests establish that support gaps remained during the journey, not that they were subsequently filled by particular volunteers. Historical scientific and policy claims not independently checked.",
+      "themes": "creative association; relay coordination; contingency",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Worst Ever",
+        "Human Baton / Running Fool"
+      ]
     },
     {
       "id": "zefrank-theshow-194",
@@ -3898,10 +3921,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6809,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A geographically distant viewer greeting precedes a simplified and satirical historical account of Somalia's political fragmentation, foreign involvement and the provision of public services. The conclusion centers ordinary people affected by conflict. This is dated commentary with contested generalizations, not an independently verified history or modern geopolitical doctrine.",
+      "themes": "historical context; ordinary people; public services",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Historical political commentary"
+      ]
     },
     {
       "id": "zefrank-theshow-195",
@@ -3910,10 +3941,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4718,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host renews the animation invitation, continues period commentary and reports that roughly three thousand people signed up for an originally much smaller ORG test. He announces that the larger cohort can now access the service and conditions broader availability on how testing goes. The number is self-reported, not independently measured usage. Another relay support gap is mentioned.",
+      "themes": "staged testing; capacity; coordination; creative contribution",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "ORG",
+        "Human Baton / Running Fool",
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-196",
@@ -3922,10 +3962,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3247,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A fictional dialogue about magical explanations for holiday overindulgence moves through playful analogies for social interaction and personal discomfort. These are comic inventions, not medical or behavioral guidance. The changing analogies demonstrate associative improvisation rather than an organized audience project.",
+      "themes": "absurdity; association; social interaction",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Champagne Faeries",
+        "Photograph effect"
+      ]
     },
     {
       "id": "zefrank-theshow-197",
@@ -3934,10 +3982,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2673,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter offers an instrumental track and explicitly invites viewers to make new words or melodies, share recordings in the gallery and ask for assistance in the forum. He encourages inexperienced contributors. The singing is represented only by cues, so the musical content and original rights are not established. The remainder is historical political commentary.",
+      "themes": "low-barrier co-creation; mutual help; musical remix",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "January music remix invitation",
+        "General viewer music remixes",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-198",
@@ -3946,10 +4003,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4741,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host reports that remixes have begun arriving, then responds to viewer criticism of a coffee purchase with deliberately fictitious interpretations of signs. A reported offer for paid product placement becomes a comic critique of advertising and invented examples. No commercial agreement or factual wrongdoing established; the lesson is clear disclosure and creative independence.",
+      "themes": "remix response; advertising independence; media literacy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "General viewer music remixes",
+        "January music remix invitation"
+      ]
     },
     {
       "id": "zefrank-theshow-199",
@@ -3958,10 +4023,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4297,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter acknowledges that audience members are supplying music and introductions. The Friday segment includes historical political commentary on fair rules, privacy and conflict, followed by a report of the relay nearing its return and an announced meetup. The meetup and pins are reported plans, not independently verified participation or attendance.",
+      "themes": "distributed authorship; fairness; privacy; relay closure",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "General viewer music remixes",
+        "Ride the Fire Eagle Danger Day",
+        "Human Baton / Running Fool"
+      ]
     },
     {
       "id": "zefrank-theshow-200",
@@ -3970,10 +4044,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2936,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's broad question prompts a personal reflection on consciousness, action and a reported neuroscience experiment. The presenter considers limits of conscious access and the possibility of reflection influencing later decisions. Dates and interpretations are not independently verified and do not settle the free-will debate. Treat as historical intellectual exploration.",
+      "themes": "curiosity; uncertainty; agency; reflection",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Consciousness discussion",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-201",
@@ -3982,10 +4064,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4022,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host jokingly invents an absurd alternate history of the show, then continues the consciousness discussion through social cognition and a theory about deception and self-deception. These are presented as ideas to explore, not independently established evolutionary explanations. The final self-directed joke illustrates questioning one's own narratives.",
+      "themes": "intellectual curiosity; self-deception; skepticism; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Consciousness discussion",
+        "New-viewer mythology"
+      ]
     },
     {
       "id": "zefrank-theshow-202",
@@ -3994,10 +4084,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2582,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer offers observations about what kinds of forum comments the presenter selects; another notes a hiatus in fictional League inductions. The host supplies a comic explanation involving an invented calendar controversy and a collective review. This is historical mythology and a counterexample to real inclusion through institutional gatekeeping, not an actual disciplinary record. The opening contains explicit inaudible wording.",
+      "themes": "audience participation; fictional authority; inclusion; source limitation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "League of Awesomeness",
+        "Fictional induction hiatus",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-203",
