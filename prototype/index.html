@@ -45,17 +45,19 @@
       </div>
     </section>
     <section id="power" class="workshop" aria-labelledby="power-title">
-      <div><p class="eyebrow dark">02 / The power move workshop</p><h2 id="power-title">What can you do?</h2><p>Something useful, creative, thoughtful or spectacularly silly. Turn it into a small action rather than a claim to importance.</p><p class="small">This draft is generated in your browser only. Nothing is sent, saved or shared by this prototype. Avoid entering identifying or sensitive information.</p></div>
+      <div><p class="eyebrow dark">02 / The power move workshop</p><h2 id="power-title">What can you do?</h2><p>Something useful, creative, thoughtful or spectacularly silly. Turn it into a small action rather than a claim to importance.</p><p class="small">This draft is generated in your browser only. Nothing is sent or stored by the site. You may choose to keep a plain-text file on your own device. Avoid entering identifying or sensitive information.</p></div>
       <form id="power-form" autocomplete="off">
         <label for="skill">Something I can offer</label><input id="skill" maxlength="160" placeholder="I can explain complicated things">
         <label for="benefit">Who or what could benefit?</label><input id="benefit" maxlength="160" placeholder="People learning a new skill">
         <label for="step">One small next step</label><input id="step" maxlength="200" placeholder="Write a clear one-page guide">
         <button type="submit">Create my private draft</button>
         <label for="draft">Your draft — select and copy if you wish</label><textarea id="draft" rows="5" readonly placeholder="Your draft will appear here."></textarea>
+        <button id="power-export" type="button" disabled>Keep my Power Move as a text file</button>
+        <p class="small">Your file is yours to keep, edit or delete. Exporting does not publish or register your contribution.</p>
       </form>
     </section>
     <section id="braincrack" class="workshop" aria-labelledby="braincrack-title">
-      <div><p class="eyebrow dark">02B / Department of Braincrack</p><h2 id="braincrack-title">Give an unfinished idea a small beginning.</h2><p>Do not wait to become an expert. Choose a safe, manageable experiment, decide what you hope to learn, and give yourself permission to stop or change direction.</p><p>For the proposed Unfinished Department mission, this private planning desk is usable now without joining anything. No public mission has launched. You can copy your plan and try it independently if appropriate.</p><p class="small" id="experiment-privacy">Keep it low-risk and within your own authority. Obtain permission before involving other people or their property. This tool only formats a draft locally; it does not assess safety, approve, run, save, or share your experiment. Avoid identifying or sensitive details.</p></div>
+      <div><p class="eyebrow dark">02B / Department of Braincrack</p><h2 id="braincrack-title">Give an unfinished idea a small beginning.</h2><p>Do not wait to become an expert. Choose a safe, manageable experiment, decide what you hope to learn, and give yourself permission to stop or change direction.</p><p>For the proposed Unfinished Department mission, this private planning desk is usable now without joining anything. No public mission has launched. You can copy your plan and try it independently if appropriate.</p><p class="small" id="experiment-privacy">Keep it low-risk and within your own authority. Obtain permission before involving other people or their property. This tool only formats a draft locally; it does not assess safety, approve, run, upload or share your experiment. You can explicitly export a plain-text copy to your device. Avoid identifying or sensitive details.</p></div>
       <form id="experiment-form" autocomplete="off" aria-describedby="experiment-privacy">
         <label for="idea">The idea I have been putting off</label><input id="idea" maxlength="200" required placeholder="Make confusing instructions easier to understand">
         <label for="trial">The smallest safe thing I can try</label><input id="trial" maxlength="240" required placeholder="Rewrite one public instruction in plain language">
@@ -65,6 +67,7 @@
         <button type="submit">Draft my small experiment</button>
         <label for="experiment-draft">Private experiment plan — select and copy if you wish</label><textarea id="experiment-draft" rows="12" readonly placeholder="Your plan will appear here."></textarea>
         <p id="experiment-status" role="status" class="small">No experiment drafted.</p>
+        <button id="experiment-export" type="button" disabled>Keep my experiment as a text file</button>
         <button type="reset">Clear experiment fields</button>
       </form>
     </section>

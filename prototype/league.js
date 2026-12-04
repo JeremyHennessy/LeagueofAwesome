@@ -63,7 +63,26 @@ function renderProjects(){
  el("project-count").textContent=found.length+" historical entries match.";
  el("project-list").replaceChildren(...found.map(projectCard));
 }
-el("power-form").addEventListener("submit",e=>{e.preventDefault();el("draft").value=powerDraft(el("skill").value,el("benefit").value,el("step").value)});
+// A deliberate export, not a submission. Plain text stays on the user's device.
+function exportText(value,filename){
+ if(!value.trim())return;
+ const url=URL.createObjectURL(new Blob([value],{type:"text/plain;charset=utf-8"}));
+ const anchor=document.createElement("a");
+ anchor.href=url;
+ anchor.download=filename;
+ document.body.append(anchor);
+ try{anchor.click()}finally{
+  anchor.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+ }
+}
+el("power-form").addEventListener("submit",e=>{
+ e.preventDefault();
+ el("draft").value=powerDraft(el("skill").value,el("benefit").value,el("step").value);
+ el("power-export").disabled=false;
+});
+el("power-export").addEventListener("click",()=>exportText(el("draft").value,"league-power-move.txt"));
+el("experiment-export").addEventListener("click",()=>exportText(el("experiment-draft").value,"league-experiment.txt"));
 el("experiment-form").addEventListener("submit",e=>{
  e.preventDefault();
  const fields=["idea","trial","evidence"];
@@ -73,10 +92,12 @@ el("experiment-form").addEventListener("submit",e=>{
   return;
  }
  el("experiment-draft").value=experimentDraft(el("idea").value,el("trial").value,el("timebox").value,el("evidence").value,el("boundary").value);
+ el("experiment-export").disabled=false;
  el("experiment-status").textContent="Draft ready. Nothing was sent or saved.";
 });
 el("experiment-form").addEventListener("reset",()=>{
  el("experiment-draft").value="";
+ el("experiment-export").disabled=true;
  el("experiment-status").textContent="Experiment fields cleared.";
 });
 el("episode-search").addEventListener("input",()=>{limit=24;renderEpisodes()});

@@ -83,6 +83,8 @@ try:
         page.get_by_label("Search historical projects and motifs", exact=True).fill("")
         expect(page.locator("#project-list .result")).to_have_count(projects)
         passed("Project search and complete register")
+        expect(page.locator("#power-export")).to_be_disabled()
+        expect(page.locator("#experiment-export")).to_be_disabled()
         before = len(requests)
         page.get_by_label("Something I can offer", exact=True).fill("Explain an idea")
         page.get_by_label("Who or what could benefit?", exact=True).fill("A learner")
@@ -93,6 +95,15 @@ try:
         assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
         assert not any(not u.startswith(origin + "/") or m != "GET" for m, u in requests), requests
         passed("Private draft: no submission or browser storage")
+        expect(page.locator("#power-export")).to_be_enabled()
+        with page.expect_download() as power_download:
+            page.get_by_role("button", name="Keep my Power Move as a text file", exact=True).click()
+        saved_power = power_download.value
+        assert saved_power.suggested_filename == "league-power-move.txt"
+        assert saved_power.path().read_text(encoding="utf-8") == page.locator("#draft").input_value()
+        assert len(requests) == before, requests[before:]
+        assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+        passed("Power Move export: exact local text, no submission or storage by site")
         before_experiment = len(requests)
         page.get_by_role("link", name="Plan a private experiment", exact=True).click()
         expect(page.locator("#braincrack")).to_be_visible()
@@ -113,9 +124,19 @@ try:
         assert len(requests) == before_experiment, requests[before_experiment:]
         assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
         passed("Private Braincrack experiment: navigation, required input, draft and no submission")
+        expect(page.locator("#experiment-export")).to_be_enabled()
+        with page.expect_download() as experiment_download:
+            page.get_by_role("button", name="Keep my experiment as a text file", exact=True).click()
+        saved_experiment = experiment_download.value
+        assert saved_experiment.suggested_filename == "league-experiment.txt"
+        assert saved_experiment.path().read_text(encoding="utf-8") == draft
+        assert len(requests) == before_experiment, requests[before_experiment:]
+        assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+        passed("Braincrack export: exact local text, no submission or storage by site")
         page.get_by_role("button", name="Clear experiment fields", exact=True).click()
         for field in ("idea", "trial", "evidence", "boundary", "experiment-draft"):
             expect(page.locator("#" + field)).to_have_value("")
+        expect(page.locator("#experiment-export")).to_be_disabled()
         expect(page.locator("#timebox")).to_have_value("30 minutes")
         expect(page.locator("#experiment-status")).to_have_text("Experiment fields cleared.")
         assert len(requests) == before_experiment
