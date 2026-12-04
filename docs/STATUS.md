@@ -7,16 +7,16 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 85 |
+| Individual transcript-like record reviews | 97 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 86 |
-| Remaining indexed records awaiting available-text review | 163 |
+| Total available-text reviews | 98 |
+| Remaining indexed records awaiting available-text review | 151 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 4 |
+| Wiki URLs with documented retrieval attempt | 5 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 37 |
+| Project/culture register entries | 39 |
 | Project dossiers initiated / complete | 6 / 0 |
 | Public membership or website deployments | 0 |
 
@@ -61,3 +61,6 @@ Parent checkpoint de3b3a533ebd1e8234a2c806a716bd92cdc45459. D008 reaffirmed by o
 
 ## Product increment 001 — 2026-12-04
 Parent archive checkpoint a22a7a7a5f5cca9bda2202a1c46f07602b1a606d. Added prototype/index.html, style.css, league.js and README. Modern mission, original dispatch, Power Move private draft and Field Guide lead; historical archive is a secondary reference. Actual archive data drives counts, search, review filters, pagination and project search. 12/12 pure model checks passed on canonical data (249 records, 86 reviews, 37 project rows, 6 dossier links); DOM/runtime browser, HTTP, keyboard and responsive verification not performed. Standalone archive validator not run. No deployed website, real member service, submissions, tracking, outreach or paid infrastructure. Owner visual approval pending. Proposed design is not a locked baseline. See prototype/README.md for local launch and outstanding tests. D008 preserved. Next product action: actual browser and accessibility QA before owner review; next archival batch unchanged.
+
+## Batch 008 — 2026-12-04
+Parent checkpoint e1a3c6a2d4c04c3729524ee184db4e9957d3fba5. Full available texts 062,063,067–069,071–074,086–088 read: 12 new reviews, 97 transcript-like + 1 script-like = 98/249 (39.4%), 151 awaiting. All 86 prior reviewed records unchanged. Seven explicit partial annotations, not exhaustive. Added Magic Dumpster and viewer transcription register entries (39 rows); P002/P003 expanded; six dossiers remain incomplete. Direct Magic Satchel wiki and public archived listing inaccessible; 5 of 80 leads attempted, 0 recovered. S031–S032 search excerpts examined; 32 source entries. All 249 metadata and 80 mappings match pinned source. No videos viewed, rights clearance, outreach, deployment or personal data collection. Standalone validator remains unexecuted at this checkpoint; equivalent connector checks passed. Next 089–100 and product verification separately. D008 unchanged; user delegates implementation judgment but no external launch or member collection inferred. See current main for containing checkpoint.

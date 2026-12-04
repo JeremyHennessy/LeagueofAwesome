@@ -40,3 +40,5 @@ Batch 005 supersedes previous queue: next 032–042 and anchors 076–079,082,08
 Batch 006: owner directive D008 governs modern design; consult MODERN_LEAGUE.md. Archive next 044–055, plus project leads from new reviews. Distinguish history from contemporary action; no automatic recreation of old projects. Follow STATUS.md.
 
 Batch 007: next unresolved records 062–063,067–069,071–074,086–088. D008 reaffirmed. King of the Comments, Summer Jamz and viewer merchandise are historical design lessons, not modern relaunch items. S028 original page attempt unsuccessful. Follow current STATUS.md.
+
+Batch 008: next 089–100. Magic Dumpster, volunteer transcription and contributor rights inform modern collaboration; no reenactment. Follow STATUS.md for precise coverage, SOURCE_REGISTER.md for retrieval evidence.

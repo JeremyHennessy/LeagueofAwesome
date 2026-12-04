@@ -70,3 +70,14 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - **Summer Jamz and Bobo twins (052–053):** a remix invitation and mock staff brainstorm illustrate shared language and creative mythology; keep fictional roles separate from real staff.
 - **Dissent and different forms of belonging (049,052):** one viewer misses the earlier content and another reports difficulty onboarding friends. The Council must welcome both creators and quiet observers, explain traditions and listen to criticism.
 - **Sustainable creativity (050,054–055):** acknowledges funding needs and evolves toward viewer-written formats. Avoid treating historical creative participation as costless or unanimous.
+
+## Eighth review batch — protect the contributors, not the institution's ego
+
+- **Kindness beyond coolness (062):** personal reflection distinguishes happiness and friendliness from status through envy. Modern participation is not a prestige contest.
+- **Belonging and reversible co-authorship (063):** reflects on context and belonging, then proposes smaller contributions and preserves displaced ideas through the Magic Dumpster. Use the mechanism, not the historical challenge.
+- **Recourse (068):** critique of institutional grievance channels includes an explicit objection to directing anger at workers. A future community needs usable appeals and correction paths.
+- **Attention and transparency (069,071):** sustained attention matters; not denying something is not sufficient transparency.
+- **Abuse-resistant governance (072):** consider how a future decision-maker with different intentions could use the same power. Apply to Council roles, moderation and data permissions; historical civic views are not a modern political platform.
+- **Invisible labor (074):** contemporary acknowledgment of volunteer transcribers, supported by S009 p. 1. Do not infer every mirror record has an authenticated origin.
+- **Contributor ownership (087–088):** dated platform critique highlights commercialization and rights. Modern policy should request only necessary permission and explain it before submission.
+- **Magic Satchel (088):** diplomatic satire and emerging metaphor; original wiki unavailable, later episodes pending.

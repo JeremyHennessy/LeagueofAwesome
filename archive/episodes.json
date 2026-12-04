@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 85,
+    "transcript_reviews": 97,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 86,
-    "known_partial_text_reviews": 6,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–007; prior records may also have gaps."
+    "available_text_reviews": 98,
+    "known_partial_text_reviews": 7,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–008; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -1272,10 +1272,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2783,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Distinguishes being considered cool through others' envy from enjoying one's life and treating others well. A viewer's observation about Minneapolis prompts discussion of friendliness and honest emotion; an emailed railway sign is given a playful interpretation. This directly attests a viewer-submitted sign, not the accuracy of its comic reading. The host's impressions of residents are personal, not population evidence.",
+      "themes": "happiness versus status; kindness; emotional authenticity; viewer creativity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Alternate interpretations of signs"
+      ]
     },
     {
       "id": "zefrank-theshow-063",
@@ -1284,10 +1292,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2952,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel and Las Vegas architecture lead to a reflection on context, loneliness and belonging. Announces a revised Fabuloso Friday: contributions of at most fifteen seconds, a vote the following Thursday, one minute of selected material and limits on props and nudity. Introduces a Magic Dumpster instruction to move rather than erase another contributor's work. Rules are host-reported; original wiki and ballots remain unavailable.",
+      "themes": "belonging; bounded co-authorship; preservation of ideas; participatory iteration",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Magic Dumpster",
+        "Fabulosos"
+      ]
     },
     {
       "id": "zefrank-theshow-064",
@@ -1332,10 +1349,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2228,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Comic dialogue considers accusations of selling out and proposes asking the community what it wants. Historical political commentary criticizes partisan posturing; a science story becomes a joke about research participation. The closing introduces a commercialization segment but the available text stops before its contents. Neither a poll result nor specific sponsorship terms are established.",
+      "themes": "community consultation; sustainability; criticism across affiliations; participation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Selling out / buying in",
+        "Knowledge",
+        "Bonesaw"
+      ]
     },
     {
       "id": "zefrank-theshow-068",
@@ -1344,10 +1370,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2316,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An airline's reported response to a travel grievance leads into a dialogue about institutional recourse and the unfairness of taking frustration out on frontline workers. The host reminds viewers to complete the next Fabuloso contribution. A neighborhood encounter is recorded at the end. This source supports a concern with accountable grievance channels, not a verified account of legal entitlements or airline policy.",
+      "themes": "institutional recourse; empathy; accountability; follow-through",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Neighborhood encounters",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-069",
@@ -1356,10 +1391,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2193,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An intentionally fragmented delivery criticizes news that solicits intense attention for rapidly disappearing subjects. Historical commentary notes a software leader's announced turn toward philanthropy and invents absurd commercial vaccine plans. Those plans are explicitly fictional jokes, not factual claims about vaccines or public-health organizations. Modern lesson: sustained attention rather than manipulative engagement.",
+      "themes": "attention stewardship; public benefit; media literacy; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Are the new viewers gone yet?",
+        "Shark Reef",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-070",
@@ -1390,10 +1434,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2699,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Personal Monday frustration and comic self-reflection precede a historical report about philanthropic giving and scrutiny of international financial-data access. The host distinguishes a lack of denial from actual transparency. Closes with a reported chess move to c4 and asks whether stakes have been settled; no terms established here.",
+      "themes": "transparency; public benefit; accountability; collective strategy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Chess",
+        "Knowledge",
+        "Duckies"
+      ]
     },
     {
       "id": "zefrank-theshow-072",
@@ -1402,10 +1455,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4474,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Responds to a viewer's exclusionary voting suggestion by distinguishing literacy from the ability to understand and discuss ideas. The host proposes judging institutional powers by how a future leader with opposing views could use them, rather than merely by current intent. Ends with a reported chess move to c3. Historical political/legal claims are not independently verified; the general abuse-resistance principle is an interpretation for the League.",
+      "themes": "inclusive participation; checks and balances; abuse resistance; dissent",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Fabuloso Chess"
+      ]
     },
     {
       "id": "zefrank-theshow-073",
@@ -1414,10 +1475,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3225,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Credits a viewer for introducing chessboxing and discusses historical diplomacy, international transaction privacy and circular official explanations. Closes with a reported chess move to f3. The sports reference is not evidence of a League-organized chessboxing event. The enduring relevance is the scrutiny of evasive explanations and privacy across jurisdictions.",
+      "themes": "cross-border communication; privacy; skepticism; audience contributions",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Chess",
+        "Sports Racers",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-074",
@@ -1426,10 +1496,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4010,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Explicitly acknowledges that viewers are transcribing the show and challenges them with comic nonsense syllables. Historical commentary questions accountability and the use of emotionally charged issues to justify broad powers. The closing includes a reported pawn move to e3. This is direct evidence of contemporary audience transcription labor, but not proof that the current mirror is complete or authentic to the original wiki revision.",
+      "themes": "credit for invisible labor; provenance; privacy; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer transcriptions",
+        "Fabuloso Chess",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-075",
@@ -1659,10 +1738,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4912,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Uses an overheard diplomatic exchange as an opening for historical commentary on the Israel–Hezbollah conflict, civilian consequences and concern that force can perpetuate the conditions for further violence. This is the host's dated analysis, not independent verification of events or endorsement of a current political position. No community project announced in this record.",
+      "themes": "human consequences; peaceful dialogue; complexity; historical commentary",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge",
+        "Historical diplomacy commentary"
+      ]
     },
     {
       "id": "zefrank-theshow-087",
@@ -1671,10 +1758,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3844,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Parodies a retailer's youth-oriented social site and its commercial presentation of personal creativity, raising questions about ownership, advertising, consumer conformity and moderation. The host reports submitting a critical profile and receiving a response, not independently verified. Modern application: avoid turning members into advertising inventory or demanding broad rights to their contributions.",
+      "themes": "creative independence; commercialization; consent; platform incentives",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "MySpace-era platform commentary",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-088",
@@ -1683,10 +1778,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5068,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Critiques the broad content license described in historical YouTube terms and uses mock rights language as a joke. Other commentary concerns legal checks on authority, civilian relief and a diplomatic satchel, giving rise to the Magic Satchel motif. The dated terms and historical claims are not current legal or political guidance; the satchel is a metaphor, not an established project or actual object of the League.",
+      "themes": "contributor rights; accountability; humanitarian concern; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Magic Satchel",
+        "Contributor ownership",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-089",

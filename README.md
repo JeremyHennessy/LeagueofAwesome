@@ -10,8 +10,8 @@ The original show is our source of character and principles, not a list of proje
 [Prototype code and local preview instructions](prototype/README.md). Modern missions and Power Moves lead the experience; archive data powers the research library. Model checks passed; browser QA and release approval pending. Not deployed.
 
 ## The archive
-- [Episode index](archive/episodes.json): 249 dated source records, 86 individually reviewed available texts (85 transcript-like, 1 script-like), 0 videos independently reviewed.
-- [Projects and culture](archive/projects.md): 37 entries; six in-progress project dossiers; further discovery required.
+- [Episode index](archive/episodes.json): 249 dated source records, 98 individually reviewed available texts (97 transcript-like, 1 script-like), 0 videos independently reviewed.
+- [Projects and culture](archive/projects.md): 39 entries; six in-progress project dossiers; further discovery required.
 - [Historical wiki link index](archive/wiki-links.json): 80 exact URLs discovered in source records.
 - [Sports Racer voices](archive/voices.md): analysis of the audience farewell compilation.
 - [Participatory culture and proposed design implications](archive/culture/participatory-model.md): evidence-to-product working note.

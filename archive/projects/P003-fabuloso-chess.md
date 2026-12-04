@@ -29,3 +29,6 @@ Next: find remaining moves, original agreement, vote history and actual performa
 
 ## Batch 006 — additional selected move reports and coordination
 076 (July 5): bishop to d3; 077 (July 6): castling reported, side unknown; 078 (July 7): pawn to a3; 079 (July 10): host asks for missing move and warns about a future forfeiture, not proof of actual forfeiture; 082 (July 13): knight to c6; 084 (July 17): e4. Preserve these as reported fragments, not a reconstructed complete legal score. D008: use the game as evidence about collective strategy and follow-through; no automatic chess rematch planned.
+
+## Batch 008 — additional move fragments
+071 (June 26): pawn to c4, asks whether stakes decided; 072 (June 27): knight to c3; 073 (June 28): knight to f3; 074 (June 29): pawn to e3. These are source-reported fragments, not a complete game reconstruction. No original forum recovered.

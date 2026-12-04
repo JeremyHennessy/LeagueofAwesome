@@ -1,6 +1,6 @@
 # Sports Racer project and culture register
 
-2026-12-04 | 37 entries (not a complete project census; some are cultural motifs or infrastructure). A confirmed entry means historical existence is supported, not that every detail is verified. Numeric episode references use the archive ID suffix. Historical wiki URLs may be dead. No personal contact data is retained.
+2026-12-04 | 39 entries (not a complete project census; some are cultural motifs or infrastructure). A confirmed entry means historical existence is supported, not that every detail is verified. Numeric episode references use the archive ID suffix. Historical wiki URLs may be dead. No personal contact data is retained.
 
 | Project / motif | Evidence status | Episode evidence or lead | Source / lead | Research note |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 | Power Moves | confirmed | 001,015,017,018,023,025,028,066,075,225,249 | [link](http://www.zefrank.com/thewiki/Power_Move) | Viewer-submitted gestures and nicknames; 015 names Thunder Claw, 017 invites submissions, 018 adds fictional eligibility; group moves and later practice pending. |
 | Ride the Fire Eagle Danger Day | confirmed recurring segment | 103,208; 108,113 (leads) | [link](http://www.zefrank.com/thewiki/Ride_the_Fire_Eagle_Danger_Day) | Topical review framing and viewer-made animation; investigate origins and distinguish segment from community challenge. |
 | Design the German kid a shirt | confirmed; dossier in progress | 058,059,085,245 | [link](http://www.zefrank.com/thewiki/Design_the_German_kid_a_shirt) | [P004 dossier](projects/P004-shirt-collaboration.md): initial appeal, reported funding, design invitation and July 18 unfinished-project reminder; delivery unverified. Protect recipient privacy. |
-| Magic Satchel | linked lead | 088,090 | [link](http://www.zefrank.com/thewiki/magic_satchel) | Determine whether recurring lore or participatory project. |
+| Magic Satchel | confirmed historical motif; later development pending | 088; 090 lead | [link](http://www.zefrank.com/thewiki/magic_satchel) | 088 establishes a diplomatic metaphor; later references unresolved. Not yet established as a project. |
 | Crystal Ball | linked lead | 097 | [link](http://www.zefrank.com/thewiki/Crystal_Ball) | Determine original meaning and scope. |
 | Snapping Fairies | linked lead | 127 | [link](http://www.zefrank.com/thewiki/Snapping_fairies) | Recover original context and distinguish from project if necessary. |
 | Happy Week | confirmed | 127,132 | [link](http://www.zefrank.com/thewiki/happy_week) | Viewer-requested thematic week enforced within the fictional League framing; inspect intervening episodes. |
@@ -36,11 +36,13 @@
 | League Hall of Fame | fictional recognition motif | 039 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Bob Ross referenced within comic lore; not historical affiliation. |
 | Sarcastic Barcelona Thursday | confirmed audience-led format | 039,040 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Proposal and performance, including wrong-comment self-correction. |
 | Comment King of the Hill / King of the Comments | confirmed announced interactive experiment; outcome pending | 041,046–048; 052 catalogue lead | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | 048 announces clickable King and changing rules. Catalogue implies later suspension; 052 text does not confirm it. Actual interface and outcome unresolved. |
-| Alternate interpretations of signs | confirmed audience prompt; submissions unresolved | 038,045; S023 | [2007 proceedings](https://www.academia.edu/5546259/Record_of_the_Communications_Policy_Research_Forum_2007) | 045 explicitly asks viewers to interpret a sign; locate submissions and results. |
+| Alternate interpretations of signs | confirmed audience prompt and reported submission | 038,045,062; S023 | [2007 proceedings](https://www.academia.edu/5546259/Record_of_the_Communications_Policy_Research_Forum_2007) | 045 invites interpretations; 062 reports a viewer's emailed sign photo and comic interpretation. Artifact rights and broader corpus unresolved. |
 | Criticism forum | announced forum | 082 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Host says dedicated critical forum created; no posts or forum access verified. |
 | Viewer-designed shirts / merchandise | announced collaborative commercial initiative | 048; 058,059 related | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Gallery submissions and creator-support profit intention stated; actual sales, designs and permissions unresolved. Distinct from individual shirt assistance. |
 | Summer Jamz remix invitation | confirmed invitation; outputs pending | 052; S009 p. 2 | [Newman](https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf) | Invites new songs from track; scholarly source explains shared in-jokes. No audio or lyrics retained. |
 | Mock editorial staff / Bobo twins | fictional recurring format | 052,053 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Comic representation of brainstorming; not evidence of actual employees. |
+| Magic Dumpster | confirmed collaborative workflow instruction | 063; P002 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Move removed contributions to a separate location rather than erase them; wiki operation and retained drafts unverified. |
+| Viewer episode transcription | confirmed historical community practice | 074; S009 p. 1 | [Newman](https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf) | Host acknowledges ongoing viewer transcription; provenance, original revisions and individual credits unresolved. |
 
 For every project, ultimately capture first call, rules, dates, contributor credits where public and appropriate, artifacts, verified outcomes, contradictions, preservation rights and a separate modern adaptation. Distinguish series projects from adjacent Ze Frank work (pre-2006 and post-2007).
 

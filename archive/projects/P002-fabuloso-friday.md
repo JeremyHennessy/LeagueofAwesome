@@ -32,3 +32,6 @@ Episode source: [S001](https://github.com/jphastings/zefrank-theshow-20years/blo
 
 ## Batch 007 — development before the first episode
 054 (June 1) announces audience guidance for the next week's production after comment confusion; the source is partial. 055 (June 2) confirms the next Friday show will be viewer-created. This precedes the formal June 5 invitation (056). 049 records a viewer's concern that comments had displaced the content. The revival should preserve different levels of participation and avoid assuming all members want to co-author every output. No original project relaunch planned under D008.
+
+## Batch 008 — revised collaborative format and preservation
+063 (June 14) invites segments at most 15 seconds, voting the next Thursday, one minute of selected material, limited props and no nudity. Contributors are instructed to transfer removed ideas to the Magic Dumpster instead of deleting them. 068 reminds the Fabulosos to finish; 070 reports the one-minute format but omits the contributed minute. Original revision history, selected submissions, votes and video remain unrecovered. Modern lesson under D008: reversible collaborative editing, attribution and inclusive bounded contributions, not a repeat of the old script-writing challenge.
