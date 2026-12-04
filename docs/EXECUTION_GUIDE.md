@@ -73,3 +73,6 @@ Batch 020: pinned S001 available-text review complete, 249/249. Do not restart c
 
 ## Current restart checkpoint — post-census
 Use master plan section 7 and AGENTS current transition. All 249 pinned available texts reviewed. Next research: closure evidence for P007/P010/P013/P016/P019/P020/P021 and voices, 15 earlier fidelity annotations, 64 untouched wiki leads, 26 incomplete dossiers, audiovisual access and synthesis. Next product: contrast and assistive-technology QA of verified static baseline, followed by reversible modern-first participation improvements. 18 packaged browser groups and actual public mobile smoke passed on 3b489fa; no full accessibility certification. No new membership authorization.
+
+## Current restart — fidelity annotations complete
+Follow master section 8. All 249 available-text reviews now have source/material/completeness metadata; 30 known partial, 219 unknown. Seven closure dossiers and voices updated; 61 exact wiki leads remain untouched (19/80 attempted, none recovered). Prioritize bounded wiki batches, independent project evidence, audiovisual/census gaps, canon synthesis and rendered accessibility. Palette gate and live mobile smoke passed in 47397745706; current archive changes require a fresh release check. Develop useful private contribution pathways next; no new service or outreach authority.
