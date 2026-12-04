@@ -20,3 +20,6 @@ Invite a range of voluntary creative contributions in original formats; specify 
 
 ## Batch 017
 195 renews the request for animations, and 199 describes a Friday intro. Continued invitations and source-described results do not prove attribution, rights or artifact recovery.
+
+## Closure evidence — March 2007
+233 (February 23) requests more animations for the last three Fridays; 238 (March 2) requests two more. 248 (March 16) describes two final stop-motion introductions, one using sand art and one using pixel-art kits, followed by the host's thanks to contributors. Source-described creative outcomes, not viewed footage or a complete credits list. Dossier remains incomplete; modern prompts should welcome varied materials and abilities, use original assets and avoid requiring historical reenactment.
