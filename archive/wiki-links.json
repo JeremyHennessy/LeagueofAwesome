@@ -1,0 +1,695 @@
+{
+  "schema_version": 1,
+  "source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+  "notes": "Exact historical links mechanically discovered in transcript HTML. Not a verified live wiki crawl, not a member directory; do not harvest identities from linked pages.",
+  "unique_exact_urls": 80,
+  "links": [
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#Sports_Racer",
+      "episode_ids": [
+        "zefrank-theshow-001",
+        "zefrank-theshow-032",
+        "zefrank-theshow-043",
+        "zefrank-theshow-064",
+        "zefrank-theshow-065",
+        "zefrank-theshow-066",
+        "zefrank-theshow-070"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#Power_Moves",
+      "episode_ids": [
+        "zefrank-theshow-001",
+        "zefrank-theshow-066"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Sports_Racer",
+      "episode_ids": [
+        "zefrank-theshow-003",
+        "zefrank-theshow-015",
+        "zefrank-theshow-020",
+        "zefrank-theshow-042",
+        "zefrank-theshow-052",
+        "zefrank-theshow-091",
+        "zefrank-theshow-093",
+        "zefrank-theshow-094",
+        "zefrank-theshow-103",
+        "zefrank-theshow-109"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Power_Move",
+      "episode_ids": [
+        "zefrank-theshow-003",
+        "zefrank-theshow-109",
+        "zefrank-theshow-114",
+        "zefrank-theshow-121",
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_03-20-06",
+      "episode_ids": [
+        "zefrank-theshow-003"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Sports_Racers",
+      "episode_ids": [
+        "zefrank-theshow-004",
+        "zefrank-theshow-014",
+        "zefrank-theshow-049",
+        "zefrank-theshow-074",
+        "zefrank-theshow-076",
+        "zefrank-theshow-078",
+        "zefrank-theshow-080",
+        "zefrank-theshow-084",
+        "zefrank-theshow-085",
+        "zefrank-theshow-086",
+        "zefrank-theshow-087",
+        "zefrank-theshow-088",
+        "zefrank-theshow-089",
+        "zefrank-theshow-090",
+        "zefrank-theshow-091",
+        "zefrank-theshow-092",
+        "zefrank-theshow-095",
+        "zefrank-theshow-098",
+        "zefrank-theshow-102",
+        "zefrank-theshow-104",
+        "zefrank-theshow-105",
+        "zefrank-theshow-106",
+        "zefrank-theshow-107",
+        "zefrank-theshow-108",
+        "zefrank-theshow-109",
+        "zefrank-theshow-112",
+        "zefrank-theshow-113",
+        "zefrank-theshow-114",
+        "zefrank-theshow-120",
+        "zefrank-theshow-121",
+        "zefrank-theshow-123",
+        "zefrank-theshow-124",
+        "zefrank-theshow-127",
+        "zefrank-theshow-153"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Category:duckies",
+      "episode_ids": [
+        "zefrank-theshow-005",
+        "zefrank-theshow-017",
+        "zefrank-theshow-032",
+        "zefrank-theshow-033",
+        "zefrank-theshow-035",
+        "zefrank-theshow-036",
+        "zefrank-theshow-037",
+        "zefrank-theshow-051",
+        "zefrank-theshow-066",
+        "zefrank-theshow-071"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/power_move",
+      "episode_ids": [
+        "zefrank-theshow-010",
+        "zefrank-theshow-015"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Category:songs",
+      "episode_ids": [
+        "zefrank-theshow-012",
+        "zefrank-theshow-013",
+        "zefrank-theshow-036",
+        "zefrank-theshow-038",
+        "zefrank-theshow-040",
+        "zefrank-theshow-042",
+        "zefrank-theshow-043",
+        "zefrank-theshow-044",
+        "zefrank-theshow-049",
+        "zefrank-theshow-052",
+        "zefrank-theshow-056",
+        "zefrank-theshow-080",
+        "zefrank-theshow-083",
+        "zefrank-theshow-090",
+        "zefrank-theshow-097",
+        "zefrank-theshow-122",
+        "zefrank-theshow-134",
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Hard_Charger",
+      "episode_ids": [
+        "zefrank-theshow-020",
+        "zefrank-theshow-032",
+        "zefrank-theshow-093"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/The_League_of_Awesomeness",
+      "episode_ids": [
+        "zefrank-theshow-020",
+        "zefrank-theshow-091"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/S-s-s-something_from_the_Comments",
+      "episode_ids": [
+        "zefrank-theshow-021",
+        "zefrank-theshow-052",
+        "zefrank-theshow-091",
+        "zefrank-theshow-093",
+        "zefrank-theshow-094",
+        "zefrank-theshow-097",
+        "zefrank-theshow-099"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#Knowledge",
+      "episode_ids": [
+        "zefrank-theshow-032",
+        "zefrank-theshow-043",
+        "zefrank-theshow-065",
+        "zefrank-theshow-066",
+        "zefrank-theshow-070"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#S-s-s-somethin.27_From_the_Comments",
+      "episode_ids": [
+        "zefrank-theshow-043",
+        "zefrank-theshow-065",
+        "zefrank-theshow-066",
+        "zefrank-theshow-103"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#The_League_of_Awesomeness",
+      "episode_ids": [
+        "zefrank-theshow-043",
+        "zefrank-theshow-065",
+        "zefrank-theshow-066",
+        "zefrank-theshow-070"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Image:amanenajad.PNG",
+      "episode_ids": [
+        "zefrank-theshow-044"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Who%27s_That_Baby_%28Trading_Walnuts_for_Gold%3F%29_%28song%29",
+      "episode_ids": [
+        "zefrank-theshow-044"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Category:S-s-s-something_from_the_Comments",
+      "episode_ids": [
+        "zefrank-theshow-051"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Talk:Fabuloso_Friday/The_Script",
+      "episode_ids": [
+        "zefrank-theshow-060"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Annoying_Pricks",
+      "episode_ids": [
+        "zefrank-theshow-065"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show",
+      "episode_ids": [
+        "zefrank-theshow-065",
+        "zefrank-theshow-118",
+        "zefrank-theshow-153"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#Our_Dear_and_Glorious_Leader",
+      "episode_ids": [
+        "zefrank-theshow-066"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/List_of_members_of_The_League_of_Awesomeness",
+      "episode_ids": [
+        "zefrank-theshow-066",
+        "zefrank-theshow-109",
+        "zefrank-theshow-114"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_06-19-06",
+      "episode_ids": [
+        "zefrank-theshow-067",
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show#Say_the_Opposite.21",
+      "episode_ids": [
+        "zefrank-theshow-070"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/I_knows_me_some_ugly_myspace_showdown",
+      "episode_ids": [
+        "zefrank-theshow-075",
+        "zefrank-theshow-077",
+        "zefrank-theshow-078",
+        "zefrank-theshow-081",
+        "zefrank-theshow-082",
+        "zefrank-theshow-084",
+        "zefrank-theshow-085",
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Fabuloso_Chess",
+      "episode_ids": [
+        "zefrank-theshow-080",
+        "zefrank-theshow-081"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Design_the_German_kid_a_shirt",
+      "episode_ids": [
+        "zefrank-theshow-085"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/magic_satchel",
+      "episode_ids": [
+        "zefrank-theshow-088",
+        "zefrank-theshow-090"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_07-21-06",
+      "episode_ids": [
+        "zefrank-theshow-090"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Crystal_Ball",
+      "episode_ids": [
+        "zefrank-theshow-097"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/power_moves",
+      "episode_ids": [
+        "zefrank-theshow-098",
+        "zefrank-theshow-227"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/S-s-s-something_from_the_comments",
+      "episode_ids": [
+        "zefrank-theshow-100"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Ride_the_Fire_Eagle_Danger_Day",
+      "episode_ids": [
+        "zefrank-theshow-103",
+        "zefrank-theshow-108",
+        "zefrank-theshow-113",
+        "zefrank-theshow-121",
+        "zefrank-theshow-169",
+        "zefrank-theshow-177"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Fabuloso_Friday_2/Fabuloso_Chess",
+      "episode_ids": [
+        "zefrank-theshow-106",
+        "zefrank-theshow-242"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Category:The_Fabulosos",
+      "episode_ids": [
+        "zefrank-theshow-106"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show_with_zefrank",
+      "episode_ids": [
+        "zefrank-theshow-106"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show_with_zefrank#Our_Dear_and_Glorious_Leader",
+      "episode_ids": [
+        "zefrank-theshow-114"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_09-11-06",
+      "episode_ids": [
+        "zefrank-theshow-125"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/snapping_fairy",
+      "episode_ids": [
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Snapping_fairies",
+      "episode_ids": [
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_07-28-06",
+      "episode_ids": [
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/LOA",
+      "episode_ids": [
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/duckies",
+      "episode_ids": [
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/League_of_Awesomeness",
+      "episode_ids": [
+        "zefrank-theshow-127",
+        "zefrank-theshow-130",
+        "zefrank-theshow-133",
+        "zefrank-theshow-137"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Ride_The_Fire_Eagle_Danger_Day",
+      "episode_ids": [
+        "zefrank-theshow-127"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/vacuum_cleaner",
+      "episode_ids": [
+        "zefrank-theshow-127",
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/The_Show",
+      "episode_ids": [
+        "zefrank-theshow-129"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_09-19-06",
+      "episode_ids": [
+        "zefrank-theshow-131"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/The_Fabulosos",
+      "episode_ids": [
+        "zefrank-theshow-131"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/ray%27s_video",
+      "episode_ids": [
+        "zefrank-theshow-131"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_09-20-06",
+      "episode_ids": [
+        "zefrank-theshow-131"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Ray",
+      "episode_ids": [
+        "zefrank-theshow-132",
+        "zefrank-theshow-175"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Video_for_Ray",
+      "episode_ids": [
+        "zefrank-theshow-132",
+        "zefrank-theshow-208",
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/happy_week",
+      "episode_ids": [
+        "zefrank-theshow-132"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Those_Brooklyn_Stairs",
+      "episode_ids": [
+        "zefrank-theshow-140"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_08-16-06",
+      "episode_ids": [
+        "zefrank-theshow-159"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Talk:SportsRacer_Holiday_MySpace_Adoption_Program",
+      "episode_ids": [
+        "zefrank-theshow-191"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Video_for_Ray#Flirt",
+      "episode_ids": [
+        "zefrank-theshow-208"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Video_for_Ray#Sports_Racers",
+      "episode_ids": [
+        "zefrank-theshow-208"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Earth_Sandwich",
+      "episode_ids": [
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/SportsRacer_Holiday_MySpace_Adoption_Program",
+      "episode_ids": [
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Fabuloso_Friday",
+      "episode_ids": [
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/RunningFool_Trip",
+      "episode_ids": [
+        "zefrank-theshow-225"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_01-16-07",
+      "episode_ids": [
+        "zefrank-theshow-234"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Fabuloso_Friday_2/Fabuloso_Chess/Fabs_Prize",
+      "episode_ids": [
+        "zefrank-theshow-242"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/songs",
+      "episode_ids": [
+        "zefrank-theshow-242"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/Special:Booksources/0394744128",
+      "episode_ids": [
+        "zefrank-theshow-247"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_03-17-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_04-27-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_05-05-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_05-02-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_04-11-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_08-30-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_11-27-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_11-14-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_02-27-07",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_01-04-07",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_05-16-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    },
+    {
+      "url": "http://www.zefrank.com/thewiki/the_show:_04-20-06",
+      "episode_ids": [
+        "zefrank-theshow-249"
+      ],
+      "status": "historical_lead_not_retrieved"
+    }
+  ]
+}

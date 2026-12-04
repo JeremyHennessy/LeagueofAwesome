@@ -1,0 +1,28 @@
+# Research and revival execution guide
+
+## W01 — Episode census and provenance
+Use the pinned fan metadata blob as the initial 249-record denominator. Compare against date-based catalogues (248 entries) and available creator/archival listings; check the March 2007 discrepancy and any missing/special/withdrawn items. Track source versions and exact counts; never silently drop an item.
+
+## W02 — Full episode-level review
+Read all available transcripts in chronological batches, with separate track for key lore and project episodes. Capture original summaries, historical context, recurring jokes, audience activity, explicit/implicit principles, project links, content cautions and uncertainty. Do not infer creator intent. Note variants or gaps; where lawful and technically possible, compare videos against transcripts. A description record is not proof of an original manuscript, completeness or accuracy.
+
+## W03 — Project archaeology
+Expand archive/projects.md and resolve every historical link in archive/wiki-links.json where appropriate via original URLs or public web archives. Search independent contemporary journalism and public participant artifacts; record failures and alternatives. Identify project launch, participation mechanics, tangible artifacts, outcomes, dependencies and creator attribution. Search beyond explicit links for projects mentioned only in prose, episode comments, fan sites and archives.
+
+## W04 — Historical canon
+Document the fictional League, internship, Sports Racers, power moves, duckies, fire eagle, Fabulosos, ORG, comments, nicknames and rituals, with episode/date citations. Distinguish real-world community history from deliberate invented mythology. Include uncomfortable aspects of the original rather than sanitizing the archive; adapt them responsibly.
+
+## W05 — Modern Council
+Maintain council/CHARTER.md, a transparent decision record and clear historical/new-lore distinction. Build practical, voluntary, nonpartisan community missions with consent and outcome measures. No unilateral authority over humans; human approval for external commitments and material changes.
+
+## W06 — Revival platform (proposed; not deployed)
+Once archival evidence and positioning are adequate, design a searchable, accessible source-linked archive, project atlas, voluntary opt-in member skills registry, discussion and project proposals, council notices and documented results. Use human governance, privacy-by-default, anti-abuse controls and a clear unofficial attribution. Seek Ze Frank's blessing before claiming continuity or using his branding/assets. No marketing claims of endorsement.
+
+## Completion gates
+- Episode census reconciled or residual differences explicitly bounded.
+- Every identified record reviewed individually or marked unavailable with documented retrieval attempts; show coverage numerator/denominator.
+- Projects deduplicated and documented; systematic discovery methods and stopping criteria published, not a claim to know every lost contribution.
+- Lore and charter linked to source episodes; no fictional claims presented as historical fact.
+- Public site, if separately implemented, tested for actual live operation, accessibility, consent and source accuracy.
+
+Next: chronological transcript review beginning 2006-03-21 (001 and 002 already reviewed); in parallel inspect 2007-03-13 discrepancy and the project-rich episodes 060, 080, 103, 127, 132, 208 and 242. Do not overwrite current review notes without evidence.
