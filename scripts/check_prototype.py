@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Exercise the actual static League prototype against the current checkout.
+Requires Playwright and Chromium. No deployment, accounts or external requests.
+"""
+import json
+import os
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+index = json.loads((ROOT / "archive/episodes.json").read_text(encoding="utf-8"))
+episodes = index["episodes"]
+reviewed = sum(e["review_status"] in ("transcript_reviewed", "script_reviewed") for e in episodes)
+unreviewed = sum(e["review_status"] == "indexed_not_reviewed" for e in episodes)
+scripts = sum(e["review_status"] == "script_reviewed" for e in episodes)
+video = sum(e["video_review_status"] == "reviewed" for e in episodes)
+projects = len([x for x in (ROOT / "archive/projects.md").read_text(encoding="utf-8").splitlines() if x.startswith("| ")]) - 1
+assert len(episodes) > 24 and projects > 0
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, format, *args):
+        pass
+
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=str(ROOT)))
+thread = threading.Thread(target=server.serve_forever, daemon=True)
+thread.start()
+origin = f"http://127.0.0.1:{server.server_port}"
+url = origin + "/prototype/"
+checks = []
+def passed(label):
+    checks.append(label)
+    print("PASS:", label, flush=True)
+
+def monitor(context):
+    requests = []
+    context.on("request", lambda r: requests.append((r.method, r.url)))
+    context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(origin + "/") else route.abort())
+    return requests
+
+try:
+    with sync_playwright() as p:
+        options = {"headless": True}
+        if os.environ.get("CHROMIUM_EXECUTABLE"):
+            options["executable_path"] = os.environ["CHROMIUM_EXECUTABLE"]
+        browser = p.chromium.launch(**options)
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900})
+        requests = monitor(ctx)
+        page = ctx.new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        response = page.goto(url)
+        assert response is not None and response.ok
+        expect(page.locator("#total")).to_have_text(str(len(episodes)))
+        expect(page.locator("#reviewed")).to_have_text(str(reviewed))
+        expect(page.locator("#video")).to_have_text(str(video))
+        expect(page.locator("#projects-total")).to_have_text(str(projects))
+        passed("Actual HTTP page and current archive coverage")
+        expect(page.locator("#episode-list .result")).to_have_count(24)
+        page.locator("#more").click()
+        expect(page.locator("#episode-list .result")).to_have_count(48)
+        passed("Episode pagination")
+        search = page.get_by_label("Search episodes, dates or themes", exact=True)
+        first_date = episodes[0]["date"]
+        search.fill(first_date)
+        expect(page.locator("#episode-list")).to_contain_text(episodes[0]["id"])
+        search.fill("unlikely-exact-test-no-matches-7f1c2")
+        expect(page.locator("#episode-list .result")).to_have_count(0)
+        expect(page.locator("#episode-count")).to_have_text("Showing 0 of 0 matching records.")
+        expect(page.locator("#more")).to_be_hidden()
+        passed("Date search and empty search")
+        search.fill("")
+        filt = page.get_by_label("Review status", exact=True)
+        for status, expected in (("reviewed", reviewed), ("indexed_not_reviewed", unreviewed), ("script_reviewed", scripts)):
+            filt.select_option(status)
+            expect(page.locator("#episode-count")).to_have_text(f"Showing {min(24, expected)} of {expected} matching records.")
+        passed("All review filters")
+        filt.select_option("all")
+        page.get_by_label("Search historical projects and motifs", exact=True).fill("Earth Sandwich")
+        expect(page.locator("#project-list h3").filter(has_text="Earth Sandwich").first).to_be_visible()
+        page.get_by_label("Search historical projects and motifs", exact=True).fill("")
+        expect(page.locator("#project-list .result")).to_have_count(projects)
+        passed("Project search and complete register")
+        before = len(requests)
+        page.get_by_label("Something I can offer", exact=True).fill("Explain an idea")
+        page.get_by_label("Who or what could benefit?", exact=True).fill("A learner")
+        page.get_by_label("One small next step", exact=True).fill("Write a short guide")
+        page.get_by_role("button", name="Create my private draft").click()
+        expect(page.locator("#draft")).to_have_value("My power move: Explain an idea\nWho or what it could help: A learner\nOne small next step: Write a short guide")
+        assert len(requests) == before, requests[before:]
+        assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+        assert not any(not u.startswith(origin + "/") or m != "GET" for m, u in requests), requests
+        passed("Private draft: no submission or browser storage")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        assert not errors, errors
+        passed("Desktop width and no uncaught page errors")
+        # Fresh page: keyboard navigation and responsive layouts.
+        for width in (390, 320):
+            mobile = browser.new_context(viewport={"width": width, "height": 844}, is_mobile=True, device_scale_factor=1, has_touch=True)
+            monitor(mobile)
+            mp = mobile.new_page()
+            mp.goto(url)
+            expect(mp.locator("#total")).to_have_text(str(len(episodes)))
+            assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"Horizontal overflow at {width}px"
+            expect(mp.get_by_role("heading", level=1)).to_be_visible()
+            mobile.close()
+        passed("Responsive width at 390px and 320px")
+        fresh = ctx.new_page()
+        fresh.goto(url)
+        fresh.keyboard.press("Tab")
+        expect(fresh.get_by_role("link", name="Skip to content")).to_be_focused()
+        fresh.keyboard.press("Enter")
+        assert fresh.evaluate("location.hash") == "#main"
+        passed("Keyboard skip link")
+        # Simulate an unavailable archive without performing any external fetch.
+        failure = browser.new_context()
+        monitor(failure)
+        failure.route("**/archive/episodes.json", lambda route: route.fulfill(status=503, body="Unavailable"))
+        fp = failure.new_page()
+        fp.goto(url)
+        expect(fp.locator("#episode-count")).to_contain_text("Archive could not load.")
+        expect(fp.locator("#project-count")).to_contain_text("Project data could not load.")
+        passed("Explicit archive fetch failure")
+        failure.close()
+        ctx.close()
+        browser.close()
+finally:
+    server.shutdown()
+    server.server_close()
+    thread.join(timeout=2)
+print(f"PASS: {len(checks)} browser check groups. No full accessibility audit, public deployment or live community implied.")

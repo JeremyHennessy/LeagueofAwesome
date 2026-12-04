@@ -18,11 +18,11 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W05.1 | Define provisional Head Council | COMPLETE | council/CHARTER.md and operating handbook | Role documented as fictional/AI-assisted, accountable to humans |
 | W05.2 | Human-reviewed charter and governance | PROPOSED | Provisional charter only | Ratification, moderation, appeal and conflict policies |
 | W05.3 | Dispatches, decision and correction records | IN_PROGRESS | Charter dispatch and initial DECISIONS.md | Maintain evidence and separate historical/new lore |
-| W06.1 | Repeatable repository validation | IN_PROGRESS | One-time full index/link consistency audit; portable validator added | Run validator on actual files; repeat on every material batch |
+| W06.1 | Repeatable repository validation | IN_PROGRESS | Full direct index/link checks; portable validator and CI entry added | Verify actual workflow outcome and rerun per material batch |
 | W06.2 | Provenance/retrieval record | IN_PROGRESS | SOURCE_REGISTER.md expanded with retrieved and unavailable sources | Record actual dates/outcomes, rights, version and source quality |
 | W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 6 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
-| W07.1 | Website information architecture and design | IN_PROGRESS | D008 modern-first prototype at prototype/; not browser-tested or owner-approved | Local browser preview, accessibility checks and owner review |
-| W07.2 | Searchable archive and project atlas | IN_PROGRESS | Implemented static data-driven search, filters, pagination; 12/12 pure model checks passed against canonical archive | Browser execution and end-to-end UI verification pending |
+| W07.1 | Website information architecture and design | IN_PROGRESS | D008 modern-first prototype at prototype/; not browser-tested or owner-approved | Executable browser harness added; inspect actual run, complete accessibility and owner review |
+| W07.2 | Searchable archive and project atlas | IN_PROGRESS | Implemented static data-driven search, filters, pagination; 12/12 pure model checks passed against canonical archive | Executable browser harness and read-only CI added; inspect actual run result |
 | W07.3 | Live deployment and accessibility QA | PROPOSED | 0 deployments | Authorization, real browser/device tests, rollback checkpoint |
 | W08.1 | Permission and affiliation clearance | OPEN | No endorsement or rights clearance | Draft respectful request; send only with authorization |
 | W08.2 | Voluntary community reconnection | PROPOSED | No outreach and no member census | Approved public invitation, opt-in and consent |
