@@ -75,3 +75,6 @@ The owner requested GitHub Pages app planning and implementation. The first rele
 
 ## Confidence, dissent and the ability to finish (020)
 229/231 reinforce varied abilities and human-scale circles. 244 supports a private mission starter that makes the next action attainable. 247 criticizes loyalty enforced through unchallengeable mythology: the Council must welcome dissent and corrections. 248–249 support deliberate endings, gratitude and independent continuation. Define successful contributions by actual purpose and evidence, not audience size or ranked popularity. Pinned-text first pass complete; independent archival verification remains open.
+
+## Zero-to-one implementation (D017)
+The first two proposed missions now have local editable starter examples connected to the existing Braincrack desk. The examples use public or permissioned information and a small time box, with evidence and consent boundaries. Never overwrite a participant's existing plan when selecting a different example. This is an original planning affordance, not a real-world mission launch, enrollment or proof of usefulness. Verification pending.

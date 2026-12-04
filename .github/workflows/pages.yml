@@ -73,3 +73,12 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: Verify live source and asset integrity
         run: python3 scripts/check_pages_live.py --sha "$GITHUB_SHA"
+      - name: Install live browser QA
+        run: |
+          python3 -m venv .live-venv
+          .live-venv/bin/python -m pip install playwright==1.57.0
+          .live-venv/bin/python -m playwright install --with-deps chromium
+      - name: Verify public browser interaction
+        run: .live-venv/bin/python scripts/check_pages_browser.py
+      - name: Reconfirm exact release after browser test
+        run: python3 scripts/check_pages_live.py --sha "$GITHUB_SHA"

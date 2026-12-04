@@ -23,4 +23,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 
 | D016 | 2026-12-04 | Implement GitHub Pages digital home as independent static public preview | Owner requested Pages planning/implementation; Council chose curated static release | Existing prototype retained; generated root and references, build/CI/deployment gates, no membership, funds or external outreach; revert product increment independently. |
 
+| D017 | 2026-12-04 | Connect first two proposed missions to the private experiment desk | Council implementation under D008/D016 | 21 actual viewport captures showed M001/M002 had no direct action. Add editable no-account starters, preserve current fields, retain CSS; add live browser verification. No member service or campaign. Revert product files independently if tests fail. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.

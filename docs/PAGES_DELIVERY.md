@@ -25,3 +25,6 @@ Rollback: revert the specific failing Pages/app commit (do not reset or discard 
 
 ## First delivery checkpoint
 Run 47388206044 succeeded; build/deploy logs confirm 42 allowlisted files, 33 rendered references, 17 browser groups and public root plus seven release asset hashes for 4cd47370f95d368de52baf6a9e6de2ea43a766c4 at 17:34:03Z. The new archive batch triggers a new release. Source Settings was successfully configured by the standard action; no owner setup is currently required. Scrolled image inspection and actual live interaction verification remain outstanding. See VERIFICATION.md.
+
+## D017 — action-oriented private preview
+M001 and M002 offer editable starter examples in the existing local experiment desk. A second starter must not overwrite entered fields or an existing draft. No mission participation is recorded; the existing draft export remains user-directed. CI now includes regression coverage and a read-only actual public mobile browser smoke after release hash verification. Verify the specific run before marking this increment live.

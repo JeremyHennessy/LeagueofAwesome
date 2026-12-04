@@ -172,6 +172,34 @@ try:
         expect(page.locator("#experiment-status")).to_have_text("Experiment fields cleared.")
         assert len(requests) == before_experiment
         passed("Experiment reset and privacy")
+        page.get_by_role("link", name="Plan a small act of help", exact=True).click()
+        assert page.evaluate("location.hash") == "#braincrack"
+        expect(page.locator("#idea")).to_have_value("Make one confusing everyday task easier")
+        expect(page.locator("#timebox")).to_have_value("15 minutes")
+        expect(page.locator("#experiment-draft")).to_have_value("")
+        expect(page.locator("#experiment-export")).to_be_disabled()
+        page.locator("#idea").fill("My own edited helpful idea")
+        page.get_by_role("link", name="Plan a shared question", exact=True).click()
+        expect(page.locator("#idea")).to_have_value("My own edited helpful idea")
+        expect(page.locator("#experiment-status")).to_contain_text("existing plan was preserved")
+        page.get_by_role("button", name="Draft my small experiment", exact=True).click()
+        draft = page.locator("#experiment-draft").input_value()
+        assert "M001 proposed mission starter" in draft and "My own edited helpful idea" in draft
+        page.get_by_role("link", name="Plan a shared question", exact=True).click()
+        expect(page.locator("#experiment-draft")).to_have_value(draft)
+        page.get_by_role("button", name="Clear experiment fields", exact=True).click()
+        page.get_by_role("link", name="Plan a shared question", exact=True).click()
+        expect(page.locator("#idea")).to_have_value("Compare one everyday question from two perspectives")
+        page.get_by_role("button", name="Draft my small experiment", exact=True).click()
+        draft = page.locator("#experiment-draft").input_value()
+        assert "M002 proposed mission starter" in draft and "Two source-linked perspectives" in draft
+        with page.expect_download() as mission_download:
+            page.get_by_role("button", name="Keep my experiment as a text file", exact=True).click()
+        assert mission_download.value.path().read_text(encoding="utf-8") == draft
+        page.get_by_role("button", name="Clear experiment fields", exact=True).click()
+        assert len(requests) == before_experiment, requests[before_experiment:]
+        assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+        passed("Mission starters: editable local plans, preservation, reset and export")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert not errors, errors
         passed("Desktop width and no uncaught page errors")

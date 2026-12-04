@@ -14,9 +14,9 @@ function projectRows(markdown){return markdown.split(/\r?\n/).filter(s=>s.starts
 
 function powerDraft(skill,benefit,firstStep){return "My power move: "+(skill.trim()||"Something I can offer")+"\nWho or what it could help: "+(benefit.trim()||"Still exploring")+"\nOne small next step: "+(firstStep.trim()||"Try one manageable experiment")}
 
-function experimentDraft(idea,trial,timebox,evidence,boundary){
+function experimentDraft(idea,trial,timebox,evidence,boundary,starter=null){
  return [
-  "THE UNFINISHED DEPARTMENT — private experiment plan",
+  starter ? "PRIVATE EXPERIMENT PLAN — "+starter+" proposed mission starter" : "THE UNFINISHED DEPARTMENT — private experiment plan",
   "Idea: "+idea.trim(),
   "First test: "+trial.trim(),
   "Time box: "+timebox,
@@ -83,6 +83,24 @@ el("power-form").addEventListener("submit",e=>{
 });
 el("power-export").addEventListener("click",()=>exportText(el("draft").value,"league-power-move.txt"));
 el("experiment-export").addEventListener("click",()=>exportText(el("experiment-draft").value,"league-experiment.txt"));
+const starters={
+ M001:{idea:"Make one confusing everyday task easier",trial:"Draft a short, accessible guide for a willing person or for my own use",evidence:"One concrete improvement; optional feedback from a willing person",boundary:"Use only my own or permissioned material. No identifying details or unsolicited contact."},
+ M002:{idea:"Compare one everyday question from two perspectives",trial:"Write a small question and compare two relevant public sources",evidence:"Two source-linked perspectives and one useful finding; note uncertainty",boundary:"Use public information or freely consented contributions. Do not collect personal information."}
+};
+let activeStarter=null;
+document.querySelectorAll("[data-mission-starter]").forEach(a=>a.addEventListener("click",()=>{
+ const starter=starters[a.dataset.missionStarter];
+ if(!starter)return;
+ const fields=["idea","trial","evidence","boundary","experiment-draft"];
+ if(fields.some(id=>el(id).value.trim())||el("timebox").value!=="30 minutes"){
+  el("experiment-status").textContent="Your existing plan was preserved. Clear experiment fields if you want to load another starter.";
+  return;
+ }
+ activeStarter=a.dataset.missionStarter;
+ for(const [id,value] of Object.entries(starter))el(id).value=value;
+ el("timebox").value="15 minutes";
+ el("experiment-status").textContent="Starter loaded. Edit any field. Nothing has been sent or saved.";
+}));
 el("experiment-form").addEventListener("submit",e=>{
  e.preventDefault();
  const fields=["idea","trial","evidence"];
@@ -91,11 +109,12 @@ el("experiment-form").addEventListener("submit",e=>{
   el(fields.find(id=>!el(id).value.trim())).focus();
   return;
  }
- el("experiment-draft").value=experimentDraft(el("idea").value,el("trial").value,el("timebox").value,el("evidence").value,el("boundary").value);
+ el("experiment-draft").value=experimentDraft(el("idea").value,el("trial").value,el("timebox").value,el("evidence").value,el("boundary").value,activeStarter);
  el("experiment-export").disabled=false;
  el("experiment-status").textContent="Draft ready. Nothing was sent or saved.";
 });
 el("experiment-form").addEventListener("reset",()=>{
+ activeStarter=null;
  el("experiment-draft").value="";
  el("experiment-export").disabled=true;
  el("experiment-status").textContent="Experiment fields cleared.";
