@@ -13,3 +13,6 @@ Exact music, backing track, submissions, authorship, licenses and later outcomes
 
 ## Batch 018 — Fun Winter
 203 describes a winter song; 206,207,209 explicitly describe winter-song remixes, supporting continued viewer contributions. S061 Apple Music listing independently catalogs the original track title under a 2007 release, not the individual remixes or rights. JoCopedia S010 search excerpt identifies a later cover. Exact linkage to the January 3 instrumental invitation remains unverified. No audio listened to.
+
+## Adjacent closure evidence — February/March 2007
+231 (February 21) reports a finished Remote Hoedown musical introduction, made by at least eight Sports Racers over the preceding months. Treat as a distinct collaborative music project (see the Remote Hoedown entry in the project register), not a proven outcome of the January instrumental invitation. 233 describes a musical greeting, 249 a musical retrospective; neither demonstrates recovery of January remix submissions. No audio reviewed. Preserve separate provenance and permissions for each creative project.
