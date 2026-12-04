@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 40,
+    "transcript_reviews": 56,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 41,
+    "available_text_reviews": 57,
     "known_partial_text_reviews": 3,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations currently cover batches 003 and 004 only; prior records may also have gaps."
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations currently cover batches 003–005; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -436,10 +436,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3951,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Questions verbal signals of sincerity and acknowledges a viewer-supplied shirt. Critiques unnecessarily complicated mobile payments and mixes zoology, medical-training technology and historical pandemic-preparedness commentary with provocative jokes. Historical scientific, financial and public-health claims remain unverified.",
+      "themes": "honesty; simplicity; audience contribution; preparedness",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racers",
+        "Knowledge",
+        "Viewer-submitted shirts"
+      ]
     },
     {
       "id": "zefrank-theshow-023",
@@ -448,10 +457,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4642,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Considers whether an ideal world leaves room for imperfect people, replies to disappointed contributors and questions about audience adoration, then critiques the gap between anatomy, danger warnings and practical sex education using a driving analogy. Includes a camera prank. Viewer dialogue is real evidence of participation, but the host's dismissive jokes are counterexamples to unconditional recognition.",
+      "themes": "imperfection; practical learning; criticism; consent boundaries",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Power Moves",
+        "Duckies"
+      ]
     },
     {
       "id": "zefrank-theshow-024",
@@ -460,10 +478,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3688,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Shows a stuffed duck and questions the convention of equating what a person does with how they earn money. Contrasts producing the show for viewers with a satirical prospect of commercializing it. Historical energy, political and science news follow. This does not establish the absence of commercial activity.",
+      "themes": "identity beyond income; creative purpose; institutional scrutiny",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Duckies",
+        "Dirty Space News",
+        "Sports Racers"
+      ]
     },
     {
       "id": "zefrank-theshow-025",
@@ -472,10 +499,21 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3667,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Celebrates a submitted four-person group power move and gives playful names. Introduces howdy as a secret recognition word for that day. A viewer's net-neutrality question leads to discussion of barriers for small online innovators. The group's visual choreography has not been independently observed.",
+      "themes": "collective creativity; recognition; open communication",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Group Power Moves",
+        "League of Awesomeness",
+        "Hard Chargers",
+        "Something from the Comments",
+        "Secret Sports Racer word"
+      ]
     },
     {
       "id": "zefrank-theshow-026",
@@ -484,10 +522,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3814,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A mock correction precedes commentary contrasting convenient online services with reported censorship and advertising technology restricting viewer choice. Historical labor and political news mix with intimate camera gags. Enduring concern: who controls information and attention; company practices today are not established.",
+      "themes": "privacy; media autonomy; correction; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Solamente gags",
+        "Duckies",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-027",
@@ -496,10 +543,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4181,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A fabricated description of the show for newcomers develops insider-oriented introductions. Discusses distribution pricing, platform friendship conventions and historical political issues. Responds to criticism of increasing absurdity by deliberately exaggerating it. The joke can build intimacy but exclude newcomers.",
+      "themes": "insider humour; newcomer barriers; criticism; creative experimentation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Are the new viewers gone yet?",
+        "Something from the Comments",
+        "Sports Racers"
+      ]
     },
     {
       "id": "zefrank-theshow-028",
@@ -508,10 +564,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4052,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "After gaming and topical news commentary, a viewer supplies a power move and criticizes earlier submissions. The host distinguishes looking impressive from using abilities for awesomeness, withholds a nickname pending that intention, and requests Sports Racer logos. This is historical evidence of purpose over status within the comedy, not a formal ethical code.",
+      "themes": "purpose over performance; participation; recognition",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "League of Awesomeness",
+        "Sports Racer logos"
+      ]
     },
     {
       "id": "zefrank-theshow-029",
@@ -520,10 +585,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5251,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A misleading newcomer introduction precedes an explicit wish for peaceful resolution of historical international tensions. Questions the scale of fuel-price measures and contested validity and institutional use of polygraphs. Visual directions and later editorial signature are present. The peace statement is evidence of the host's expressed sentiment, not the views of the entire community.",
+      "themes": "peaceful resolution; evidence; media literacy; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Are the new viewers gone yet?",
+        "Duckies",
+        "A special report on something"
+      ]
     },
     {
       "id": "zefrank-theshow-030",
@@ -532,10 +606,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4908,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The mock program about repairing Brooklyn stairs is a misleading new-viewer introduction, followed by commentary on interpreting very large spending figures, oversight and bundled policy proposals. Closes with a selected viewer-submitted Sports Racer logo. Actual art and rights have not been verified.",
+      "themes": "understandable numbers; transparency; co-created identity; insider humour",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Those Brooklyn Stairs",
+        "Are the new viewers gone yet?",
+        "Sports Racer logos"
+      ]
     },
     {
       "id": "zefrank-theshow-031",
@@ -544,10 +627,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3484,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Responds irritably to comments, then reflects on how quotation marks alter meaning and frame doubt. Historical reporting and science/technology topics follow. The ending refers to another video blog and an apparent cross-show exchange; no formal joint project established.",
+      "themes": "language framing; emotional honesty; accountability; cross-community exchange",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Dirty Space News",
+        "Duckies",
+        "Rocketboom"
+      ]
     },
     {
       "id": "zefrank-theshow-032",
@@ -1136,10 +1229,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3736,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Questions definitions of friendship and considers unexpected functions of online spaces. Launches the open Ugly MySpace contest with an entry graphic, July 14 voting date and a claimed high-value shirt prize. Recognizes a birthday power move and accepts the Fabulosos' stakes, reporting Qc2. Prize valuation is a historical claim, not an appraisal.",
+      "themes": "social experimentation; friendship; accessible participation; commitments",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Power Moves",
+        "Fabuloso Chess"
+      ]
     },
     {
       "id": "zefrank-theshow-076",
@@ -1208,10 +1310,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4498,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Historical psychedelic-study discussion leads to commentary on symbolic abstraction and recognizing patterns where none exist. Neuroscience claims are unverified and not drug-use or medical advice. Closing reminds viewers of the Ugly MySpace deadline, offers entry graphic variants and reports a chess move.",
+      "themes": "curiosity; pattern recognition; epistemic humility; project deadlines",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Fabuloso Chess",
+        "Duckies"
+      ]
     },
     {
       "id": "zefrank-theshow-082",
@@ -1232,10 +1343,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3354,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Begins Ugly MySpace voting, reports ten votes and a later final vote. Answers criticism by arguing that accessible creative tools allow ordinary people to develop skills and challenge professional standards of taste. Ends with a chess move. Montage and submissions not viewed.",
+      "themes": "creative democratization; learning by making; criticism; participatory voting",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Something from the Comments",
+        "Fabuloso Chess"
+      ]
     },
     {
       "id": "zefrank-theshow-084",
@@ -1256,10 +1376,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3620,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Names a day encouraging offering water to a homeless person during a heat wave; invitation only, not evidence of actual help. Announces Ugly MySpace winner, requests private prize claim and says the shirt design remains unfinished with a dedicated forum space. Closing reports a chess move. Historical science-policy claims remain unverified.",
+      "themes": "practical kindness; follow-through; community recognition",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Heat-wave water assistance prompt",
+        "Ugly MySpace showdown",
+        "Design the German kid a shirt",
+        "Fabuloso Chess"
+      ]
     },
     {
       "id": "zefrank-theshow-086",
@@ -1496,10 +1626,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2663,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Revisits personal resolutions and asks about viewers' own progress. A theme-park suggestion leads to criticism of treating military experience as entertainment instead of considering human consequences. Closing resigns while addressing Fabulosos; 106 clarifies the object of resignation.",
+      "themes": "self-reflection; human consequences; accountability; accepting defeat",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Chess",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-106",
@@ -1508,10 +1646,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4086,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Clarifies that the previous day's resignation concerns chess rather than the show and reaffirms the intended March 17, 2007 endpoint. The remaining historical political commentary examines a racialized term and competing explanations of public speech. Offensive historical terminology is not adopted as revival language.",
+      "themes": "clarification; bounded commitment; interpretation; inclusion",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Chess",
+        "Fabulosos",
+        "One-year commitment"
+      ]
     },
     {
       "id": "zefrank-theshow-107",

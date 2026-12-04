@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 40 |
+| Individual transcript-like record reviews | 56 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 41 |
-| Remaining indexed records awaiting available-text review | 208 |
+| Total available-text reviews | 57 |
+| Remaining indexed records awaiting available-text review | 192 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 2 |
+| Wiki URLs with documented retrieval attempt | 3 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 26 |
-| Project dossiers initiated / complete | 4 / 0 |
+| Project/culture register entries | 28 |
+| Project dossiers initiated / complete | 6 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -46,3 +46,6 @@ Parent checkpoint 878e6abb9f752ef88a033b216bc1ce3f186a1814. Read complete availa
 
 ## Batch 004 — 2026-12-04
 Parent checkpoint f874208d4a055091004e59c103339d04642b8c92. Read full available records 012–021, 057–059, 070: 14 additional transcript-like records. 40 transcript-like + 1 script-like reviews = 41/249 (16.5%); 208 awaiting. Known partial records explicitly annotated now 019, 056, 070 (prior completeness annotations not comprehensive). All 27 previous reviews retained. Recovered and inspected all four pages of S009, Michael Z. Newman's contemporary paper; no original video observation. Original Fabuloso script-discussion URL and Wayback listing attempts inaccessible, so wiki lead dispositions: 2 attempted, 0 recovered, 78 not attempted. P002 expanded with poll/revision/deadline evidence; P003 chess and P004 shirt-assistance dossiers initiated, all four dossiers incomplete. Three new project/practice leads from scholarly source, 26 rows total. Added source-linked participatory culture/product mapping; no website code or launch. All 249 IDs/dates/description lengths and all 80 wiki episode mappings checked against pinned blob; no mismatch. Standalone Python validator not executed; equivalent metadata checks performed via connector session. Next: 022–031, project anchors 081, 085, 106 and additional archival source attempts. No new rights clearance, external outreach, funds or member data collected. See current main for containing checkpoint.
+
+## Batch 005 — 2026-12-04
+Parent checkpoint 6e7a42d089e7cada01231080d17ad042c210ada9. Full available texts read for 022–031,075,081,083,085,105,106: 16 new transcript-like reviews; 56 transcript-like + 1 script-like = 57/249 (22.9%); 192 awaiting. Prior 41 records unchanged. 42 recent records annotated for material type and completeness; three known partial records, not exhaustive. P003/P004 expanded; P005/P006 initiated; 28 register rows, 6 dossiers, none complete. August 15 chess resignation and March 8 performance supported by episode and participant evidence; no complete game or audiovisual review. Three wiki leads attempted, none recovered. Full index metadata and 80 wiki mappings matched pinned source; exact-blob retrieval error resolved by refetching file with matching SHA. Standalone validator blocked by local DNS failure; equivalent checks performed. No external outreach, rights clearance, spending, member data collection or deployment. Next 032–042 and related 076–079,082,084. See current main for containing checkpoint.

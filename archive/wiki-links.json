@@ -322,7 +322,26 @@
         "zefrank-theshow-080",
         "zefrank-theshow-081"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "http://www.zefrank.com/thewiki/Fabuloso_Chess",
+          "method": "public web open; normalized HTTPS URL",
+          "outcome": "web tool reports URL inaccessible; no HTTP status or permanent loss established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200608*/http://www.zefrank.com/thewiki/Fabuloso_Chess",
+          "method": "public Wayback capture listing",
+          "outcome": "inaccessible through web tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://www.jonathancoulton.com/2007/03/09/crossover/",
+        "https://www.jonathancoulton.com/2007/08/24/ze-frank-songs/",
+        "https://joco.wiki.gg/wiki/Songs_from_Ze_Frank%27s_%22The_Show%22"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/Design_the_German_kid_a_shirt",

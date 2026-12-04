@@ -41,3 +41,13 @@ Source IDs refer to archive/episodes.json. Modern values are interpretive propos
 - **Fabuloso self-organization (058–059, June 7–8):** open wiki invitation, host-reported revisions, polls and bounded submission. See [P002](projects/P002-fabuloso-friday.md). No implication of unanimity or full representative democracy.
 - **Follow-through (070, June 23):** fictional League rules provide the comic premise for completing a chess game. The new Council can preserve the narrative principle of finishing commitments while ensuring participation is voluntary. See [P003](projects/P003-fabuloso-chess.md).
 - **Inclusion versus insider culture (S009, pp. 2–4):** contemporary analysis identifies intentionally insider-oriented humour and an amateur creative aesthetic. A modern public website should explain historical jokes and invite newcomers instead of deliberately excluding them. This is an interpretive design choice, not a historical rule.
+
+## Fifth review batch — purpose, amateur creativity and commitments
+
+- **Group power moves and secret word (025):** four-person submission recognized; howdy is a recognition joke for that day, not a permanent password or identity test.
+- **Identity beyond income (024) and purpose over impressiveness (028):** host questions defining people by their earnings and asks whether a move will serve awesomeness. These are direct historical themes, not a formal doctrine.
+- **Peaceful resolution (029):** expressed wish concerning then-current tensions; not a claim about all viewers' politics.
+- **New-viewer introductions (027,029,030):** fabricated program descriptions, including Brooklyn stairs, cultivate shared jokes. Explain them to newcomers instead of excluding people. No evidence of an actual stairs-repair initiative.
+- **Amateur experimentation (075,083,085):** accessible creative tools and open voting, see P005 and S021. Preserve creative freedom while avoiding humiliation and inaccessible design.
+- **Small kindness (085):** named water-assistance day is an invitation, not a verified humanitarian outcome.
+- **Chess follow-through (105–106,242; S018):** resignation, clarification, and subsequent performance; exact stakes fulfillment unresolved. See P003.

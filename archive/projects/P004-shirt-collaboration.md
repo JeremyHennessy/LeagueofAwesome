@@ -5,7 +5,7 @@ Historical community project; dossier in progress, 2026-12-04. The historical pr
 - 2006-06-07 (058): a comment about merchandise being too expensive prompts a humorous appeal for voluntary financial help to buy a viewer a shirt. A payment link is mentioned; it is historical, not a live donation request. The presenter also discusses lower-cost merchandise.
 - 2006-06-08 (059): the presenter reports sixty dollars in funds without an independently inspected transaction record, says the amount is sufficient, and invites the audience to design the shirt. The text states dollars; currency is not explicitly identified, so do not treat USD denomination as verified.
 - 2007-03-13 (245): an audience farewell message recalls helping buy clothes for a viewer in Germany. This is retrospective audience testimony, not proof of delivery.
-- 085 is a later transcript lead linked to the historical design wiki. It remains unread in this batch.
+- 2006-07-18 (085): host says the design is still unfinished and directs contributors to a dedicated forum. This confirms continuation after the initial appeal, not delivery.
 
 ## Mechanism and outcome
 A viewer's affordability concern became a collective micro-assistance appeal and creative design challenge. The reported total is evidence of the show's claim, not an audited financial outcome. Original submissions, design selection, recipient consent, delivery, payment destination, receipts, remaining funds and rights are unresolved. No personal data or payment details retained.

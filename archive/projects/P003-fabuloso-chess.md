@@ -17,3 +17,12 @@ A collective strategy challenge can encourage participants to explain reasoning,
 Read 081 and 106, locate earlier/later move references across the corpus, recover public original wiki/forum material if available, and independently verify performance and final game outcome. Rights to recordings and forum posts unestablished. Dossier not complete.
 
 Source episode text: [S001](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json), blob 667d6e0445d117e7e5e5e6501cee80af2df6cce2.
+
+## Batch 005 — timeline and primary participant corroboration
+- 2006-06-30 (075): host accepts stakes and reports Qc2; exact terms absent.
+- 2006-07-12 (081): reports knight to e5; 2006-07-14 (083): reports f3; 2006-07-18 (085): screen text reports bishop to e2. Selected reports do not establish a legal complete game score or board.
+- 2006-08-15 (105): resigns in closing while addressing Fabulosos. 2006-08-16 (106): explicitly clarifies resignation from chess, not the show.
+- [Jonathan Coulton's March 9, 2007 account](https://www.jonathancoulton.com/2007/03/09/crossover/) (S018) confirms covering Ze's songs on the previous day's episode, independently corroborating the March 8 performance. His [August 24 account](https://www.jonathancoulton.com/2007/08/24/ze-frank-songs/) (S019) recalls the performance and recordings. Search-result text read; actual recordings, duration and exact compliance with stakes unverified.
+- S010 fan music wiki search excerpt offers additional song metadata; page open failed. No verified complete set list.
+- S020 historical chess wiki and public archive listing attempted, both inaccessible; no conclusion of permanent loss.
+Next: find remaining moves, original agreement, vote history and actual performance. The collective win by resignation is supported by 105–106 and 242; no fabricated full game. Dossier remains incomplete.

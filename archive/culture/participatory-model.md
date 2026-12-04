@@ -16,3 +16,13 @@ Michael Z. Newman, *The Community as Artist: The Show with Ze Frank*, MIT5 confe
 The original community also used provocative jokes and some exclusive in-group language; do not reproduce those as actual membership conditions. The revival should keep humor and a sense of shared discovery while providing a clear path for newcomers.
 
 This is the first evidence-to-product mapping for W07. No application code, membership collection, deployment or permission request performed. Future prototype must use canonical archive records and accurately display review gaps. Human review and explicit release authorization remain required.
+
+## Batch 005 additions — proposed design implications
+
+- Purpose over prestige (028): mission briefs state concrete benefit or creative aim; no wealth or occupation ranking.
+- Amateur creativity (083; S021): optional workshop for rough drafts; retain accessible design and consent.
+- Welcoming newcomers (027–030): glossary explains insider jokes instead of gatekeeping.
+- Commitment clarity (105–106,242; S018): distinguish resignation, completion, reported fulfillment and independently verified results.
+- Small kindness (085): offer voluntary, consent-based local help; do not claim outcomes from an invitation.
+
+Proposals only; no application code or live community service.

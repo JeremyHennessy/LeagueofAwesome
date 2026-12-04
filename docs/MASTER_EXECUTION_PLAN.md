@@ -87,7 +87,7 @@ Product: owner-authorized working website, live release checks, accessible navig
 
 ## 5. Next run
 1. Read all controlling files and inspect current main. Compare pinned upstream metadata against the existing archive.
-2. Review full available texts for the first unresolved chronological batch in STATUS.md (after batch 004: 022–031), plus relevant project anchors as feasible. Count script-like records separately from transcripts. Write original distinct evidence-linked notes and record content gaps. Update wiki/project leads only as supported.
+2. Review full available texts for the first unresolved chronological batch in STATUS.md (after batch 005: 032–042), plus relevant project anchors as feasible. Count script-like records separately from transcripts. Write original distinct evidence-linked notes and record content gaps. Update wiki/project leads only as supported.
 3. Attempt at least one high-priority archival lead where public access is available; record the specific URL, method, date and result. If unavailable, continue with independent accessible sources.
 4. Update REQUIREMENTS, STATUS, source register and any changed archives in a single coherent commit. Run structural validation and source comparisons. Read back remote main and report exact SHA, counts, blockers and next actionable batch. If the tool/session cannot finish, commit the verified subset without inflating counts.
 
