@@ -17,3 +17,6 @@ Original gestures, creator/contributor rights, submission inventory, showdown ru
 
 ## Modern transfer (D008)
 Power Moves are an expressive invitation, not a status hierarchy, entry exam or obligation to perform. Keep useful, silly and quiet contributions equally legitimate. Do not reproduce historical footage, gestures or coercive mythology; the existing private draft tool is original contemporary functionality.
+
+## Batch 019 — deadline changes and historical criteria
+218 and 221 renew the calls; 223 names February 9 as the intended deadline; 224 (February 12) extends it by another week because the definition was unclear. 227 (February 15) describes original, portable, repeatable gestures motivated by expressive enjoyment and distinguishes them from familiar performance feats. 228 renews the call. These are historical challenge criteria and reported schedule, not an actual result, governing rule or modern gate. S064 exact plural wiki and S065 guessed showdown route inaccessible. Preserve voluntary modern practical, quiet and expressive Power Moves rather than reenactment.

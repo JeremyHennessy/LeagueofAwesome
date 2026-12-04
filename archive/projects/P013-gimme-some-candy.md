@@ -21,3 +21,6 @@ Original payment and gallery interface, complete prices, transaction records, ta
 
 ## Modern lesson
 Keep contribution distinct from purchasing status. If later approved, sustainable support requires transparent costs, explicit permissions, accessible nonfinancial participation, independent accounting and resilience to provider changes. No paid membership or fundraising implied.
+
+## Batch 019
+217 describes a commercial sponsorship; 224 describes a Valentine's extension of symbolic candy alongside a free ORG creative project, and 226 acknowledges candy. These are historical mechanisms and acknowledgements, not audited revenue or authorization for modern fundraising. See P023.

@@ -4,11 +4,11 @@
 
 ## Canonical destination
 
-Expected public URL: https://jeremyhennessy.github.io/LeagueofAwesome/ (not verified live at authoring). One canonical source: prototype/ + archive/ + selected public reference documents. Build a curated artifact rather than publish repository internals. The existing tested prototype remains unchanged. The generated root adjusts relative URLs, renders reference documents, and explicitly labels the independent public preview; no real member service or active mission.
+Verified first public preview: https://jeremyhennessy.github.io/LeagueofAwesome/ (source 4cd47370f95d368de52baf6a9e6de2ea43a766c4, run 47388206044). Latest release requires separate verification. One canonical source: prototype/ + archive/ + selected public reference documents. Build a curated artifact rather than publish repository internals. The existing tested prototype remains unchanged. The generated root adjusts relative URLs, renders reference documents, and explicitly labels the independent public preview; no real member service or active mission.
 
 ## Delivery stages
 
-1. P0 — build a root-accessible static preview, canonical search and project atlas, private local contribution/experiment tools, readable historical dossiers and Council references, release manifest and automated verification. Implemented in this increment, tests pending.
+1. P0 — build a root-accessible static preview, canonical search and project atlas, private local contribution/experiment tools, readable historical dossiers and Council references, release manifest and automated verification. Implemented; first packaged build, 17/17 browser groups and exact live asset verification passed.
 2. P1 — inspect generated desktop/mobile scrolled sections, test actual public root and release hashes, verify live interactions, contrast, keyboard and assistive technology. Fix only demonstrated defects; preserve existing style.
 3. P2 — enrich contemporary mission and contribution pathways, Field Guide, original Council dispatches and portable local planning tools. Validate with real users only with consent. Historical work continues in parallel; do not make old challenges the product backlog.
 4. P3 — propose ORG/Quack Pack collaboration with no mandatory profile, explicit visibility, exit/export, moderation, appeals and human governance. GitHub Pages is static hosting; shared accounts, messaging and persistent user submissions would require a separately approved backend and safety/privacy review. No live member service or real-world mission activation authorized here.
@@ -22,3 +22,6 @@ Workflow builds only an allowlisted site artifact, runs canonical validation and
 No account, tracking code, personal data, copied third-party scripts, audio or images. Private draft tools run only in browser memory; user-directed local export. GitHub hosting may process ordinary request logs under its own policies. No costs or domain registration authorized. No custom domain or external services selected.
 
 Rollback: revert the specific failing Pages/app commit (do not reset or discard historical research), allow workflow to rebuild prior known-good product files with current approved archive, and verify public source/asset hashes. If preview must be withdrawn, owner disables Pages in Settings. Do not describe a previous release as live without verification.
+
+## First delivery checkpoint
+Run 47388206044 succeeded; build/deploy logs confirm 42 allowlisted files, 33 rendered references, 17 browser groups and public root plus seven release asset hashes for 4cd47370f95d368de52baf6a9e6de2ea43a766c4 at 17:34:03Z. The new archive batch triggers a new release. Source Settings was successfully configured by the standard action; no owner setup is currently required. Scrolled image inspection and actual live interaction verification remain outstanding. See VERIFICATION.md.

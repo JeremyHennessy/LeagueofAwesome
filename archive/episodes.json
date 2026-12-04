@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 219,
+    "transcript_reviews": 231,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 220,
-    "known_partial_text_reviews": 18,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–018 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 232,
+    "known_partial_text_reviews": 21,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–019 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -4364,10 +4364,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3580,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Viewer questions lead to a reflection on Marcel Duchamp's account of creative work and the spectator's role. The presenter describes approaching completion as preparation to let an audience interpret and transform a work, using an irreverent childhood analogy. A later Core77 article describes the creator discussing the same theme (S063), not independent footage of this episode. Artistic interpretation is not a surrender of legal rights.",
+      "themes": "co-creation; audience agency; releasing ideas; uncertainty",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "That Makes Me Think Of",
+        "Creative act and eighty percent"
+      ]
     },
     {
       "id": "zefrank-theshow-217",
@@ -4376,10 +4384,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3435,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A commercial sponsorship acknowledgement precedes a fictional parent-child dialogue about the Super Bowl, using absurd explanations of sport, advertising, spending and social pressure. Historical sporting details and jokes are not a reliable guide to actual rules. The transferable theme is questioning costly rituals and the claim that creativity requires large budgets.",
+      "themes": "consumerism; social rituals; satire; sponsorship",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Episode sponsorship",
+        "Gimme Some Candy"
+      ]
     },
     {
       "id": "zefrank-theshow-218",
@@ -4388,10 +4404,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4319,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A musical group greeting opens the Friday segment. Historical commentary contrasts apparent progress with actual outcomes and discusses conflicts of interest in scientific communication. The host also renews the Power Move invitation and asks for additional Ray video material through the ORG. Scientific and political claims are historical reportage, not independently verified here.",
+      "themes": "accountability; creative collaboration; scientific integrity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Video for Ray",
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-219",
@@ -4400,10 +4425,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4929,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter reports Quack Attack's 8.99-second toboggan run and the source describes an introductory sequence featuring the team. This is a reported result, not an independently audited timing or ranking. An extended analogy contrasts building fixed forms with exploring changing technological conditions; community meaning arises through people's use rather than a platform's creator claiming sole authorship.",
+      "themes": "community initiative; adaptation; human meaning; co-creation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Quack Attack",
+        "That Makes Me Think Of",
+        "Waves and sandcastles"
+      ]
     },
     {
       "id": "zefrank-theshow-220",
@@ -4412,10 +4446,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3170,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A comic greeting and viewer question about clarity lead to reflection on translation between speakers' intentions and audience interpretation, followed by topical reporting. The presenter explicitly reminds contributors of the following day's deadline for Ray media and notes that a simple photograph is sufficient. This supports accessible participation and follow-through, not verification of submissions or the historical allegations.",
+      "themes": "communication; accessible contributions; deadlines",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Video for Ray",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-221",
@@ -4424,10 +4466,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5125,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's prompt leads to a satirical account of procrastination, contrasting activities that feel productive with actually doing the intended task. The closing urges timely creative submissions and Power Moves. An image containing a formula is referenced but its details are not transcribed. Treat the addiction references and comic advice as satire, not literal instructions.",
+      "themes": "procrastination; useful action; closure",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Braincrack",
+        "Procrastination",
+        "Power Move Showdown",
+        "Video for Ray"
+      ]
     },
     {
       "id": "zefrank-theshow-222",
@@ -4436,10 +4488,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3935,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A source-described montage of greetings from several countries introduces an episode about a contemporary animal-welfare dispute, using sustained wordplay and a family anecdote. The account raises questions about responsibility and commercial distribution but does not establish independent facts or endorse cruelty. The greeting illustrates global creative contributions; no original video reviewed.",
+      "themes": "global audience; ethics; humour",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-223",
@@ -4448,10 +4507,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4954,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A fictional Invisible Man greeting refers to the Giant Baby mythology. Friday political satire criticizes symbolic declarations without practical consequences, and a closing reminder identifies that day as the intended Power Move submission deadline. The invitation is historically documented, not evidence that the showdown began or ended as announced.",
+      "themes": "action versus symbolism; deadlines; mythology",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Move Showdown",
+        "Giant Baby",
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-224",
@@ -4460,10 +4528,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5296,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A physical-theatre group's greeting and a viewer question about visiting a city lead to an imaginative reflection on noticing ordinary surroundings and other perspectives. The presenter announces a further week for Power Moves because of confusion about their meaning. A Valentine's ORG project offers a no-cost creative contribution route alongside paid symbolic gifts. The referenced haiku is not supplied in the record; the activities are invitations, not verified outcomes.",
+      "themes": "perspective; inclusive participation; revision; no-cost contribution",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Move Showdown",
+        "Valentine's Day project",
+        "Gimme Some Candy"
+      ]
     },
     {
       "id": "zefrank-theshow-225",
@@ -4484,10 +4561,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2788,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Valentine's greetings and topical jokes lead to an original comic reflection on love and consumerism. The host acknowledges symbolic candy and the closing cue points to a Valentine's video in the sidebar. This is evidence of a reported presentation and media pointer, not recovered video, financial records, participation counts or permission to reuse.",
+      "themes": "love; consumerism; creative output",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Valentine's Day project",
+        "Gimme Some Candy"
+      ]
     },
     {
       "id": "zefrank-theshow-227",
@@ -4496,10 +4581,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3442,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks about recovering naivety, prompting a comic exploration of utility, beauty and fresh perspectives. The presenter then explains historical Power Move criteria: original, repeatable, portable gestures for expressive enjoyment rather than established athletic feats. These criteria describe that historical challenge, not a mandatory modern initiation. The invitation is renewed; no showdown results established.",
+      "themes": "fresh perspectives; playful expression; historical ritual",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Power Move Showdown",
+        "Necker cube"
+      ]
     },
     {
       "id": "zefrank-theshow-228",
@@ -4508,10 +4602,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4551,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A greeting uses Worst Ever humour and a comic exchange reprises the Power Move invitation. The Friday news commentary is historical and includes satire. The presenter announces the Tanga-supported puzzle competition, its intended evening start, two-week duration and promised prize. Some introductory words are explicitly unclear; no original video, puzzle list or results verified by this record alone.",
+      "themes": "puzzle collaboration; bounded challenges; creative play",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Puzzle contest / Tanga",
+        "Power Move Showdown",
+        "Worst Ever"
+      ]
     },
     {
       "id": "zefrank-theshow-229",

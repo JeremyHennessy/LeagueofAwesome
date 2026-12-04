@@ -7,7 +7,7 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 The original show is our source of character and principles, not a list of projects to repeat. [Modern League doctrine](docs/MODERN_LEAGUE.md) sets the contemporary direction, retaining and evolving core traditions such as Power Moves while proposing original missions.
 
 ## Digital home (GitHub Pages preview in development)
-[Prototype code and local preview instructions](prototype/README.md). Modern missions, Power Moves and the private Braincrack experiment desk lead the experience; archive data powers the research library. Existing 16 browser test groups passed and initial viewport screenshots inspected. [GitHub Pages delivery plan](docs/PAGES_DELIVERY.md) defines the public preview at the expected https://jeremyhennessy.github.io/LeagueofAwesome/ URL. Build/deployment/live verification pending; no membership service. [Verification evidence](docs/VERIFICATION.md).
+[Prototype code and local preview instructions](prototype/README.md). Modern missions, Power Moves and the private Braincrack experiment desk lead the experience; archive data powers the research library. Existing 16 browser test groups passed and initial viewport screenshots inspected. [Open the independent public preview](https://jeremyhennessy.github.io/LeagueofAwesome/). First packaged build, 17/17 browser groups and exact live asset verification passed in run 47388206044; [delivery plan](docs/PAGES_DELIVERY.md). No membership service. [Verification evidence](docs/VERIFICATION.md).
 
 ## The archive
 - [Episode index](archive/episodes.json): 249 dated source records; see [living status](docs/STATUS.md) for current verified review counts and audiovisual limitations.

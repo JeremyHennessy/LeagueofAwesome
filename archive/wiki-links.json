@@ -467,7 +467,24 @@
         "zefrank-theshow-098",
         "zefrank-theshow-227"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/power_moves",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "Inaccessible through web tool; HTTP status unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200702*/http://www.zefrank.com/thewiki/power_moves",
+          "method": "public Wayback listing",
+          "outcome": "Inaccessible; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/S-s-s-something_from_the_comments",

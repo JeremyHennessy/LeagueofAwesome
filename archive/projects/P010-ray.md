@@ -22,3 +22,6 @@ Episodes 129–131 describe ongoing remixes; 131 explicitly invites a wiki-creat
 
 ## Additional evidence, batch 015
 Episode 172 (November 22, 2006) explicitly thanks contributors for remixes and help with the ongoing music video. It confirms reported activity at this date; not a completed delivery claim. S039's date for the gratitude discussion differs from the pinned source.
+
+## Batch 019
+218 renews the request for media and names ORG projects as a contribution route; 220 clarifies the following day's deadline and simple-photo pathway; 221 repeats the request. These reinforce the February 7 deadline and low-barrier design, not actual individual submissions.

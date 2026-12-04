@@ -179,3 +179,11 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Quack Attack (213): reported community-initiated team entry, outcome unknown.
 - Giant Baby and Little Yellow Book (214–215): invented scripture, prophecy and origin story used to renew Power Move participation. S047 contemporary reporting corroborates the invitation and playful anti-cool purpose. Do not elevate this fictional myth into a real governing authority.
 - Power Moves (P020): open expression rather than prestige, acknowledging historical exclusionary jokes as counterexamples.
+
+## Nineteenth review batch — release, audience agency and practical action
+- 216 and later Core77 context (S063): creation includes interpretation beyond the creator; do not confuse audience agency with forfeiting rights.
+- 219: the wave/sandcastle metaphor describes technology as changing conditions to explore rather than a static imitation of old communities. Quack Attack's reported run illustrates participant initiative, not a verified official result.
+- 220–221: accessible media contributions and deadlines, plus satire about substituting preparatory activity for doing the work.
+- 223–224,227–228: the historical Power Move challenge's definition and deadline evolved. Original expressive gesture criteria are historical, not a present-day initiation rule.
+- 224,226: distinguish no-cost creative participation from financial support.
+- 228: Tanga puzzle invitation is bounded and time-specific, with original outcomes still incomplete.
