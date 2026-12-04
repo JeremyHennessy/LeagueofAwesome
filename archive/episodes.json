@@ -30,7 +30,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "First episode: topical satire contrasts optimistic news framing with lived realities and questions who benefits from technology and access to information. An irreverent greeting and power-move invitation establish an audience relationship.",
-      "themes": "media literacy; access; early rituals"
+      "themes": "media literacy; access; early rituals",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-002",
@@ -42,7 +47,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The episode compares political anecdotes with numerical evidence, jokes about celebrity and religious controversy, and turns technology and space news into comedy. It establishes the contrast between broadcast authority and a deliberately imperfect narrator.",
-      "themes": "skepticism; self-deprecation"
+      "themes": "skepticism; self-deprecation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-003",
@@ -881,7 +891,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "A viewer asks about belonging. The fictional League issues the antipodal bread challenge, provides a geographic tool, invites submissions even from people unable to complete a pair, and requires evidence to claim success. The challenge is contrasted with national borders and political rhetoric.",
-      "themes": "belonging through participation; playful international collaboration; verifiable completion"
+      "themes": "belonging through participation; playful international collaboration; verifiable completion",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Song marked by stage cue, no song text in available transcription."
     },
     {
       "id": "zefrank-theshow-044",
@@ -1316,7 +1331,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The host uses clips of a presidential press conference to question the consistency of claims about justice, democracy and corruption. The episode also acknowledges the effort needed to keep producing the show while travelling.",
-      "themes": "scrutiny of rhetoric; accountability; commitment"
+      "themes": "scrutiny of rhetoric; accountability; commitment",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-065",
@@ -1328,7 +1348,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "A critical viewer comment becomes a running joke involving mock membership bureaucracy and a humiliating challenge; the episode mixes this with science-related wordplay. Modern adaptation should preserve wit without making humiliation a membership condition.",
-      "themes": "feedback; boundaries; satire"
+      "themes": "feedback; boundaries; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-066",
@@ -1340,7 +1365,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The fictional League is depicted as distinct from the presenter, who blames it for removing a prior episode. A child's viewer-submitted gesture is celebrated and given a nickname. Historical demands for revealing photos are not appropriate requirements for a revival.",
-      "themes": "mythic editorial authority; recognition; consent"
+      "themes": "mythic editorial authority; recognition; consent",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-067",
@@ -1623,7 +1653,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "A viewer asks whether ideas are running out. The host describes how hoarding imagined perfect projects inhibits experimentation and how producing imperfect work builds experience. A chess move follows. The record has a spoken month discrepancy flagged by the transcriber; the index date is July 11.",
-      "themes": "braincrack; execution over fantasy; learning by doing; Fabuloso Chess"
+      "themes": "braincrack; execution over fantasy; learning by doing; Fabuloso Chess",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Song marked by stage cue; spoken month conflicts with index (already noted)."
     },
     {
       "id": "zefrank-theshow-081",
@@ -2091,7 +2126,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "Introduces the Fire Eagle Danger Day framing for a topical review, questioning fear-driven communication and highlighting an honorary Sports Racer's independent effort to improve emergency preparedness guidance. Treat the episode's news claims as historical commentary, not verified current facts.",
-      "themes": "Fire Eagle; practical public benefit; scrutinize risk messaging"
+      "themes": "Fire Eagle; practical public benefit; scrutinize risk messaging",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-104",
@@ -2572,7 +2612,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "A viewer asks about finger snapping and another requests a week focused on happiness rather than political news. A fictional League rule requires the latter request be honored and assigns a vacuum-cleaner costume challenge. The episode mixes experimental demonstration, absurdity and audience control.",
-      "themes": "Happy Week; community influence; vacuum cleaner challenge; mythic oversight"
+      "themes": "Happy Week; community influence; vacuum cleaner challenge; mythic oversight",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-128",
@@ -2672,7 +2717,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The host reports finding Ray and announces that a gift still needs to be made; a forum comment ends Happy Week and introduces an extended comic dispute with another programme. The recipient project and forum-driven programming are directly attested; personal conflict is not a model for modern outreach.",
-      "themes": "Ray project; community gifts; feedback; conflict boundaries"
+      "themes": "Ray project; community gifts; feedback; conflict boundaries",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-133",
@@ -4210,7 +4260,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "Viewer-made audio and introductions precede political satire contrasting negotiation with violence, including deliberately fictional news as a media-literacy joke. The video-for-Ray project has a February 7 submission deadline and distinct photo, singing and video contribution routes.",
-      "themes": "peaceful dialogue; media literacy; accessible contribution paths; project deadlines"
+      "themes": "peaceful dialogue; media literacy; accessible contribution paths; project deadlines",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Opening remix represented by a short lyric cue followed by ellipsis; not a full transcription."
     },
     {
       "id": "zefrank-theshow-209",
@@ -4552,7 +4607,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The presenter explicitly describes the show as a shared internship, enumerates eight completed or ongoing community activities and denies being the League's head. He invents comic origin stories involving monuments, historical figures and ducks, then reflects on deadlines as motivation. The inventions are fictional, not history.",
-      "themes": "bounded missions; collaborative authorship; satire of authority; finish what we start"
+      "themes": "bounded missions; collaborative authorship; satire of authority; finish what we start",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Pinned metadata and source excerpts checked against existing review; completeness cannot be established without comparison to original media."
     },
     {
       "id": "zefrank-theshow-226",
@@ -4894,7 +4954,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The host announces the Ray story is complete, recognizes a puzzle contest winner, thanks supporters and acknowledges losing the chess challenge. He must fulfill the performance stakes; the available record ends at an incomplete set-list heading, so musical details require video or another source.",
-      "themes": "accountability; honoring commitments; Ray completion report; puzzle contest; archive gap"
+      "themes": "accountability; honoring commitments; Ray completion report; puzzle contest; archive gap",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Set-list heading terminates source without a list; musical performance not transcribed."
     },
     {
       "id": "zefrank-theshow-243",
@@ -4947,7 +5012,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "An audience farewell compilation containing 80 numbered messages in the available transcript. Participants express gratitude, friendship extending offline, renewed hope and creative confidence, practical connections, intellectual curiosity, and the desire to continue contributing. Some remember the ORG, Human Baton, Earth Sandwich, vacuum cleaners and other activities. Individual testimony supports a community ethos but does not establish audience-wide prevalence or present-day attitudes.",
-      "themes": "community testimony; continued momentum; creativity; belonging; peaceful cooperation; practical connections"
+      "themes": "community testimony; continued momentum; creativity; belonging; peaceful cooperation; practical connections",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Message 79 contains an explicit blank; some messages represented only by stage descriptions."
     },
     {
       "id": "zefrank-theshow-246",
@@ -5020,7 +5090,12 @@
       "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
       "review_note": "The final Saturday episode is structured as a musical retrospective with references to earlier contributions and closes with appreciation for the audience. The ending demonstrates the significance of a finite shared commitment.",
-      "themes": "gratitude; closure; collective memory"
+      "themes": "gratitude; closure; collective memory",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "fidelity_annotation_note": "Clip list includes unidentified dates and lacks transcribed song lines in available text."
     }
   ]
 }
