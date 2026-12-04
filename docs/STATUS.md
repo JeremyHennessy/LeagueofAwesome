@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 159 |
+| Individual transcript-like record reviews | 171 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 160 |
-| Remaining indexed records awaiting available-text review | 89 |
+| Total available-text reviews | 172 |
+| Remaining indexed records awaiting available-text review | 77 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 10 |
+| Wiki URLs with documented retrieval attempt | 11 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 55 |
-| Project dossiers initiated / complete | 13 / 0 |
+| Project/culture register entries | 59 |
+| Project dossiers initiated / complete | 15 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -106,3 +106,6 @@ Parent 62bf09018bdbe4f24e0296df7f76340515771dff. Added two real-browser smoke-te
 
 ## Batch 013 — 2026-12-04
 Parent 597ae16ea673bc05ce460151f1cfca26fe24863f. Exact-parent CI run 47381224246 succeeded; job 145209570844 logs inspected: structural validation and 16/16 browser groups passed, artifact 15863719867 uploaded (201564 bytes); screenshot contents not inspected. Full available S001 records 142–153 reviewed: 159 transcript-like + 1 script-like = 160/249 (64.3%), 89 awaiting. All 148 prior reviews unchanged; 142 has explicit missing dialogue, now ten known partial annotations. P012 Worst Ever and P013 microsponsorship initiated; five new project/culture leads, 55 entries and 13 incomplete dossiers. S045/S046 contemporary accounts read; S047 LA Times article examined, reports 250th finale in contrast with 249 pinned dates and 248 catalogues; retain working 249 and investigate rather than add unsupported record. S048 search excerpt corroborates pumpkin challenge; S049 guessed wiki route inaccessible, not counted in exact corpus; S050 Sports_Racers direct and capture-listing attempts inaccessible (10/80 exact wiki leads attempted, zero recovered). All 249 metadata and 80 link mappings match pinned source. No video/audio viewed, original assets recovered, UI change, membership service or deployment. Next 154,155,156,157,158,159,160,161,162,163,164,165; new commit CI pending. Modern doctrine adds low-barrier curiosity and honest measures; screenshot inspection/contrast/assistive-technology QA remain outstanding.
+
+## Batch 014 — 2026-12-04
+Parent 52520713bf6c4c089911dd9a67dca90ff460b014. Prior CI run 47381963530 succeeded; job 145212192523 logs inspected (159 transcript-like + one script-like review; 16/16 browser groups; artifact 15864971735 uploaded). Full available S001 records 154–165 individually reviewed: 171 transcript-like + 1 script-like = 172/249 (69.1%), 77 awaiting. All 160 prior reviews unchanged; 157 has missing montage details, now 11 known partial annotations. P014 pumpkin and P015 Vloggies dossiers initiated; four new classified leads, 59 register entries and 15 incomplete dossiers. S051/S052 corroborate the award; 159/162 report nomination and delegation, actual costume footage unverified. S053 preserves original pumpkin gallery pointer; destination inaccessible. S054 contemporaneous comment references planned delegate, not attendance. S055 exact wiki direct and capture listing inaccessible (11/80 exact leads attempted, zero recovered); path date differs from referencing episode. All 249 metadata and 80 link arrays match pinned source. No audiovisual review, original media reuse, deployment or application change. Next 166,167,168,169,170,171,172,173,174,176,177,178; new CI pending. Modern doctrine adds craftsmanship, fallback plans, consent and limited representative roles.

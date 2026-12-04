@@ -54,3 +54,5 @@ Batch 011A: priority anchors 175 and 236 are now reviewed; reported shirt and Ra
 Batch 012: next 142–153. Previous 011A CI passed; current batch requires fresh verification. Ray and Human Baton source leads investigated; no media recovered. Follow current canonical statuses and STATUS.md.
 
 Batch 013: next 154,155,156,157,158,159,160,161,162,163,164,165. Increment 006 CI passed; screenshot artifact generated but not inspected. Two dossiers added and census disagreement expanded. Follow canonical unresolved status, not historical queues.
+
+Batch 014: next 166,167,168,169,170,171,172,173,174,176,177,178. Prior batch 013 CI passed; new batch requires its own check. Pumpkin gallery link and award reporting recovered as source pointers; original images and costume footage remain unavailable. Follow canonical status.

@@ -134,3 +134,12 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Gimme Some Candy (147–153): historical contributor funding and infrastructure fragility, not a modern entitlement or ranking.
 - Honest measurement (151): historical satire about confusing views, subscriptions and downloads; modern reporting must define measures and avoid manufactured popularity.
 - Perspective (142): experimental voiceover questions the viewer-presenter relationship; incomplete transcription and unknown authorship.
+
+## Fourteenth review batch — doing things well, sharing responsibility
+- Craft and intrinsic care (154): the host describes learning to value doing a task well instead of merely getting it over with. Modern contribution should allow careful work, not demand perfection.
+- Preparation (155): distinguish the wish to win from the duty to prepare for alternatives; use fallback plans.
+- Mental costume (157): imagination can enable expression without purchasing anything. No physical risk or compulsory performance.
+- Consent (158): a reported request to stop recording was respected. The Council should honor boundaries without requiring justification.
+- Representation (159,162): a community-nominated delegate and externally corroborated award show how participation can extend beyond the host. Nomination mechanics remain unknown.
+- Independent oversight (160) and non-manipulative questions (161): preserve genuine criticism and neutral feedback; historical partisan commentary is not modern doctrine.
+- Curiosity (162), stereotype counterexample (164) and insider language (165): ask real questions, welcome diverse skills, explain the joke rather than require prior knowledge.

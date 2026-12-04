@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 159,
+    "transcript_reviews": 171,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 160,
-    "known_partial_text_reviews": 10,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–013 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 172,
+    "known_partial_text_reviews": 11,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–014 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -3106,10 +3106,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3612,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A group greeting and travel observations precede a personal recollection of a childhood chore and a parent's question about doing work properly. The speaker describes shifting from merely finishing an unpleasant task to finding satisfaction in the details and doing it well. This is autobiographical testimony, not a claim of perfection. It supports care, competence and intrinsic motivation without punishment.",
+      "themes": "craftsmanship; intrinsic motivation; care; everyday curiosity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Doing it right"
+      ]
     },
     {
       "id": "zefrank-theshow-155",
@@ -3118,10 +3126,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4366,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer adapts the Knowledge ritual. The Friday segment presents period commentary about victim-blaming, economic news and conflicting political assurances. Its final discussion distinguishes winning a contest from responsibly preparing for alternative outcomes. It reminds viewers about the pumpkin challenge. Historical claims and advice remain period commentary; modern lesson is accountable preparation and dignity.",
+      "themes": "accountability; contingency planning; safeguarding; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Pumpkin carving challenge",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-156",
@@ -3130,10 +3147,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2867,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Two viewer openings and travel humour lead into Halloween sketches that use candy bargaining and collection as political metaphors. The presenter identifies this as the last day to submit pumpkin photos, giving the challenge a closure date. A black-on-black duck-themed shirt is also promoted through exaggerated exclusivity; that status joke is not a modern membership principle.",
+      "themes": "closure; creative participation; satire; consumer status",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Pumpkin carving challenge",
+        "Duckies",
+        "Viewer-designed shirts / merchandise"
+      ]
     },
     {
       "id": "zefrank-theshow-157",
@@ -3142,10 +3168,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3383,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Halloween becomes a reflection on temporary transformation: a person can adopt a playful imaginative role without purchasing a costume. The source ends by announcing a pumpkin-photo sequence followed by a music cue; it does not describe individual images. Historical policy commentary is separate from the reflection. Count the available text as reviewed but mark its closing montage details missing.",
+      "themes": "imagination; low-barrier expression; transformation; source limitation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Mental costume",
+        "Pumpkin carving challenge",
+        "Worst Ever"
+      ]
     },
     {
       "id": "zefrank-theshow-158",
@@ -3154,10 +3189,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3186,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A greeting with a rooster frames a personal account of returning to a dentist who requests that recording stop; the host reports complying. Subsequent political humour discusses how a failed joke can harm its intended message. This provides a historical consent boundary and a reminder that humour can misfire, not independent evidence of anyone's motivations.",
+      "themes": "consent; privacy; humour; audience connection",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Worst Ever"
+      ]
     },
     {
       "id": "zefrank-theshow-159",
@@ -3166,10 +3209,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5282,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A forum request for issue discussion leads to an extended fruit-smoothie metaphor for the 2006 US election, followed by an invitation to use a dedicated forum. Preserve the historical civic discussion without relaunching endorsements or political campaigning. Separately, the host asks a volunteer to represent him at the Vloggies in a supplied duck costume, requesting a forum nomination.",
+      "themes": "delegation; civic explanation; shared rituals; participation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Vloggies duck delegate",
+        "Historical election forum",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-160",
@@ -3178,10 +3230,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4362,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer opening and a Fire Eagle animation prompt a suggestion for a claymation introduction. The episode critiques historical news management and loss of independent scrutiny through the motif of removing intermediaries. Claims about particular institutions remain historical commentary, not independently verified; modern lesson is preserving independent review and feedback.",
+      "themes": "creative invitation; independent oversight; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-161",
@@ -3190,10 +3249,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4009,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The topical segment explains the misleading framing of push polls and criticizes hypocrisy in contemporary public controversies. It includes invented jokes and dated stigmatizing language; do not treat the satire or specific allegations as verified. The transferable principle is that questions intended to gather information should not manipulate respondents and governance should apply consistent standards.",
+      "themes": "media literacy; non-manipulation; consistency; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Historical election commentary"
+      ]
     },
     {
       "id": "zefrank-theshow-162",
@@ -3202,10 +3268,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3520,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting leads to encouragement to keep asking questions rather than accept dismissive explanations, then topical voting humour and responses to audience prompts, including profiling a lamppost. The source reports the community selected a duck-costumed delegate and includes a comic award acceptance thanking Sports Racers. Independent contemporary reporting supports the award; costume performance and original ballot details remain unverified.",
+      "themes": "curiosity; delegation; recognition; viewer contributions",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Vloggies duck delegate",
+        "Lamppost prompt",
+        "Worst Ever"
+      ]
     },
     {
       "id": "zefrank-theshow-163",
@@ -3214,10 +3289,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5609,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A group greeting precedes a comic misdirection from apparent political commentary to celebrity news, then a science item and reactions to the 2006 election and a reported resignation. The source illustrates the rapid, changing news cycle and playful shifts in framing. The historical numerical and political claims are not independently established.",
+      "themes": "media literacy; uncertainty; framing; changing events",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Science news"
+      ]
     },
     {
       "id": "zefrank-theshow-164",
@@ -3226,10 +3309,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3884,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A forum question about interviewing web developers prompts a mock hiring guide full of exaggerated stereotypes, fabricated technical requirements and workplace humour. It is not genuine recruitment advice. The episode is a counterexample to universal historical inclusivity; modern recruitment or participation should assess relevant contributions fairly and never reproduce stereotypes or gatekeeping.",
+      "themes": "workplace satire; audience questions; inclusion counterexample",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Forum comments",
+        "Mock hiring guide"
+      ]
     },
     {
       "id": "zefrank-theshow-165",
@@ -3238,10 +3329,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3573,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A guest greeting references a video blog and introduces deliberately confusing insider wordplay and recurring science-news comedy, followed by period political commentary about nicknames. The source explicitly extends the fictional Hard Charger naming convention. The material shows how language reinforces shared identity but can also exclude newcomers; do not treat invented enemies or offensive jokes as actual membership doctrine.",
+      "themes": "shared language; insider humour; curiosity; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Hard Chargers",
+        "Dirty Space News",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-166",

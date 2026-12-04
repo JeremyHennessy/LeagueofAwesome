@@ -34,3 +34,8 @@ Repeat on each material archive/prototype change. A green result is only evidenc
 - Tested commit 597ae16ea673bc05ce460151f1cfca26fe24863f; [run 47381224246](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47381224246), job 145209570844. Run/job success; actual logs inspected.
 - 16/16 browser groups passed at 16:55:15Z. Structural validator: 249 indexed, 147 transcript-like, one script-like review, 80 wiki URLs. Added semantic landmarks/labels/status/fragment checks and keyboard-only Power Move draft with computed focus style.
 - Artifact 15863719867, league-preview-viewport-evidence, 201564 bytes, upload succeeded. Initial viewport images configured at desktop 1440x900 and mobile 390x844/320x844; image contents not inspected. No visual approval, full accessibility or security certification, public deployment or actual membership implied.
+
+## 2026-12-04 — batch 013 CI
+- Tested commit 52520713bf6c4c089911dd9a67dca90ff460b014; [run 47381963530](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47381963530), job 145212192523. Actual logs inspected, run/job success.
+- Structural validation passed at 16:59:06Z, 249 indexed, 159 transcript-like and one script-like review, 80 wiki URLs. 16/16 browser groups passed at 16:59:54Z.
+- Artifact 15864971735, 201564 bytes, successfully uploaded. Visual contents not inspected. This does not establish full accessibility, security or release readiness.
