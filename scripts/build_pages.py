@@ -111,6 +111,58 @@ landing = landing.replace("Concept preview · Not launched", "Public preview · 
 landing = landing.replace("Independent concept preview.", "Independent public preview.").replace("campaign, donations or deployment.", "campaign or donations.")
 landing = landing.replace("No tracking or third-party scripts.", "No site analytics or third-party scripts.")
 landing = landing.replace("The League of Awesome — Concept preview", "The League of Awesome — Public preview")
+# The living editorial journal is a canonical record, not simulated activity.
+journal = json.loads((ROOT / "council/transmissions.json").read_text(encoding="utf-8"))
+entries = journal["entries"]
+if journal.get("version") != 1 or not isinstance(entries, list) or not entries:
+    raise RuntimeError("Invalid Council transmission journal")
+seen = set()
+previous_date = ""
+for entry in entries:
+    eid = entry["id"]
+    date = entry["date"]
+    if not re.fullmatch(r"[0-9]{4,}-[a-z0-9-]+", eid) or eid in seen:
+        raise RuntimeError("Invalid or duplicate transmission ID")
+    if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", date) or date < previous_date:
+        raise RuntimeError("Transmission dates must be chronological")
+    if not isinstance(entry["title"], str) or not entry["title"].strip() or not isinstance(entry["paragraphs"], list) or not entry["paragraphs"] or not all(isinstance(x, str) and x.strip() for x in entry["paragraphs"]):
+        raise RuntimeError("Empty or invalid transmission")
+    seen.add(eid)
+    previous_date = date
+def paragraphs(entry):
+    return "".join("<p>" + html.escape(x) + "</p>" for x in entry["paragraphs"])
+latest = entries[-1]
+title = html.escape(latest["title"])
+date = html.escape(latest["date"])
+# Retain the tested visual palette and supporting tools; make the real latest writing the front door.
+landing, count = re.subn(r'<h1>.*?</h1>', lambda m: '<h1>' + title + '</h1>', landing, count=1, flags=re.S)
+if count != 1:
+    raise RuntimeError("Missing landing headline")
+landing, count = re.subn(r'<p class="intro">.*?</p>', lambda m: '<p class="intro">' + html.escape(latest["paragraphs"][0]) + '</p>', landing, count=1, flags=re.S)
+if count != 1:
+    raise RuntimeError("Missing editorial introduction")
+landing = landing.replace('Founding edition · Public preview · Community not launched', 'Latest transmission · ' + date + ' · Public preview')
+landing = landing.replace('href="#missions">Explore proposed missions', 'href="transmissions/">Earlier transmissions')
+landing = landing.replace('<nav aria-label="Main navigation">', '<nav aria-label="Main navigation"><a href="#dispatch">Transmissions</a>')
+dispatch = ('<section id="dispatch" class="dispatch" aria-labelledby="dispatch-title">'
+            '<div class="section-label">A transmission from the Head Council <span>' + date + '</span></div>'
+            '<h2 id="dispatch-title">' + title + '</h2>' + paragraphs(latest) +
+            '<p><a href="transmissions/#' + latest["id"] + '">Permanent link</a> · <a href="transmissions/">Read earlier transmissions</a></p>'
+            '<p class="quiet">Original AI-assisted Council writing. The public preview does not receive replies; there is no submission or membership service.</p></section>')
+landing, count = re.subn(r'<section id="dispatch"[^>]*>.*?</section>', lambda m: dispatch, landing, count=1, flags=re.S)
+if count != 1:
+    raise RuntimeError("Missing editorial dispatch")
+articles = "".join('<article id="' + item["id"] + '" class="dispatch"><p class="section-label">' +
+                   html.escape(item["date"]) + '</p><h2>' + html.escape(item["title"]) +
+                   '</h2>' + paragraphs(item) + '</article><hr>' for item in reversed(entries))
+put("transmissions/index.html",
+    '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+    '<title>Transmissions — League of Awesome</title><link rel="stylesheet" href="../style.css"></head>'
+    '<body><a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="mast-inner"><a class="wordmark" href="../">THE LEAGUE OF AWESOME</a></div></header>'
+    '<main class="wrap" id="main"><p><a href="../">Return to the League</a></p><h1>Transmissions</h1>'
+    '<p class="small">Original Council writing, newest first. Independent AI-assisted revival. No invented community activity.</p>' +
+    articles + '</main><footer><div class="wrap">Independent preview. No reply or membership service yet.</div></footer></body></html>')
+print(f"PASS: {len(entries)} canonical Council transmissions rendered, latest {latest['id']}")
 put("index.html", landing)
 js = (ROOT / "prototype/league.js").read_text(encoding="utf-8")
 js = js.replace('"../archive/" + p.dossier', '"archive/" + p.dossier.replace(/\.md$/, ".html")')
