@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 231,
+    "transcript_reviews": 248,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 232,
-    "known_partial_text_reviews": 21,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–019 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 249,
+    "known_partial_text_reviews": 24,
+    "notes": "All 249 pinned available descriptions individually reviewed: 248 fan transcript-like records and one community script-like record. Not original manuscript authentication, complete transcript fidelity or independent video review. Partial markers not exhaustive. Census/additional-source and artifact recovery open."
   },
   "episodes": [
     {
@@ -4623,10 +4623,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5287,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Viewer requests prompt a bedtime story about a duck whose differences initially isolate it but ultimately contribute to collective safety and belonging. The tale is fiction. S047 contemporary reporting corroborates the story and reports spontaneous viewer illustrations; original drawings, attribution, rights and video unverified.",
+      "themes": "difference; belonging; creative response",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Stumpy story illustrations",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-230",
@@ -4635,10 +4643,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5078,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's magnet question becomes an association about collections, order and chaos; comic scientific analogies are not instructions. The host sets another Power Move deadline, clarifies that still photographs are insufficient and reports the Ray video finished, pending delivery. Original footage not recovered.",
+      "themes": "curiosity; flexible order; completion",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "That Makes Me Think Of",
+        "Power Move Showdown",
+        "Video for Ray"
+      ]
     },
     {
       "id": "zefrank-theshow-231",
@@ -4647,10 +4664,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5477,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Host reports completion of Remote Hoedown by at least eight Sports Racers over several months. Count and completion source-reported, audio not recovered. A reflection on entertainment, identity and looser social ties draws on Putnam's Bowling Alone; celebrity speculation is interpretation, not fact. Opening physical stunt is not a modern suggestion.",
+      "themes": "distributed authorship; social ties; changing identity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Remote Hoedown",
+        "ORG",
+        "Quack pack"
+      ]
     },
     {
       "id": "zefrank-theshow-232",
@@ -4659,10 +4685,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4416,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks about fear of flying. Personal reflections consider limits of reassurance, fear, regret and unrealized possibilities, including alternative versions of the show and a guest weather sketch. Anecdotes and comedy, not clinical advice or validated neuroscience; guest footage unreviewed.",
+      "themes": "fear; uncertainty; closure",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Forum comments",
+        "Couldabins"
+      ]
     },
     {
       "id": "zefrank-theshow-233",
@@ -4671,10 +4705,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4088,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Musical greeting and animation introduce topical satire, including invented political exchanges and questions about scientific evidence. Three Fridays reportedly remain; further animations requested and ORG Power Move challenge announced for Monday. Schedule is not proof of completion.",
+      "themes": "closure; contributions; evidence",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Power Move Showdown"
+      ]
     },
     {
       "id": "zefrank-theshow-234",
@@ -4683,10 +4725,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3797,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Distant greeting opens parody of sensational weather coverage with the imaginary street chicken. Host invites viewers to organize local farewell gatherings for March 17–24 and inexpensive gifts. Invitation and intended attendance, not verified events or a roster.",
+      "themes": "shared ritual; local initiative; closure",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Happy bye-bye internship week",
+        "Street chickens and bagged sloths"
+      ]
     },
     {
       "id": "zefrank-theshow-235",
@@ -4695,10 +4745,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3861,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Host announces March 13 viewer-led episode, requests bounded original messages addressed to fellow viewers, and explains intended compilation. Reports ORG gesture challenge underway with pairwise voting toward sixteen finalists; intends Ray delivery next day. A comic cooking demonstration closes the record. No private contact information retained.",
+      "themes": "shared authorship; closure; voting",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racer farewell messages",
+        "Power Move Showdown",
+        "Video for Ray",
+        "Pankeggs"
+      ]
     },
     {
       "id": "zefrank-theshow-236",
@@ -4729,10 +4789,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4527,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Lost baggage anecdote leads to associations about revenge, escalating retaliation and measured responses. Historical conflicts and a reported pressure-perception experiment are discussed, then the host disrupts his narrative closure. Scientific and geopolitical claims not independently checked; modern lesson is proportionate accountability, not forced forgiveness.",
+      "themes": "de-escalation; accountability; narrative",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "That Makes Me Think Of"
+      ]
     },
     {
       "id": "zefrank-theshow-238",
@@ -4741,10 +4808,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4677,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Host criticizes manipulative advertising, announces viewer candy ending the following Friday, and uses topical satire to challenge inadequate evidence. Credits two weeks of Tanga puzzles, reports approaching Power Move shortlist and renews farewell invitation. Referenced email not transcribed; medical and political claims unverified.",
+      "themes": "media literacy; closure; evidence",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Gimme Some Candy",
+        "Puzzle contest / Tanga",
+        "Power Move Showdown",
+        "Sports Racer farewell messages"
+      ]
     },
     {
       "id": "zefrank-theshow-239",
@@ -4753,10 +4830,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4043,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Animated-looking greeting precedes staged parody of online dating ads, with invented private conversations recontextualizing commercial footage. Not evidence of actual relationships or private chats. Modern relevance: context, transparency and consent; no profile details retained.",
+      "themes": "privacy; context; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Worst Ever",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-240",
@@ -4765,10 +4850,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2321,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Host reflects on camera/audience relationship and responds to improvisation question with deliberately bad instructional parody featuring a guest. Reports sixteen Power Moves remain and points to an undescribed preview. Comic advice is not literal teaching; shortlist identities and footage unverified.",
+      "themes": "collaboration; listening; audience relationship",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fifth wall",
+        "Power Move Showdown",
+        "Improvisation"
+      ]
     },
     {
       "id": "zefrank-theshow-241",
@@ -4777,10 +4871,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3901,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Viewer introduction prompts playful criticism of performance and authenticity, with offer to accept a revised version. Historical commentary asks whether discretionary authority serves reconciliation rather than favoritism. Ends with sadness about the approaching finale; no current political or legal recommendation.",
+      "themes": "revision; accountability; closure",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-242",
@@ -4801,10 +4903,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4827,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Host thanks supporters, announces the end of Gimme Some Candy on the show and a planned takeover by another service. Most merchandise is to be withdrawn; Friday satire and farewell deadline reminder follow. S066 March 11 viewer notes corroborate the announcement, not later service operation or finances.",
+      "themes": "continuity; funding transparency; closure",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Gimme Some Candy",
+        "Viewer-designed shirts / merchandise",
+        "Sports Racer farewell messages"
+      ]
     },
     {
       "id": "zefrank-theshow-244",
@@ -4813,10 +4924,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4734,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Host reports sponsorship of final week and planned proper archive, then reflects on diverse creative professions and confidence to begin unfamiliar work. Zero to one means starting a manageable action rather than waiting for a complete solution. Psychological claims and sponsorship terms not independently validated.",
+      "themes": "creative confidence; starting small; preservation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Zero to one",
+        "Archive sponsorship / handoff"
+      ]
     },
     {
       "id": "zefrank-theshow-245",
@@ -4837,10 +4956,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3050,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Springtime sketch reimagines care for one's shadow, followed by satire of consumerism and self-contradictory attempts not to consume. Described playful imitation is not an organized environmental intervention or advice to leave objects in public.",
+      "themes": "empathy; absurdity; consumption",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Warming shadows"
+      ]
     },
     {
       "id": "zefrank-theshow-247",
@@ -4849,10 +4975,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5795,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Final association exercise links opaque acting instruction to historical commentary on loyalty and independent oversight. Critiques shame, unchallengeable mythology and loyalty without checks. Period political allegations not adjudicated here; modern Council must value dissent over allegiance.",
+      "themes": "independent thinking; dissent; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "That Makes Me Think Of",
+        "Checks and balances"
+      ]
     },
     {
       "id": "zefrank-theshow-248",
@@ -4861,10 +4995,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6812,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Penultimate record thanks viewers and reports completed Power Move challenge: more than 250 entries, sixteen shortlisted and hundreds of thousands of votes; winner names absent. Host reports over 19,000 ORG members and shared-media/integration activity, inviting continued collaboration. Self-reported historical figures, not audited unique members or usage. The ORG project list is incomplete. Final animation descriptions and historical topical and guest comedy follow.",
+      "themes": "reported outcomes; continuity; gratitude",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Move Showdown",
+        "ORG",
+        "Ride the Fire Eagle Danger Day",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-249",

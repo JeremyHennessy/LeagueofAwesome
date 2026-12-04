@@ -78,3 +78,8 @@ Scope: initial viewport only; no scrolled screenshots of missions, workshop, arc
 - Canonical validator: 249 indexed, 219 transcript-like and one script-like reviewed, 80 exact wiki URLs. Curated package: 42 allowlisted release files, 33 rendered references. Packaged app tested at project subpath; 17/17 browser groups passed 17:33:42Z, including local reference/dossier links and all existing privacy, interaction and responsive checks.
 - Scrolled viewport artifact 15868404404 (1471649 bytes) uploaded, not inspected yet. Pages artifact 15868877530 uploaded.
 - 17:34:03Z live check confirmed public root and seven exact release asset hashes for source 4cd47370f95d368de52baf6a9e6de2ea43a766c4, at https://jeremyhennessy.github.io/LeagueofAwesome/. This establishes first live static preview, not full live browser interactions, accessibility certification, owner design approval or membership service. New release must be verified separately.
+
+## 2026-12-04 — batch 019 verified live
+- Source ea693f02a1bb580cb2705f370f1fbbb782c06673; [run 47388937778](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47388937778), build 145236751161, deploy 145237306255. Both success; logs inspected.
+- 249 indexed, 231 transcript-like + one script-like review, 80 wiki URLs. 45 allowlisted files, 36 rendered references. 17/17 packaged browser groups passed 17:37:59Z.
+- Artifact 15870115198 (1467540 bytes) uploaded; contents not yet inspected. At 17:38:30Z public root and seven exact release asset hashes verified at https://jeremyhennessy.github.io/LeagueofAwesome/. Separate web open inaccessible; not full live browser/accessibility review.

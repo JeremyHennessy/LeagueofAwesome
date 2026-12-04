@@ -851,7 +851,25 @@
       "episode_ids": [
         "zefrank-theshow-234"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/the_show:_01-16-07",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "Inaccessible via web tool; HTTP status unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200702*/http://www.zefrank.com/thewiki/the_show:_01-16-07",
+          "method": "public capture listing",
+          "outcome": "Inaccessible via web tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json"
+      ],
+      "notes": "Referenced from 234; embedded date differs from referencing record. Actual content unknown."
     },
     {
       "url": "http://www.zefrank.com/thewiki/Fabuloso_Friday_2/Fabuloso_Chess/Fabs_Prize",

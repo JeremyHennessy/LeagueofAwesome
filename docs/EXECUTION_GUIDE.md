@@ -68,3 +68,5 @@ Batch 018: next 216,217,218,219,220,221,222,223,224,226,227,228. Batch 017 CI pa
 D016 product increment: start GitHub Pages static preview delivery; see docs/PAGES_DELIVERY.md. Next archive remains 216–224,226–228. Product builds and actual live verification must be separately observed; no community launch.
 
 Batch 019: remaining 229,230,231,232,233,234,235,237,238,239,240,241,243,244,246,247,248. First public Pages preview verified at 4cd4737 in run 47388206044. New archive publication requires its own verification. Original artifact/rights, dossier completion and scrolled accessibility QA remain open.
+
+Batch 020: pinned S001 available-text review complete, 249/249. Do not restart completed chronological batches unless new material or corrections arise. Update remaining closure dossier anchors, then prioritize W01.2–3 census/original sources, W02.2–3 audiovisual/fidelity, W03.2–4 wiki/project source recovery, W04.2 synthesis. Continue D016 public preview in parallel. No claim of full archival completion.

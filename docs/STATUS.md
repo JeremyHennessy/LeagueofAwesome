@@ -7,18 +7,19 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 231 |
+| Individual transcript-like record reviews | 248 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 232 |
-| Remaining indexed records awaiting available-text review | 17 |
+| Total available-text reviews | 249 |
+| Remaining indexed records awaiting available-text review | 0 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 15 |
+| Wiki URLs with documented retrieval attempt | 16 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 82 |
-| Project dossiers initiated / complete | 23 / 0 |
-| Public membership or website deployments | 0 |
+| Project/culture register entries | 88 |
+| Project dossiers initiated / complete | 26 / 0 |
+| Verified public preview release checkpoints (minimum) | 2 |
+| Active public membership service | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
 
@@ -130,3 +131,6 @@ Parent 1e89b3ce47e973c3786a4b9de20cb4e7466e19f5. Batch 018 CI 47387215808 observ
 
 ## Batch 019 and first verified Pages release — 2026-12-04
 Parent 4cd47370f95d368de52baf6a9e6de2ea43a766c4. Run 47388206044 build/deploy succeeded; actual logs inspected. At 17:34:03Z public root and seven release asset hashes passed for exact parent; 42 allowlisted files, 33 rendered references, 17/17 packaged browser groups; screenshots artifact 15868404404 uploaded, contents not yet inspected. Verified URL https://jeremyhennessy.github.io/LeagueofAwesome/. This is independent preview only. Full available S001 216–224,226–228 read: 231 transcript-like + one script-like = 232/249 (93.2%), 17 awaiting. All 220 prior reviews unchanged; 21 known partial annotations (221,224,228 added). Three new classified leads, 82 entries; dossiers P021–P023 initiated (23 incomplete). Quack Attack run reported, not independently timed; Tanga launch and Valentine creative contribution evidence, Power Move extension and criteria, creative-act philosophy. S063 later Core77 article read; S064 exact plural wiki attempted (15/80, zero recovered), S065 guessed route inaccessible. All 249 source metadata and 80 mappings matched. No audiovisual review or membership service. Product code unchanged by this archival commit; new preview publication must be verified for this commit separately. Next 229,230,231,232,233,234,235,237,238,239,240,241,243,244,246,247,248; then corpus fidelity, link/dossier recovery, cultural synthesis and full scrolled visual/contrast/assistive technology QA.
+
+## Batch 020 — pinned available-text census complete
+Parent ea693f02a1bb580cb2705f370f1fbbb782c06673. Prior Pages run 47388937778 succeeded; logs inspected. 45 allowlisted files, 36 reference pages, 17/17 packaged browser groups; live root/seven release assets verified at 17:38:30Z for exact parent. All available S001 229–235,237–241,243–244,246–248 read. 248 transcript-like + one script-like = 249/249 (100% of pinned source), zero awaiting; all 232 prior reviews unchanged. 24 explicitly partial records, not exhaustive; zero video reviews and authenticated original manuscripts. Six classified leads added, 88 entries and 26 incomplete dossiers (P024–P026 new). 248 reports challenge completion and ORG scale; 229 links Stumpy to S047 report of illustrations; 231 Remote Hoedown reported complete; 235 farewell invitation; 243–244 continuity/archive announcements; 247 dissent. S066 contemporary viewer notes read, S067 exact wiki path attempt inaccessible (16/80 attempted, zero recovered). All 249 metadata and 80 link mappings matched. W02.1 pinned-text first pass accepted; broader source discovery, fidelity, audiovisual review, 64 untouched wiki leads, all dossiers, synthesis and product QA remain incomplete. Next update P007/P010/P013/P016/P019/P020/P021 and voices with closure evidence, then prioritize fidelity and project/source archaeology alongside Pages. New release requires separate verification. No member service or campaign.
