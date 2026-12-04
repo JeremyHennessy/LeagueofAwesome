@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 171 |
+| Individual transcript-like record reviews | 183 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 172 |
-| Remaining indexed records awaiting available-text review | 77 |
+| Total available-text reviews | 184 |
+| Remaining indexed records awaiting available-text review | 65 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
 | Wiki URLs with documented retrieval attempt | 11 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 59 |
-| Project dossiers initiated / complete | 15 / 0 |
+| Project/culture register entries | 65 |
+| Project dossiers initiated / complete | 16 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -109,3 +109,6 @@ Parent 597ae16ea673bc05ce460151f1cfca26fe24863f. Exact-parent CI run 47381224246
 
 ## Batch 014 — 2026-12-04
 Parent 52520713bf6c4c089911dd9a67dca90ff460b014. Prior CI run 47381963530 succeeded; job 145212192523 logs inspected (159 transcript-like + one script-like review; 16/16 browser groups; artifact 15864971735 uploaded). Full available S001 records 154–165 individually reviewed: 171 transcript-like + 1 script-like = 172/249 (69.1%), 77 awaiting. All 160 prior reviews unchanged; 157 has missing montage details, now 11 known partial annotations. P014 pumpkin and P015 Vloggies dossiers initiated; four new classified leads, 59 register entries and 15 incomplete dossiers. S051/S052 corroborate the award; 159/162 report nomination and delegation, actual costume footage unverified. S053 preserves original pumpkin gallery pointer; destination inaccessible. S054 contemporaneous comment references planned delegate, not attendance. S055 exact wiki direct and capture listing inaccessible (11/80 exact leads attempted, zero recovered); path date differs from referencing episode. All 249 metadata and 80 link arrays match pinned source. No audiovisual review, original media reuse, deployment or application change. Next 166,167,168,169,170,171,172,173,174,176,177,178; new CI pending. Modern doctrine adds craftsmanship, fallback plans, consent and limited representative roles.
+
+## Batch 015 — 2026-12-04
+Parent 70844a9a0f8926e5628dd35b6b6a495cb67a5ba2. Prior run 47382913745 succeeded; job 145215493217 logs inspected: 171 transcript-like + one script-like, 16/16 browser checks, screenshot artifact 15863639211 uploaded (contents not inspected). Full available S001 records 166–174,176–178 read: 183 transcript-like + 1 script-like = 184/249 (73.9%), 65 awaiting. All 172 prior reviews unchanged. Explicit omissions in 176,177,178 bring known partial annotations to 14. Six classified project/culture leads added; 65 entries, 16 incomplete dossiers, new P016 Fire Eagle animation. 172 gratitude inventory and 174 creative association exercise documented; 178 limited ORG test invitation distinguished from successful launch. S056 source-linked video and S058 guessed Olympics wiki/Wayback destinations inaccessible; S057 contemporary August 2007 review read, documenting continued wiki/forum use and historical archive pointers. Guessed wiki path not among 80 exact leads; 11/80 attempted, 0 recovered unchanged. S039 search excerpt gives differing gratitude episode date, retained as discrepancy. All 249 source metadata and 80 exact link mappings matched pinned version; no audiovisual review, deployment, app change or external outreach. Next 179,180,181,182,183,184,185,186,187,188,189,190; CI for new commit pending. Modern doctrine adds gratitude, bounded creativity and honest testing.

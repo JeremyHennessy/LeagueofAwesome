@@ -16,3 +16,6 @@ The reusable principle is participant-led cooperation with accessible, bounded h
 
 ## Batch 012
 S043 direct humanbaton.com and public Wayback listing attempts were inaccessible; no HTTP status or capture availability established. S042 January 7, 2007 Associated Press search excerpt describes the relay still underway and its smaller initial ride request. Full page inaccessible. Do not count as completed-journey evidence.
+
+## Additional evidence, batch 015
+Episode 172 (November 22, 2006) thanks Sports Racers for helping with the upcoming relay, supporting the planning phase before the completion reports. The named grant is also mentioned, but funding details, authority and beneficiary records remain unknown.

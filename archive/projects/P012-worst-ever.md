@@ -14,3 +14,6 @@ Original gallery URL and submissions, credits, full duration of challenge, moder
 
 ## Modern lesson
 Ordinary surroundings can prompt creativity. Offer safe, optional exercises that ask participants to notice overlooked possibilities; use original formats, consent and no ridicule of identifiable people. Avoid replicating the old gallery or challenge.
+
+## Additional evidence, batch 015
+Episode 168 (November 16, 2006) describes another gallery-sourced example, supporting continued reported participation beyond October. Original image not independently inspected.

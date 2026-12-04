@@ -143,3 +143,12 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Representation (159,162): a community-nominated delegate and externally corroborated award show how participation can extend beyond the host. Nomination mechanics remain unknown.
 - Independent oversight (160) and non-manipulative questions (161): preserve genuine criticism and neutral feedback; historical partisan commentary is not modern doctrine.
 - Curiosity (162), stereotype counterexample (164) and insider language (165): ask real questions, welcome diverse skills, explain the joke rather than require prior knowledge.
+
+## Fifteenth review batch — gratitude, curiosity and honest experiments
+- Shared imagination (166,167,170): small creative constraints and open interpretation invite contribution rather than passive consumption. Results remain unknown where no response survives.
+- Creative response (160,169,177): suggestions for animation are followed by source-described artwork; distinguish descriptions from viewed footage.
+- Reciprocity (172): explicit gratitude for the community's many kinds of contribution; no obligation to perform gratitude or compete for recognition. Named initiatives remain evidence leads until independently established.
+- Perspective (174): deliberate association of ordinary ideas can produce unexpected ways of seeing them. In the modern League, offer safe, voluntary, original exercises, not a copied show format.
+- Honest success criteria (177,178): planning and changing rules do not equal outcomes; define what counts before testing.
+- ORG (178): limited volunteer test invitation before planned expansion, not evidence of a completed rollout.
+- Community mythology (166,168,177): rituals and language build belonging, but newcomers must not be required to understand all the jokes.

@@ -19,3 +19,6 @@ A participant may choose to make another person's day easier or brighter through
 
 ## Batch 012
 Episodes 129–131 describe ongoing remixes; 131 explicitly invites a wiki-created video on September 22. Episode 135 reports over 100,000 downloads of the extended remix, not audited. S041, a March 1, 2007 contemporary post, preserves four pointers to the original episode, project and mirrored media. All four destinations were attempted and inaccessible; no audiovisual artifact recovered.
+
+## Additional evidence, batch 015
+Episode 172 (November 22, 2006) explicitly thanks contributors for remixes and help with the ongoing music video. It confirms reported activity at this date; not a completed delivery claim. S039's date for the gratitude discussion differs from the pinned source.

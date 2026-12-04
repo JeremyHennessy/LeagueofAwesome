@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 171,
+    "transcript_reviews": 183,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 172,
-    "known_partial_text_reviews": 11,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–014 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 184,
+    "known_partial_text_reviews": 14,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–015 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -3350,10 +3350,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 1473,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A college comedy group's greeting prompts a specific short-form improvisation commission with a thirty-second format, deadline and gallery destination. A forum comment about the show's strangeness leads to reflection on disrupted expectations and a report of returning from the fictional League Olympics. The finale (249) identifies a phone-dancing clip from this date, but the available 166 text does not explain the event's mechanics or show the clip. The linked video was inaccessible.",
+      "themes": "creative constraints; shared humour; participation; archival gap",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Lab Rats improv invitation",
+        "LOA Olympics / phone dancing",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-167",
@@ -3362,10 +3371,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2893,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A greeting from the Great Wall precedes a sustained parody of entertainment-industry pitching, featuring deliberately absurd unfinished concepts, mock genre formulas and title revisions. These are presented as comedy, not verified studio productions. The transferable insight is that generating ideas and producing useful work are distinct.",
+      "themes": "creative play; media satire; ideas versus execution",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Braincrack"
+      ]
     },
     {
       "id": "zefrank-theshow-168",
@@ -3374,10 +3391,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2621,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer opening playfully varies the duck song. The host presents another gallery-sourced Worst Ever example, adds his own observation and responds to a forum comment about cats through personal anecdotes and comic exaggeration. The ending acknowledges differing expectations about news versus other content. No song, photograph or audiovisual performance was independently examined.",
+      "themes": "shared language; audience response; creative observation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Duckies",
+        "Worst Ever",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-169",
@@ -3386,10 +3412,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6804,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The Friday sequence describes a clay animation transforming a duck into a Fire Eagle, with the host celebrating the result. This is a direct textual follow-up to the claymation suggestion in 160, not verified footage or proof of its maker. The remainder is dated political commentary criticizing historical discrimination and inconsistent principles; distinguish quoted views, satire and actual attribution.",
+      "themes": "creative follow-through; fairness; historical context",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Duckies"
+      ]
     },
     {
       "id": "zefrank-theshow-170",
@@ -3398,10 +3432,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3568,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A holiday-themed political satire becomes a deliberately unresolved fairy tale about unappealing choices. The host explicitly asks viewers to supply a one-line moral in the forum, making interpretation part of the shared work. The closing secret motif is fictional framing; submissions and any selection remain unknown. No modern political program follows from this historical satire.",
+      "themes": "shared authorship; interpretation; uncertainty",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "One-line moral invitation",
+        "Forum comments",
+        "Secret motif"
+      ]
     },
     {
       "id": "zefrank-theshow-171",
@@ -3410,10 +3453,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3879,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's question about family holidays prompts a comic analogy using the language of international conflict to describe awkward family dynamics and managing expectations. The underlying personal theme is navigating differences without expecting to remake other people; the sketches are not literal governance or relationship instructions.",
+      "themes": "perspective; empathy; expectations; humour",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Forum comments",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-172",
@@ -3422,10 +3473,22 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2689,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting precedes an extended reflection distinguishing routine courtesy, deliberate appreciation and a deeper sense of gratitude. The presenter explicitly credits audience pictures, writing, Ray remixes, Earth Sandwich, funding, logos, Human Baton, video collaboration, a named grant, greetings, Power Moves, ideas and transcription. This is a valuable contemporary account of reciprocal participation, not proof of each project's final outcome or of a formal grant institution. The indexed date is November 22; S039 gives a different date for the gratitude discussion.",
+      "themes": "gratitude; reciprocity; humility; contributor recognition",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Human Baton / Running Fool",
+        "Video for Ray",
+        "Girly Sports Racer Genius Grant",
+        "Power Moves",
+        "Earth Sandwich",
+        "Viewer episode transcription"
+      ]
     },
     {
       "id": "zefrank-theshow-173",
@@ -3434,10 +3497,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3595,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An animated-looking Scrabble greeting precedes a humorous family-game reflection and mock rules focusing on competition, arguments and the social costs of winning. Historical game-origin claims are not independently checked. The episode does not establish a League-run Scrabble project.",
+      "themes": "play; competition; family rituals; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Scrabble motif"
+      ]
     },
     {
       "id": "zefrank-theshow-174",
@@ -3446,10 +3517,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4706,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer opening featuring a Rubik's Cube and a question about passive thinking lead to a reflection on the limitations of defining oneself against others. The presenter describes deliberately chaining associations from an ordinary idea to distant concepts, then returning to reconsider the starting point. This concrete low-cost creativity exercise supports curiosity, revisability and learning without claiming therapeutic efficacy.",
+      "themes": "curiosity; creative association; independent thinking",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "That Makes Me Think Of",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-175",
@@ -3481,10 +3560,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4107,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A Dubai greeting and science-news humour precede a discussion of whether economic restrictions could unintentionally strengthen the influence they are meant to reduce. The speaker offers an absurd alternative as satire. The available description contains untranscribed quote cues; do not infer their content. Modern lesson is to examine unintended effects rather than mistake intent for impact.",
+      "themes": "second-order effects; incentives; science curiosity; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-177",
@@ -3493,10 +3579,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5723,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A fictional creature performs a Power Move and the Friday opening is described as a stop-animation sequence. The host explicitly acknowledges the show's confusing language for newcomers. Topical commentary contrasts planning announcements with substantive progress; several source quotations are absent, including the ending. Modern interpretation is to welcome newcomers and assess outcomes rather than announcements.",
+      "themes": "newcomer inclusion; creative contribution; evidence of progress",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-178",
@@ -3505,10 +3599,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3606,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Responding to concern about the ORG's delay, the host announces a limited test invitation for the first hundred volunteers, followed by a planned wider opening. This is an announced recruitment cap, not a verified tester count, launch or successful test. Topical satire critiques redefining success after the fact. The presenter also requests original holiday-song submissions and offers to feature excerpts; the transcript ends at a singing cue, leaving the closing material unrecorded.",
+      "themes": "staged testing; honest evaluation; creative collaboration",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "ORG",
+        "Holiday song invitation"
+      ]
     },
     {
       "id": "zefrank-theshow-179",

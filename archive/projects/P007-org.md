@@ -24,3 +24,6 @@ The full relevant text of [Mourning the ORG](https://art-cartoon.blogspot.com/20
 
 ## Batch 012
 Episode 141, October 6: the host hints at coming ORG features and reports an initial batch of awesomeness points. Mechanism, rollout and meaning unknown. Do not infer a functioning reward economy or implement human status rankings from this lead.
+
+## Additional evidence, batch 015
+Episode 178 (December 4, 2006) announces a test invitation capped at the first hundred volunteers, then a planned wider opening. Do not infer actual number of testers, service functionality or successful launch. S057 (August 3, 2007) reports that the wiki and forum continued after the show; it does not establish ORG availability on that date. These sources strengthen the rationale for staged, consented testing and continuity.
