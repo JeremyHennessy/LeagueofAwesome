@@ -117,3 +117,11 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - **Distributed work (175; S008,S040):** the Human Baton relay grew from a participant's idea, with many independent contributions, coordinators and contingencies. The fictional grant and pin ritual frame real cooperation. Avoid historical privacy risks and physical-travel reenactment.
 - **Accessible design (175):** the currency design invitation addresses a concrete accessibility problem; no submission or adoption is established. Modern use should prioritize actual beneficiary feedback, not assume a creative suggestion solved the problem.
 - **Privacy and reciprocity (236):** the source describes both appreciative recipient testimony and an invasive identification process. Preserve the former as a lesson and reject the latter as a practice. Personal spiritual and historical assertions in the interview are testimony, not League doctrine.
+
+## Twelfth review batch — freedom to change direction
+- Bust your cycle (129,131): deliberate ordinary routine changes and comic failures; modern tests must be safe, voluntary and reversible.
+- Choice and closure (130): a simplified historical discussion of adaptation is not a universal psychological claim. Preserve withdrawal rights.
+- Apologies and context (133–134): acknowledge conduct and examine evidence rather than deflect criticism.
+- Changing direction (140): normalize correction rather than concealing mistakes.
+- ORG points (141): hinted feature, not a verified reward system.
+- Co-creation (131,133,136,138,141): creative invitations and expressive opportunities, original artwork and rights unresolved.

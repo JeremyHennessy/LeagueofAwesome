@@ -45,3 +45,6 @@ Episodes 118,120,124,126,128 suggest a contemporary product principle: support c
 
 ## From participation to recipient-validated outcomes (011A)
 175 and 236 reinforce that a project can end with a real person receiving a useful or creative contribution; the Human Baton accounts (S008,S040) demonstrate coordination, bounded tasks and contingency handling. For M001 and future missions, document the requested outcome, opt-in roles, fallback path, evidence of completion and optional recipient feedback. An appreciatively received historical gift does not justify searching for or contacting strangers today. Modern participant safety, accessible design and recipient control override spectacle. No new mission activation or product release.
+
+## The right to change direction (012)
+129,131,140 support a proposed modern principle: make safe, small experiments reversible, record what changed, and treat a failed result as learning. Preserve optional participation and withdrawal. Do not use historical ORG points (141, unverified) to rank people. Normalize visible Council corrections. These are proposed design criteria, not implemented features or ratified missions.

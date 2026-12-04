@@ -13,3 +13,6 @@ Two contemporaneous articles support a completed round trip, with the episode tr
 
 ## Contemporary lessons — D008
 The reusable principle is participant-led cooperation with accessible, bounded handoffs, meaningful documentation and fallback plans. Modern projects must support safe consent, an option to leave, privacy-preserving coordination, and realistic resource constraints. Do not recreate the travel relay or arrange unsolicited meetings.
+
+## Batch 012
+S043 direct humanbaton.com and public Wayback listing attempts were inaccessible; no HTTP status or capture availability established. S042 January 7, 2007 Associated Press search excerpt describes the relay still underway and its smaller initial ride request. Full page inaccessible. Do not count as completed-journey evidence.

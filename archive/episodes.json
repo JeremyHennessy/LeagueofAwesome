@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 135,
+    "transcript_reviews": 147,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 136,
+    "available_text_reviews": 148,
     "known_partial_text_reviews": 9,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–011 and anchor follow-up 011A; prior records may also have gaps."
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–012 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -2605,10 +2605,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4777,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Happy Week's fictional news restriction frames a personal account of changing familiar routines to gain perspective, including a comic failure and an absurd food demonstration. The presenter requests one day's sponsorship. Personal anecdotes are not medical advice.",
+      "themes": "experimentation; routine; funding; fictional authority",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Happy Week",
+        "Bust your cycle",
+        "Episode sponsorship"
+      ]
     },
     {
       "id": "zefrank-theshow-130",
@@ -2617,10 +2626,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5205,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter acknowledges a commercial sponsor after the previous day's appeal and explains a Friday exception to Happy Week. A discussion of Dan Gilbert's book explores adaptation, choices and commitment; its simplified claims are not independently validated or universal. Preserve meaningful withdrawal in modern projects.",
+      "themes": "sustainability; choice; happiness; uncertainty",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Happy Week",
+        "Episode sponsorship"
+      ]
     },
     {
       "id": "zefrank-theshow-131",
@@ -2629,10 +2646,21 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5288,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A group greeting echoes the pedestrian-signal joke; an extended Ray remix prompts an explicit Fabuloso wiki invitation to make a music video. Routine experimentation, sign interpretations and vacuum pictures accompany Happy Week's closing segment. Topical diplomatic and translation jokes are fictional; music, video and wiki artifacts remain unverified.",
+      "themes": "co-creation; remix; experimentation; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Video for Ray",
+        "Remixes for Ray",
+        "Fabulosos",
+        "Happy Week",
+        "Bust your cycle"
+      ]
     },
     {
       "id": "zefrank-theshow-132",
@@ -2653,10 +2681,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6434,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A gaming video podcast's fictional characters introduce the episode. A staged apology distinguishes taking responsibility from blaming another's reaction; comparisons of news-magazine editions question selective presentation. The ending revisits fictional membership and gesture eligibility through adult humour. Video response and opening clip not recovered.",
+      "themes": "apology; media literacy; viewer creativity; counterexamples",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge",
+        "Power Moves",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-134",
@@ -2665,10 +2702,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3841,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An inventive refrigerator greeting and street-fair jokes lead into discussion of whether policy addresses problems identified in an intelligence report. The source describes a partial release of findings. Historical commentary is not independently adjudicated; the transferable lesson is evidence-informed revision.",
+      "themes": "evidence; media literacy; revision",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Invisible babies"
+      ]
     },
     {
       "id": "zefrank-theshow-135",
@@ -2677,10 +2722,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2950,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A greeting from Japan and travel satire precede the host's report that an extended Ray remix exceeded 100,000 downloads. The count is unaudited. A contemporary Mars rover update is framed as juvenile comic innuendo, with perseverance as an underlying theme; scientific claims and stage performance not checked.",
+      "themes": "global audience; reach; curiosity; perseverance",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Remixes for Ray",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-136",
@@ -2689,10 +2742,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3599,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Regional humour opens a Fire Eagle episode with a toy-based intro and renewed invitation for animations. Historical airport-screening commentary and a fictional obituary personifying a legal protection critique restrictions on civil liberties. The obituary is satire, not a death report. No artwork independently viewed.",
+      "themes": "creative invitations; civil liberties; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-137",
@@ -2701,10 +2761,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4021,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A greeting from the Great Wall introduces period commentary about border policy and institutional misconduct. The fictional League is said to rescind an award; this is satire, not an actual institutional action. Modern lesson: accountability must not depend on reputation.",
+      "themes": "global participation; safeguarding; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "League of Awesomeness",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-138",
@@ -2713,10 +2781,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3298,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's question about making a video blog prompts a mock tutorial exaggerating gear and fame, followed by examples about framing, friendliness and disclosure. The invented media history and adult jokes are not technical instruction. The exchange supports low-barrier creativity rather than equipment prestige.",
+      "themes": "creative accessibility; media literacy; viewer questions",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ins and outs of video blogging",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-139",
@@ -2725,10 +2801,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3081,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A train greeting introduces period satire about political blame-shifting and selective media presentation in a misconduct scandal. The episode challenges deflection of responsibility and contains stigmatizing historical language. No independent allegation findings or modern political position are established.",
+      "themes": "responsibility; media literacy; safeguarding",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-140",
@@ -2737,10 +2820,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3563,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A walking tutorial uses the Brooklyn stairs to dramatize embarrassment about reversing direction, then a puppet sketch links misdirection to topical commentary. The presenter praises willingness to revise policy in response to evidence. The stairs are a setting, not a construction project.",
+      "themes": "self-correction; adaptability; visual metaphor",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Those Brooklyn Stairs",
+        "Proper Walking Technique"
+      ]
     },
     {
       "id": "zefrank-theshow-141",
@@ -2749,10 +2840,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2871,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An invisible-baby greeting precedes a response about forthcoming ORG features and a report that an initial batch of awesomeness points arrived. Mechanics and actual implementation are unknown. Stage directions describe a spray-painted Fire Eagle intro; topical commentary questions media access and selective reporting.",
+      "themes": "community infrastructure; creative contributions; transparency",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "ORG",
+        "Awesomeness points",
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-142",

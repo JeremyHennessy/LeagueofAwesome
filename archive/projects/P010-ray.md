@@ -16,3 +16,6 @@ Distributed creative responses to a personal expression of care, followed by a l
 
 ## Modern lesson (D008)
 A participant may choose to make another person's day easier or brighter through a small, consented creative contribution. Let beneficiaries decide whether help or public recognition is welcome. Do not reproduce this recording, search for the individual, relaunch the historical project or presume rights. This informs M001 rather than adding a reenactment to the backlog.
+
+## Batch 012
+Episodes 129–131 describe ongoing remixes; 131 explicitly invites a wiki-created video on September 22. Episode 135 reports over 100,000 downloads of the extended remix, not audited. S041, a March 1, 2007 contemporary post, preserves four pointers to the original episode, project and mirrored media. All four destinations were attempted and inaccessible; no audiovisual artifact recovered.

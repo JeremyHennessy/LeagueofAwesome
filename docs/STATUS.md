@@ -7,16 +7,16 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 135 |
+| Individual transcript-like record reviews | 147 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 136 |
-| Remaining indexed records awaiting available-text review | 113 |
+| Total available-text reviews | 148 |
+| Remaining indexed records awaiting available-text review | 101 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 8 |
+| Wiki URLs with documented retrieval attempt | 9 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 47 |
+| Project/culture register entries | 50 |
 | Project dossiers initiated / complete | 11 / 0 |
 | Public membership or website deployments | 0 |
 
@@ -97,3 +97,6 @@ Parent d01212d1c28a778ac63f177cd71800e318a939cf. Read full available S001 record
 
 ## Batch 011A — targeted outcome evidence and prior checkpoint CI, 2026-12-04
 Parent a4e156b97095ec5e7ec0b15cce1331e2d8d0b16f. GitHub Actions run 47379272746 completed successfully for that exact batch 011 commit (https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47379272746); this follow-up commit requires its own CI. Read full available S001 records 175 and 236; 135 transcript-like + 1 script-like = 136/249 (54.6%), 113 awaiting. All 134 prior reviews preserved; nine known partial annotations unchanged. P004 and P010 advanced from intended/unverified delivery to corroborated reported delivery; 175 describes recipient photographs, 236 describes receipt and thanks, with S039 excerpt corroboration. P011 Human Baton initiated; contemporary S040 full article and S008 article body inspected, both support return-trip completion. Added currency accessibility invitation and office-supply photo lead, now 47 entries and 11 incomplete dossiers. All 249 metadata and 80 link mappings rechecked against pinned source. No audio/video, original photographs, financial records or individual consent for reuse established. No new application code or live deployment. Next chronological archive 129–131,133–141; recover public humanbaton.com lead and remaining project/creator sources as feasible. Product visual/accessibility QA remains separate.
+
+## Batch 012 — 2026-12-04
+Parent d49812c568d82db582035d4a4868ba0e8cbcbe62. Prior run [47379782919](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47379782919) observed completed/success for exact parent; job logs not inspected this session. Full available S001 records 129–131,133–141 reviewed: 147 transcript-like + 1 script-like = 148/249 (59.4%), 101 awaiting. All 136 previous reviews unchanged; nine known partial annotations. Three new project/culture leads (50 total, 11 incomplete dossiers); P007/P010/P011 expanded. S041 contemporary post and original media pointers, S042 AP excerpt, S043 humanbaton.com and S044 Ray wiki attempts documented. 9/80 exact wiki leads attempted, zero recovered. All 249 metadata and 80 mappings match pinned source; direct counts checked. CI for this commit pending. No video/audio viewed, no artifacts recovered, no UI changes or release. Next 142–153; separate product visual/accessibility QA remains open.

@@ -615,7 +615,25 @@
         "zefrank-theshow-208",
         "zefrank-theshow-225"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/Video_for_Ray",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "URL inaccessible through web tool; no HTTP status established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200609*/http://www.zefrank.com/thewiki/Video_for_Ray",
+          "method": "public Wayback listing",
+          "outcome": "Inaccessible; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://duncan.co/ze-frank-meets-ray/",
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/happy_week",
