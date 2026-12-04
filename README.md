@@ -7,7 +7,7 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 The original show is our source of character and principles, not a list of projects to repeat. [Modern League doctrine](docs/MODERN_LEAGUE.md) sets the contemporary direction, retaining and evolving core traditions such as Power Moves while proposing original missions.
 
 ## Digital home (internal concept)
-[Prototype code and local preview instructions](prototype/README.md). Modern missions, Power Moves and the private Braincrack experiment desk lead the experience; archive data powers the research library. New product increment awaits CI verification. Model and browser checks passed for the tested baseline; full visual/accessibility QA and release approval pending. [Verification evidence](docs/VERIFICATION.md). Not deployed.
+[Prototype code and local preview instructions](prototype/README.md). Modern missions, Power Moves and the private Braincrack experiment desk lead the experience; archive data powers the research library. Braincrack increment and existing flows passed all 12 browser test groups. Model and browser checks passed for the tested baseline; full visual/accessibility QA and release approval pending. [Verification evidence](docs/VERIFICATION.md). Not deployed.
 
 ## The archive
 - [Episode index](archive/episodes.json): 249 dated source records, 110 individually reviewed available texts (109 transcript-like, 1 script-like), 0 videos independently reviewed.

@@ -14,3 +14,11 @@ Scope: the workflow checked repository data and application behavior, not histor
 Local raw.githubusercontent.com DNS failure prevented local checkout tests; standard public-repository hosted CI succeeded instead. GitHub's job log also warned that checkout@v4 targets deprecated Node.js 20 and was forced to Node.js 24. It succeeded on this run; consider an independently verified dependency update in a later maintenance task, not an unrelated change to a working baseline. No site or service was deployed.
 
 Repeat on each material archive/prototype change. A green result is only evidence for the actual tested commit and test scope; it is not permission to launch.
+
+## 2026-12-04 — batch 009 and Braincrack increment 004
+
+- Tested commit: e60eeca841402d1fa32f430020b2509e0f520dc9
+- [Run 47375976189](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47375976189), job 145191045998. Run/job success and actual logs inspected.
+- Structural validation passed at 16:26:40Z: 249 source records, 109 transcript-like and one script-like review, 80 historical wiki URLs. Pinned source comparison was performed separately during batch 009.
+- Actual Chromium browser checks passed 12/12 groups at 16:27:09Z: the ten baseline groups plus private Braincrack mission navigation, required fields, draft content and no submission, and experiment reset/privacy.
+- Private draft and experiment tests observed no added requests or local/session storage, not a comprehensive security certification. Desktop and mobile widths checked, not visual screenshot inspection or a full accessibility audit. Existing checkout action deprecation warning persists; no unnecessary dependency changes made. No site deployed and no active missions or members claimed.
