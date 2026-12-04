@@ -10,11 +10,13 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Individual transcript-like record reviews | 248 |
 | Individual community script-like record reviews | 1 |
 | Total available-text reviews | 249 |
+| Records with material/completeness annotations | 249 |
+| Known partial / unknown completeness | 30 / 219 |
 | Remaining indexed records awaiting available-text review | 0 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 17 |
+| Wiki URLs with documented retrieval attempt | 19 |
 | Wiki pages individually recovered | 0 |
 | Project/culture register entries | 88 |
 | Project dossiers initiated / complete | 26 / 0 |
@@ -149,3 +151,6 @@ Prior source aafe0b0d9792fd5cc1af8f6cd52a24011510e503 verification and Pages run
 
 ## Post-census dossier closure audit — 2026-12-04
 Parent d278002770fa41059eba85dd8123fe171fd7d1ea. Refetched pinned S001; all 249 canonical identifiers/dates/HTML lengths matched. Reexamined relevant closing passages, including full available 242/248 text. Added source-grounded closing evidence to P007/P010/P013/P016/P019/P020/P021 and voices, distinguishing reported challenge, funding and delivery outcomes from verified artifacts; no dossier counted complete. The singular Sports_Racer exact wiki URL and public Wayback listing were inaccessible (17/80 attempted, zero recovered; 63 untouched). S068 and negative targeted Tanga result recorded. All 80 exact URLs remain unique. 249 written reviews, 88 entries, 26 initiated/zero complete dossiers; no new video or manuscript verification. Automated palette gate run 47397745706 still in progress when checked; new archive publication and structural CI pending. Prototype unchanged. Next: annotate 15 early records for source fidelity, batch remaining wiki investigations, deepen dossiers and synthesize historical principles; independently verify latest palette and Pages runs. No member processing or outreach.
+
+## Fidelity and execution-plan reconciliation — 2026-12-04
+Parent 679b2abd1a233512621b71254a3a79079723de14. Pinned S001 metadata matched 249/249. Inspected source excerpts and prior notes for 15 earlier records; added provenance/completeness annotations only (d66162b), preserving every prior field. Six additional explicit partial cues (043,080,208,242,245,249); 249 annotated, 30 partial/219 unknown. Two exact fragment wiki leads share an inaccessible base page and capture listing (341b710); 19/80 attempted, 61 untouched, zero recovered; singular Sports_Racer retry also inaccessible. Prior Pages gate run 47397745706 succeeded; logs: 20 palette pairs, 18 packaged browser groups, 48 files/39 references; live mobile smoke and public root/seven assets verified 18:29:25Z for 5aa15b3. Current archive/plan release pending verification. AGENTS and master/guide updated to bounded source recovery, rendered accessibility, original no-account contribution journeys and canon synthesis. No change to prototype or historical review notes, no audiovisual observation, no completed dossier, no membership or external outreach.
