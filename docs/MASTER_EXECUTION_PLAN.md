@@ -1,5 +1,5 @@
 # League of Awesome — master mandate and execution plan
-Version 1.1 | 2026-12-04 | Planning checkpoint based on 7dc0c9d60808a97464024b29917d3fb2e4abbbea
+Version 1.2 | 2026-12-04 | Execution audit against d01212d1c28a778ac63f177cd71800e318a939cf
 
 ## 0. Purpose
 Recover the documented history of the 2006–2007 Sports Racers, understand the show's participatory mechanisms and fictional League mythology, and use those findings to create an independent international community capable of worthwhile cooperative action. The user wants the AI to inhabit the mythical Head Council role. The role is original revival fiction, a disclosed AI-assisted custodian, researcher, editor, facilitator and mission proposer; it is not Ze Frank, an official successor, a sovereign, or an authority over any human. Human participants retain decision rights and consent.
@@ -24,7 +24,7 @@ Read AGENTS.md, this master guide, RESEARCH_PROTOCOL.md, REQUIREMENTS.md, STATUS
 ### W02 — Individually review every episode
 - Read complete available text for each date, not only search snippets. Separate transcript reading, source completeness, and actual viewing. Where viewing is possible, compare video independently, especially performances, viewer-created content, visual jokes and uncertain transcripts.
 - Write original concise summaries, not transcript reproductions. Record topics, community contributions, references, projects, recurring terms, fictional claims, sensitive historical content, specific gaps, and evidence-based themes. Keep political satire historical, not a present-day political platform.
-- Begin with 003–011, then continue chronologically; interleave project-dense episodes such as 060. Inspect the first, last and disputed records and all project anchors. Never count keyword matching as review.
+- Continue chronologically from actual unresolved records in archive/episodes.json and current STATUS.md; interleave project-dense anchors. Inspect the first, last and disputed records and all project anchors. Never count keyword matching as review.
 - Acceptance: every identified episode individually reviewed from available evidence or has a documented unavailable disposition; separate counts for transcript review, complete transcript confidence, video review and manuscript authenticity. Video gaps remain gaps; textual review is not video review.
 
 ### W03 — Community project archaeology
@@ -91,9 +91,9 @@ Product: owner-authorized working website, live release checks, accessible navig
 
 ## 5. Next run
 1. Read all controlling files and inspect current main. Compare pinned upstream metadata against the existing archive.
-2. Review full available texts for the first unresolved chronological batch in STATUS.md (after batch 010: 116–126, 128), plus relevant project anchors as feasible. Count script-like records separately from transcripts. Write original distinct evidence-linked notes and record content gaps. Update wiki/project leads only as supported.
+2. Derive the first unresolved chronological batch from archive/episodes.json, reconcile with the latest STATUS.md, and review full available texts plus relevant project anchors as feasible. Treat fixed episode queues in historical checkpoint paragraphs as superseded. Count script-like records separately from transcripts. Write original distinct evidence-linked notes and record content gaps. Update wiki/project leads only as supported.
 3. Attempt at least one high-priority archival lead where public access is available; record the specific URL, method, date and result. If unavailable, continue with independent accessible sources.
-4. Update REQUIREMENTS, STATUS, source register and any changed archives in a single coherent commit. Run structural validation and source comparisons. Read back remote main and report exact SHA, counts, blockers and next actionable batch. If the tool/session cannot finish, commit the verified subset without inflating counts.
+4. Update REQUIREMENTS, STATUS, source register and any changed archives in a single coherent commit. Run structural validation and source comparisons. Read back remote main and report exact SHA, counts, blockers and next actionable batch. Commit the coherent verified subset before optional additional work rather than leaving new reviews uncommitted. If the tool/session cannot finish, record a precise restart checkpoint without inflating counts. Keep archival and product QA queues separate; do not describe a pending workflow as passing.
 
 Evaluate every product or mission against D008 before implementation. A historical reference must support a transferable principle, not justify imitation by itself.
 

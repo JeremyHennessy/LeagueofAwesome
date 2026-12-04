@@ -622,7 +622,24 @@
       "episode_ids": [
         "zefrank-theshow-132"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/happy_week",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "URL inaccessible via web tool; no HTTP status or permanent loss established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200609*/http://www.zefrank.com/thewiki/happy_week",
+          "method": "public Wayback listing",
+          "outcome": "URL inaccessible via web tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/Those_Brooklyn_Stairs",

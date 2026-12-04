@@ -16,12 +16,13 @@ The owner's explicit instructions and approved baselines control. Read [master p
 ## Every research session
 
 1. Read this file, docs/EXECUTION_GUIDE.md, docs/STATUS.md, archive/episodes.json, archive/projects.md and archive/wiki-links.json. Inspect the actual current branch and preserve prior approved work.
-2. Retrieve the source transcript for the next unresolved episode batch. Read complete available records, distinguish stage directions and historical satire from fact, write original concise analytical summaries with dates, source links, motifs, references, projects and uncertainty. Do not mark video reviewed unless actually viewed.
+2. Derive the next unresolved chronological batch from actual archive/episodes.json review statuses and the latest STATUS.md; older fixed queues in guides are historical, never controlling. Retrieve the source transcript for that batch. Read complete available records, distinguish stage directions and historical satire from fact, write original concise analytical summaries with dates, source links, motifs, references, projects and uncertainty. Do not mark video reviewed unless actually viewed.
 3. Discover and cross-reference projects and linked wiki records; prioritize primary sources, contemporary records and participant accounts. Label dead links, missing materials, retrospective claims and disagreements.
 4. Update project records and a living historical lore index; explicitly distinguish source-backed history from fictional original lore and newly created revival lore.
 5. Validate unique IDs/dates, source coverage, status counts, cross-references, citations, rights and privacy. Commit only verified changes and read back the files. Update status with precise counts, blockers, next batch and commit checkpoint.
 6. Run the repository validator where available; separately record primary-source checks and actual tests. Use bounded batches and write a restart checkpoint. Update the requirement and source registers as evidence changes.
-7. Do not stop at an attractive website or a plan; completion requires individually reviewed surviving records and a documented search for missing records. Do not misrepresent incomplete work.
+7. Commit a coherent verified subset and update the living registers before optional additional discovery or product work; do not leave completed notes only in chat. Preserve the tested prototype baseline, distinguish CI pending from passed, and use a separate product increment for substantive UI changes. Keep visual/accessibility QA and archival work as parallel queues.
+8. Do not stop at an attractive website or a plan; completion requires individually reviewed surviving records and a documented search for missing records. Do not misrepresent incomplete work.
 
 ## Boundaries
 

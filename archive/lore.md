@@ -101,3 +101,13 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - **Dirty glass analogy (114):** awareness of missing or compressed details can help readers judge summaries. Provide provenance, uncertainty and drill-down rather than false precision.
 - **Attention ethics (115):** satire critiques attention seeking irrespective of whether the association is positive. Measure usefulness and trust, not outrage or notoriety.
 - **ORG (108,113; S035–S036):** distinct from dating, evolving community collaboration; participant retrospective describes member projects and access loss. Design for continuity and member control, not historical reproduction.
+
+## Eleventh review batch — generosity and voluntary belonging
+
+- **Rest and play (118):** anticipation and stepping away from work can be worthwhile without achievement. The source also records teasing of a contributor; modern Power Moves should not require performing for approval.
+- **Solidarity (120):** a personal recollection distinguishes mutual aid from allegiance to leaders. Modern interpretation: help people without requiring political agreement.
+- **A learning community (123–124):** a viewer's criticism changes the following episode; different perspectives help a person become curious about their subject. Design approachable explanations and genuine recourse.
+- **Accountability with teeth (117,121,126):** historical commentary distinguishes disclosure from usable accountability and questions weak or coercively obtained evidence. Modern Council should make decisions legible, challengeable and bounded; do not import partisan positions.
+- **Happy Week and Ray (128):** fictional League rules, remixes, viewer vacuum images and a welcoming forum invitation frame helping others as mutually joyful. See P010. Modern participation should encourage freely chosen kindness, not demand happiness or public credit.
+- **Historical limits (119,125):** ethnic stereotypes and gendered jokes are counterexamples to universal historical inclusivity. Preserve accurate accounts without treating them as revival norms.
+- **Source gap (122):** short commemorative stage-direction record does not establish song content or visual execution.

@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 121,
+    "transcript_reviews": 133,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 122,
-    "known_partial_text_reviews": 8,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–010; prior records may also have gaps."
+    "available_text_reviews": 134,
+    "known_partial_text_reviews": 9,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–011; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -2349,10 +2349,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3837,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A recurring mock cooking programme demonstrates absurd fruit-related finger antics and acknowledges viewer suggestions about ordinary ingredients and technique. The descriptions imply physical comedy and sexual innuendo, not actual cooking guidance. Audience feedback shapes a low-stakes creative format; audiovisual performance is unverified.",
+      "themes": "absurdity; viewer feedback; accessible materials",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fingers In Food",
+        "Viewer contributions"
+      ]
     },
     {
       "id": "zefrank-theshow-117",
@@ -2361,10 +2369,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4474,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A sequence of viewer greetings and a child's gesture leads to the fictional nickname Pigeon Chaser. The host explains a 2006 federal-spending transparency bill and recounts online efforts to identify an anonymous legislative hold. This is historical commentary, not independently checked legislative history or a mandate for campaigning. The host announces a short break.",
+      "themes": "Power Moves; transparency; accountability; rest",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Power Moves"
+      ]
     },
     {
       "id": "zefrank-theshow-118",
@@ -2373,10 +2389,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3945,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Returning from vacation, the presenter responds to a submitted trombone gesture with teasing rather than recognition. Comic vacation categories give way to a personal account of childhood play, anticipation and the mental relief of stepping away from work. It offers a counterexample to consistently welcoming feedback; enjoyment and rest need not be earned through productivity.",
+      "themes": "play; imagination; rest; critical feedback",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Vacation"
+      ]
     },
     {
       "id": "zefrank-theshow-119",
@@ -2385,10 +2409,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 1868,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer opening from Burning Man frames a short episode containing a neighbourhood joke built on ethnic stereotypes and a brief joke about vague public polling. Preserve the historical discomfort without turning stereotypes into present-day norms. The listed greeting recurs at the close; completeness and performance are not independently established.",
+      "themes": "viewer greetings; media literacy; problematic historical humour",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-120",
@@ -2397,10 +2428,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4700,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's cat greeting precedes a forum-prompted personal recollection of September 11 and spontaneous comfort from a stranger. The presenter distinguishes solidarity among people from support for a government, using a historical political argument. The account is personal testimony, not an independently verified event reconstruction. Modern interpretation: mutual aid and human dignity without compulsory allegiance.",
+      "themes": "solidarity; empathy; independent thinking; forum prompts",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Community forum"
+      ]
     },
     {
       "id": "zefrank-theshow-121",
@@ -2409,10 +2448,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5269,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A rhetorical opening asks why people do not communicate questions and concerns they imagine addressing to a president; the recurring Fire Eagle segment critiques news presentation and the evidentiary and ethical implications of coercion. Stage directions describe an animated intro. Neither animation authorship nor audiovisual execution has been established; contemporary political claims remain historical commentary.",
+      "themes": "evidence quality; accountability; humane treatment; civic reflection",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-122",
@@ -2421,10 +2468,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 506,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The available source is a brief stage-direction record describing a commemorative walk, a song cue and a closing graphic. It does not supply the song or sufficient audiovisual detail for a substantive performance analysis. Count as read in full as available, explicitly partial; do not infer lyrics, intent or video content beyond the described record.",
+      "themes": "remembrance; source limitation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Commemorative episode"
+      ]
     },
     {
       "id": "zefrank-theshow-123",
@@ -2433,10 +2487,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2346,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting mentions Sports Racer merchandise; the host answers with an exaggerated sales joke and pivots from topical satire to a forum response about college and approximation to adult life. The source presents comedic generalizations about credentials and student experience, not reliable educational outcomes. The following episode revisits this response after criticism.",
+      "themes": "education; merchandise; satire; feedback",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Sports Racer merchandise",
+        "Community forum"
+      ]
     },
     {
       "id": "zefrank-theshow-124",
@@ -2445,10 +2508,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4284,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "After a prospective student's email says the previous episode was discouraging, the presenter revisits the topic and responds to a forum question about choosing a major. An extended city analogy values differing perspectives and learning how to become interested over choosing an inherently impressive path. This is an observable example of audience feedback changing the next episode, not proof of universal educational advice.",
+      "themes": "curiosity; correction; plural perspectives; learning",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Community forum",
+        "Viewer feedback"
+      ]
     },
     {
       "id": "zefrank-theshow-125",
@@ -2457,10 +2528,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3527,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting prompts a gendered joke; a comic personal habit experiment involving nicotine is followed by historical political rhetoric and criticism of proposed domestic testing of nonlethal weapons. The experiment is anecdotal satire, not health advice; the gendered and sexual humour is not a modern inclusion model. The episode raises the question of who bears risk in institutional decisions.",
+      "themes": "risk; satire; inclusion counterexample; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-126",
@@ -2469,10 +2548,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6012,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer and cat open the recurring Fire Eagle segment. The presenter discusses controversy over quoted speech and examines how disclosure-only reform can leave harmful incentives intact while shifting oversight onto the public. Treat the topical claims as period commentary and not a modern political position. Modern inference: make accountability usable and combine transparency with practical safeguards.",
+      "themes": "accountability; context; incentives; inclusion",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Knowledge",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-127",
@@ -2493,10 +2581,22 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3732,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "On the second day of Happy Week, fictional League warnings interrupt the presenter, who describes a playful encounter with a pedestrian signal and argues that helping others can bring personal joy. The source reports Fabulosos and a viewer contributing remixes of a circulating recording by Ray, with an intention to deliver them to him, and describes dressed-up vacuum cleaner images. This anchors the remix phase, not delivery or audio rights. A newcomer-help invitation in the forum extends the theme.",
+      "themes": "kindness; mutual benefit; collaborative remix; newcomer support; fictional authority",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Happy Week",
+        "Remixes for Ray",
+        "Vacuum cleaner projects",
+        "Fabulosos",
+        "League of Awesomeness",
+        "Community forum"
+      ]
     },
     {
       "id": "zefrank-theshow-129",

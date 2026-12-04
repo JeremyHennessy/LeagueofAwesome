@@ -17,4 +17,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 | D012 | 2026-12-04 | Add private Braincrack experiment desk to modern concept | Council implementation under D008 and delegated judgment | 080/093 support learning through small experiments. No active mission or member service. Preserve existing visual styles; revert this increment if unsuitable; verify browser behavior. |
 | D013 | 2026-12-04 | Keep member work portable; explicit private draft text export | Council implementation choice under D008 | Recovered ORG participant testimony S035 informs continuity; local-only plain text, no account, server persistence or reenactment. Reversible code change; CI verification and owner review separate. |
 
+| D014 | 2026-12-04 | Dynamic restart from canonical unresolved records; commit verified subsets before optional work | Council execution decision under owner's plan/agent audit request | Prevent stale queues and uncommitted reviews; no change to completion or authorization gates. Revert guide-only changes if unsuitable. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.

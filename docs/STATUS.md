@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 121 |
+| Individual transcript-like record reviews | 133 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 122 |
-| Remaining indexed records awaiting available-text review | 127 |
+| Total available-text reviews | 134 |
+| Remaining indexed records awaiting available-text review | 115 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 7 |
+| Wiki URLs with documented retrieval attempt | 8 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 44 |
-| Project dossiers initiated / complete | 9 / 0 |
+| Project/culture register entries | 45 |
+| Project dossiers initiated / complete | 10 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -91,3 +91,6 @@ Parent 651b696b7be98ec6359cf24166b04554751f37e4. Added optional user-initiated U
 
 ## Verification checkpoint — batch 010 and product increment 005
 [Run 47377633700](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47377633700) for 884431b3467c20e703ee0f0db9258debf72c3fde completed successfully; job 145196835838 logs inspected. Standalone archive validation passed (249 indexed, 121 transcript-like + one script-like reviewed, 80 wiki URLs). Actual Chromium 14/14 test groups passed, including both exact local text-file exports, no additional HTTP requests or browser storage, and prior search, pagination, project, private workshop, mobile and keyboard checks. Full screenshot inspection, accessibility/security review and deployment remain outstanding. W06.1 verified baseline refreshed. Follow-up public searches for exact QuackerCon and PostORG names returned the same participant account/mirror; no independent event completion or successor service outcome found. D008 preserved. Next 116–126,128; pursue new historical sources and visual/accessibility review. No external launch or member data collection.
+
+## Batch 011 and execution audit — 2026-12-04
+Parent d01212d1c28a778ac63f177cd71800e318a939cf. Read full available S001 records 116–126,128 (12 additions). 133 transcript-like + 1 script-like = 134/249 (53.8%), 115 awaiting; all 122 previous reviews preserved unchanged. 122 is a short stage-direction record with missing song/performance details, bringing explicit partial annotations to nine (not exhaustive). P010 Ray dossier initiated; early remix anchor 128 distinguished from later video; 45 register entries and ten incomplete dossiers. S038 Happy Week direct and Wayback listing attempts inaccessible; 8/80 leads attempted, 0 recovered. S039 scholarly excerpt reports delivery but full paper and 236 not yet reviewed. All 249 source IDs/dates/description lengths and 80 wiki mappings matched pinned SHA; prior notes preserved; direct structural count checks passed. Existing CI 14-group baseline recorded above, this new commit needs CI rerun. No application code, approved visual baseline, public launch, member processing or external outreach changed. Updated AGENTS/master/continuation guidance to use current unresolved records instead of stale hardcoded queues; require a coherent verified subset checkpoint before optional work. Modern doctrine adds an evidence-linked practical kindness and usable accountability design principle, not a launched mission. Next archive: 129–131,133–141; priority anchors 175 (shirt outcome lead),236 (Ray delivery lead) as feasible. Next product: visual/accessibility QA of tested prototype before expansion; no deployment authorized. See current main for containing checkpoint.

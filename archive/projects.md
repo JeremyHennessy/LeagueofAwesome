@@ -1,6 +1,6 @@
 # Sports Racer project and culture register
 
-2026-12-04 | 44 entries (not a complete project census; some are cultural motifs or infrastructure). A confirmed entry means historical existence is supported, not that every detail is verified. Numeric episode references use the archive ID suffix. Historical wiki URLs may be dead. No personal contact data is retained.
+2026-12-04 | 45 entries (not a complete project census; some are cultural motifs or infrastructure). A confirmed entry means historical existence is supported, not that every detail is verified. Numeric episode references use the archive ID suffix. Historical wiki URLs may be dead. No personal contact data is retained.
 
 | Project / motif | Evidence status | Episode evidence or lead | Source / lead | Research note |
 |---|---|---|---|---|
@@ -10,8 +10,8 @@
 | Human Baton / Running Fool | confirmed | 225 | [link](https://www.core77.com/posts/5705/) | Community relay and hospitality across the US; reconstruct actual itinerary without publishing private addresses. |
 | Ugly MySpace showdown | confirmed; dossier in progress | 075,077,078,081–085,225 | [link](http://www.zefrank.com/thewiki/I_knows_me_some_ugly_myspace_showdown) | [P005 dossier](projects/P005-ugly-myspace.md): open entry, voting and winner reported; original submissions and prize delivery unverified. |
 | Sports Racer holiday MySpace adoption | mentioned in reviewed transcript | 225 | [link](http://www.zefrank.com/thewiki/SportsRacer_Holiday_MySpace_Adoption_Program) | Recover actual mechanics before modern adaptation. |
-| Remixes for Ray | mentioned in reviewed transcript | 225 | [link](http://www.zefrank.com/thewiki/Video_for_Ray) | Separate music remixes from video project and credit creators. |
-| Video for Ray | mentioned in reviewed transcript | 225 | [link](http://www.zefrank.com/thewiki/Video_for_Ray) | 208 gives multiple contribution paths and February 7 deadline; 242 reports Ray story complete; actual artifact and exact outcome pending verification. |
+| Remixes for Ray | confirmed reported contributions; dossier in progress | 128,225 | [link](http://www.zefrank.com/thewiki/Video_for_Ray) | [P010 dossier](projects/P010-ray.md): September 19 describes early Fabuloso and viewer remixes and hoped-for delivery; separate remix and later video phases; recordings and rights unverified. |
+| Video for Ray | confirmed reported project; dossier in progress | 128,208,225,242; S039 | [link](http://www.zefrank.com/thewiki/Video_for_Ray) | [P010 dossier](projects/P010-ray.md): later collaborative video phase, February 7 deadline and reported closure; S039 excerpt reports delivery February 28, anchor 236 awaiting review. No artifact viewed. |
 | Vacuum cleaner projects | confirmed | 127,225,245 | [link](http://www.zefrank.com/thewiki/vacuum_cleaner) | Dress up vacuum cleaners and submit pictures; audience recollection corroborates participation. |
 | Power Moves | confirmed | 001,015,017,018,023,025,028,066,075,225,249 | [link](http://www.zefrank.com/thewiki/Power_Move) | Viewer-submitted gestures and nicknames; 015 names Thunder Claw, 017 invites submissions, 018 adds fictional eligibility; group moves and later practice pending. |
 | Ride the Fire Eagle Danger Day | confirmed recurring segment and animation invitation | 103,108,113,208 | [link](http://www.zefrank.com/thewiki/Ride_the_Fire_Eagle_Danger_Day) | 108 explicitly invites animation; 113 describes an intro sequence. Artifact, authorship and actual performance unverified. |
@@ -19,7 +19,7 @@
 | Magic Satchel | confirmed recurring historical motif | 088,090 | [link](http://www.zefrank.com/thewiki/magic_satchel) | 088 introduces and 090 develops diplomatic satire; not established as an actual project. |
 | Crystal Ball | confirmed historical motif | 097 | [link](http://www.zefrank.com/thewiki/Crystal_Ball) | 097 uses a metaphor about forecasting uncertainty; later references and original wiki unresolved. |
 | Snapping Fairies | linked lead | 127 | [link](http://www.zefrank.com/thewiki/Snapping_fairies) | Recover original context and distinguish from project if necessary. |
-| Happy Week | confirmed | 127,132 | [link](http://www.zefrank.com/thewiki/happy_week) | Viewer-requested thematic week enforced within the fictional League framing; inspect intervening episodes. |
+| Happy Week | confirmed | 127,128,132 | [link](http://www.zefrank.com/thewiki/happy_week) | Viewer-requested thematic week enforced within the fictional League framing; inspect intervening episodes. |
 | LOA Olympics / phone dancing | mentioned in reviewed transcript | 249 retrospective; 2006-11-14 referenced | [link](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Finale references earlier challenge; inspect underlying episode. |
 | Those Brooklyn Stairs | confirmed format; not established as a project | 030; 140 (lead); S009 | [link](http://www.zefrank.com/thewiki/Those_Brooklyn_Stairs) | 030 documents a mock newcomer introduction, not a confirmed construction project. |
 | Viewer greetings / intros | confirmed; dossier in progress | 112–115,225,249; S009 | [link](https://blog.ted.com/ze_frank_and_hi/) | [P009 dossier](projects/P009-viewer-greetings.md): explicit invitation and subsequent source-described contributions; original footage and permissions pending. |
@@ -48,6 +48,7 @@
 | ORG holiday gift exchange | participant-reported; post-show period | S035, Jan 2008 account | [Mourning the ORG](https://art-cartoon.blogspot.com/2008/01/mourning-org.html) | Participant recalls December exchange; project scope, organizer and outcomes unresolved. Keep post-show community history distinct. |
 | QuackerCon 2008 | participant-reported planned gathering | S035, Jan 2008 account | [Mourning the ORG](https://art-cartoon.blogspot.com/2008/01/mourning-org.html) | Reported plan for Chicago meetup; occurrence and attendance not verified. No personal roster retained. |
 | PostORG | participant-reported successor initiative | S035, Jan 2008 account | [Mourning the ORG](https://art-cartoon.blogspot.com/2008/01/mourning-org.html) | Members reportedly organize a successor after access failure; launch, features, continuity and eventual fate unresolved. Distinct from current independent League. |
+| Fingers In Food | recurring comedic format with reported viewer feedback | 116 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | 116 describes a second fruit installment and acknowledges viewer suggestions; first installment and independent audiovisual evidence unresolved. Not a relaunch task or a food-handling guide. |
 
 For every project, ultimately capture first call, rules, dates, contributor credits where public and appropriate, artifacts, verified outcomes, contradictions, preservation rights and a separate modern adaptation. Distinguish series projects from adjacent Ze Frank work (pre-2006 and post-2007).
 
