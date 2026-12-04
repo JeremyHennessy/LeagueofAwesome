@@ -48,3 +48,6 @@ Episodes 118,120,124,126,128 suggest a contemporary product principle: support c
 
 ## The right to change direction (012)
 129,131,140 support a proposed modern principle: make safe, small experiments reversible, record what changed, and treat a failed result as learning. Preserve optional participation and withdrawal. Do not use historical ORG points (141, unverified) to rank people. Normalize visible Council corrections. These are proposed design criteria, not implemented features or ratified missions.
+
+## Everyday creativity and honest measures (013)
+143–144 illustrate the creative potential of familiar surroundings and constructive disagreement. Propose new safe, optional observation exercises rather than repeat old challenges. 148 supports small acts of kindness; 151 warns against confusing attention metrics with impact. Modern public measures should define denominators and distinguish proposals, actual contributions, completed outcomes and unknowns; never inflate membership or views. P013 documents historic funding and provider fragility without authorizing modern fundraising. Preserve no-cost participation.

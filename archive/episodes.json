@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 147,
+    "transcript_reviews": 159,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 148,
-    "known_partial_text_reviews": 9,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–012 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 160,
+    "known_partial_text_reviews": 10,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–013 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -2861,10 +2861,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3966,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel footage is described beneath a second voice offering skeptical, sometimes insulting thoughts about the presenter and the act of viewing. The layered narration makes audience interpretation itself the subject and questions the show's purpose and expectations of fame. The recording contains uncertain/overlapping dialogue marked by the transcriber; some words are unavailable. Do not assign the second voice's views to a real viewer or infer an actual guest author.",
+      "themes": "self-questioning; audience perspective; experimental media",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Thinking so you don't have to",
+        "Viewer perspective"
+      ]
     },
     {
       "id": "zefrank-theshow-143",
@@ -2873,10 +2881,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3727,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A forum comment expressing concern about the show's ending receives reassurance. Travel observations lead to a game that reimagines commonplace objects as comically unsuitable examples of other things. The host explicitly invites captioned photographs in the gallery, establishing a dated Worst Ever participation mechanism. Original gallery submissions and filming are not verified here.",
+      "themes": "creative reframing; invitation; everyday observation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Worst Ever",
+        "Forum comments",
+        "Alternate interpretations of signs"
+      ]
     },
     {
       "id": "zefrank-theshow-144",
@@ -2885,10 +2902,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6397,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Contrasting forum comments about boring places prompt a shoreline improvisation with ordinary objects. A fictional council of rocks dramatizes fear, weak inference, group division and escalation; it is period political satire rather than actual events. The experiment illustrates how a viewer's disagreement can redirect creative work, even though the host ends by expressing dissatisfaction.",
+      "themes": "creative constraints; disagreement; inference; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Duckies",
+        "Forum comments",
+        "Improvised storytelling"
+      ]
     },
     {
       "id": "zefrank-theshow-145",
@@ -2897,10 +2923,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2418,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Greetings adapt the Fire Eagle ritual to a local weather joke and identify a PodCamp class contribution. A recurring science-news parody and historical policy commentary contrast rhetorical claims with human consequences. The class clip and actual participation have not been viewed; contemporary numerical claims remain unverified.",
+      "themes": "community remix; science curiosity; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "PodCamp class greeting"
+      ]
     },
     {
       "id": "zefrank-theshow-146",
@@ -2909,10 +2943,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4463,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A comedic dating analogy frames basic civic participation and explains registration and voting procedures in the context of the 2006 US elections. This is an archival account of accessible educational framing, not current election instructions; the procedural and legal claims require jurisdiction-specific verification before use today. Modern League remains nonpartisan.",
+      "themes": "accessible explanation; civic literacy; historical context",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-147",
@@ -2921,10 +2962,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4133,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Multiple viewer greetings precede an illness allegory in which bodily processes become a fictional town. A new sponsorship invitation offers symbolic icons and a message beneath the following episode; a closing montage described by the transcriber shows audience Worst Ever contributions. These establish reported participation and the funding mechanism, not audited receipts or recovered images.",
+      "themes": "participation; sustainable creation; humour; viewer contribution",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Gimme Some Candy",
+        "Worst Ever",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-148",
@@ -2933,10 +2983,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3697,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host thanks supporters on the inaugural sponsorship day and describes their messages appearing with the show. A personal anecdote contrasts harsh and kind treatment in everyday exchanges. Science and political news are presented through comic exaggeration; financial outcomes and exact scientific claims are not established by the record.",
+      "themes": "small kindness; reciprocity; sponsorship; media literacy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Gimme Some Candy",
+        "Duckies",
+        "Hard Chargers"
+      ]
     },
     {
       "id": "zefrank-theshow-149",
@@ -2945,10 +3004,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3255,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's request for less crude material prompts comic science commentary. A proposed coined word for possessing a wide vocabulary is introduced through a reported dictionary correspondence and an invitation to use it in published work. The claimed dictionary criteria, actual lexical adoption and publication results are unknown; do not treat the experiment as proof of acceptance.",
+      "themes": "language play; creative collaboration; audience feedback",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Megagaltastic word experiment",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-150",
@@ -2957,10 +3024,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5369,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter announces a pumpkin-carving photo challenge with a deliberately absurd physical constraint and gallery submission instructions. A payment-provider cancellation interrupts Gimme Some Candy and the host proposes switching providers. Topical satire also touches on attention and media use; avoid treating dated research figures or allegations as verified. Do not replicate the historical physical challenge or infer submission totals.",
+      "themes": "creative challenge; infrastructure dependency; attention ethics",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Pumpkin carving challenge",
+        "Gimme Some Candy",
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-151",
@@ -2969,10 +3045,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3693,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A second mock video-blogging lesson contrasts an inexpensive personal medium with conventional media, then satirizes claims of audience size, ambiguous metrics and popularity. The reported traffic figures and comparative analytics are historical assertions, not independently measured. Modern lesson: disclose measurement definitions and resist inflating engagement.",
+      "themes": "media literacy; honest metrics; accessible creativity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ins and outs of video blogging",
+        "Audience measurement"
+      ]
     },
     {
       "id": "zefrank-theshow-152",
@@ -2981,10 +3065,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3516,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer question about language prompts personal schooling anecdotes and a comic analogy between languages and political/social registers. The speaker advocates finding a way to communicate across differing outlooks; the fictional coding example is humour. Gimme Some Candy is reported restored on a different payment provider, with Canadian participation now possible according to the host.",
+      "themes": "communication across differences; access; infrastructure continuity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Gimme Some Candy",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-153",
@@ -2993,10 +3085,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4429,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A Hong Kong greeting and a symbolic sponsorship icon precede period commentary about apologizing for criticism, superficial judgments and a public official's account of technology use. The invented translations and dramatizations are satire, not quotations or actual policy. The transferable theme is accountability and the risk of avoiding an evidence trail.",
+      "themes": "global participation; accountability; media literacy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Gimme Some Candy",
+        "Worst Ever",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-154",

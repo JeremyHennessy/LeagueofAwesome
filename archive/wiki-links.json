@@ -97,7 +97,25 @@
         "zefrank-theshow-127",
         "zefrank-theshow-153"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/Sports_Racers",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "Inaccessible through web tool; HTTP status unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200610*/http://www.zefrank.com/thewiki/Sports_Racers",
+          "method": "public Wayback listing",
+          "outcome": "Inaccessible; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json",
+        "https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/Category:duckies",

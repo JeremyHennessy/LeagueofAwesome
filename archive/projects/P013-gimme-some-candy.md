@@ -1,0 +1,23 @@
+# P013 — Gimme Some Candy
+
+Historical funding mechanism; in progress. No present-day fundraising or payment handling authorized.
+
+## Chronology
+- S001 episodes 129–130: earlier request for a day's sponsor followed by commercial sponsorship; distinct from viewer microsponsorship.
+- 147 (2006-10-17): invitation offers symbolic icons and a short supporter message on the following episode.
+- 148 (October 18): inaugural day's support acknowledged.
+- 150 (October 20): payment-provider interruption reported and alternative provider proposed.
+- 152 (October 24): restoration through PayPal reported, with access extended to Canada according to presenter.
+- 153 (October 25): another icon acknowledged.
+
+## Independent contemporary evidence
+- S045 (Dan Blank, October 25): describes paid icons and accompanying messages; lists three price points and an estimated daily amount. These are reported observations, not audited receipts or proof of a complete pricing schedule.
+- S046 (Jonathan Coulton, November 14): describes creator-assisted adoption of a similar mechanism for his own site. His prices and symbols relate to his service, not automatically the original show's.
+- S047 (Alex Pham, Los Angeles Times, March 18, 2007): reports the show's aggregate sponsorship revenue and small-message mechanism. Financial records and exact coverage unavailable.
+- S009 p. 1: contemporary paper describes donation-linked custom messages.
+
+## Unknowns
+Original payment and gallery interface, complete prices, transaction records, taxes, moderation terms, termination date, actual message archive and permissions. No donor identity extraction.
+
+## Modern lesson
+Keep contribution distinct from purchasing status. If later approved, sustainable support requires transparent costs, explicit permissions, accessible nonfinancial participation, independent accounting and resilience to provider changes. No paid membership or fundraising implied.

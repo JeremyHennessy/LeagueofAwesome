@@ -125,3 +125,12 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Changing direction (140): normalize correction rather than concealing mistakes.
 - ORG points (141): hinted feature, not a verified reward system.
 - Co-creation (131,133,136,138,141): creative invitations and expressive opportunities, original artwork and rights unresolved.
+
+## Thirteenth review batch — everyday curiosity and honest participation
+- Worst Ever (143,147): make familiar objects newly interesting; explicit invitation and source-described audience montage.
+- Productive disagreement (144): a contrary comment prompts an experiment with ordinary materials; do not claim the experiment succeeded.
+- Small kindness (148): everyday interactions can change another person's experience without spectacle.
+- Language play (149,152): invented vocabulary and communication across social registers; do not treat a shared vocabulary as a loyalty test.
+- Gimme Some Candy (147–153): historical contributor funding and infrastructure fragility, not a modern entitlement or ranking.
+- Honest measurement (151): historical satire about confusing views, subscriptions and downloads; modern reporting must define measures and avoid manufactured popularity.
+- Perspective (142): experimental voiceover questions the viewer-presenter relationship; incomplete transcription and unknown authorship.

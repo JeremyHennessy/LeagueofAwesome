@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 147 |
+| Individual transcript-like record reviews | 159 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 148 |
-| Remaining indexed records awaiting available-text review | 101 |
+| Total available-text reviews | 160 |
+| Remaining indexed records awaiting available-text review | 89 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 9 |
+| Wiki URLs with documented retrieval attempt | 10 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 50 |
-| Project dossiers initiated / complete | 11 / 0 |
+| Project/culture register entries | 55 |
+| Project dossiers initiated / complete | 13 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -103,3 +103,6 @@ Parent d49812c568d82db582035d4a4868ba0e8cbcbe62. Prior run [47379782919](https:/
 
 ## Product verification increment 006 — 2026-12-04
 Parent 62bf09018bdbe4f24e0296df7f76340515771dff. Added two real-browser smoke-test groups covering semantic landmarks, form labels, status roles, unique IDs, fragment destinations, keyboard-only private Power Move draft and computed focus style. CI captures three initial viewport screenshots for human review as a seven-day public-repository Actions artifact. No personal data or filled form captured. No prototype HTML/CSS/JS changes, no launch or design approval; tests authored, not counted as passing until actual CI observed. Batch 012 CI run 47380834537 completed successfully before this commit. Archive stays 148/249; next 142–153. Full contrast, assistive-technology, screenshot inspection and release gates remain open.
+
+## Batch 013 — 2026-12-04
+Parent 597ae16ea673bc05ce460151f1cfca26fe24863f. Exact-parent CI run 47381224246 succeeded; job 145209570844 logs inspected: structural validation and 16/16 browser groups passed, artifact 15863719867 uploaded (201564 bytes); screenshot contents not inspected. Full available S001 records 142–153 reviewed: 159 transcript-like + 1 script-like = 160/249 (64.3%), 89 awaiting. All 148 prior reviews unchanged; 142 has explicit missing dialogue, now ten known partial annotations. P012 Worst Ever and P013 microsponsorship initiated; five new project/culture leads, 55 entries and 13 incomplete dossiers. S045/S046 contemporary accounts read; S047 LA Times article examined, reports 250th finale in contrast with 249 pinned dates and 248 catalogues; retain working 249 and investigate rather than add unsupported record. S048 search excerpt corroborates pumpkin challenge; S049 guessed wiki route inaccessible, not counted in exact corpus; S050 Sports_Racers direct and capture-listing attempts inaccessible (10/80 exact wiki leads attempted, zero recovered). All 249 metadata and 80 link mappings match pinned source. No video/audio viewed, original assets recovered, UI change, membership service or deployment. Next 154,155,156,157,158,159,160,161,162,163,164,165; new commit CI pending. Modern doctrine adds low-barrier curiosity and honest measures; screenshot inspection/contrast/assistive-technology QA remain outstanding.

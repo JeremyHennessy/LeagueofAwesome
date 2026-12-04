@@ -52,3 +52,5 @@ Batch 011 execution audit: dynamic restart is controlling. Read actual unresolve
 Batch 011A: priority anchors 175 and 236 are now reviewed; reported shirt and Ray delivery evidence advanced, P011 Human Baton initiated. Continue 129–131,133–141 from canonical data; humanbaton.com historical lead and additional source discovery remain open. Batch 011 CI passed at a4e156b; 011A CI must be observed separately.
 
 Batch 012: next 142–153. Previous 011A CI passed; current batch requires fresh verification. Ray and Human Baton source leads investigated; no media recovered. Follow current canonical statuses and STATUS.md.
+
+Batch 013: next 154,155,156,157,158,159,160,161,162,163,164,165. Increment 006 CI passed; screenshot artifact generated but not inspected. Two dossiers added and census disagreement expanded. Follow canonical unresolved status, not historical queues.
