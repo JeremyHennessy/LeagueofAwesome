@@ -7,16 +7,16 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 56 |
+| Individual transcript-like record reviews | 73 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 57 |
-| Remaining indexed records awaiting available-text review | 192 |
+| Total available-text reviews | 74 |
+| Remaining indexed records awaiting available-text review | 175 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 3 |
+| Wiki URLs with documented retrieval attempt | 4 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 28 |
+| Project/culture register entries | 34 |
 | Project dossiers initiated / complete | 6 / 0 |
 | Public membership or website deployments | 0 |
 
@@ -52,3 +52,6 @@ Parent checkpoint 6e7a42d089e7cada01231080d17ad042c210ada9. Full available texts
 
 ## Owner direction D008 — 2026-12-04
 Historical scrape informs personality and guidance, not replication. Owner explicitly requests modern projects using founding principles, retaining/evolving core traditions including Power Moves. Master plan v1.1, AGENTS, research protocol, Council handbook, decision log, continuation prompt, modern doctrine and W07.4 updated. Three new mission concepts proposed; none launched. Previous archive remains unchanged at 57/249 reviewed until the next review batch is committed. No deployment or outreach authorized by this update.
+
+## Batch 006 — 2026-12-04
+Parent checkpoint 213a79981ffc71ab1f0c7db7235b68dabb28109c. Owner directive D008 recorded in preceding commit. Reviewed full available texts 032–042,076–079,082,084: 17 additions; 73 transcript-like + 1 script-like = 74/249 (29.7%), 175 awaiting. All 57 prior reviews preserved; 59 recent reviews annotated, five explicitly partial (not exhaustive). Six project/culture leads added, 34 register rows; six existing dossiers remain in progress, P003/P005 expanded. Four of 80 wiki URLs attempted, zero recovered; Hard Charger direct/Wayback inaccessible. S023 proceedings excerpt read, full source remains unreviewed. All IDs/dates/description lengths and wiki episode mappings checked against pinned source; no differences found. Source fetch/explicit blob retrieval transient errors, final pinned SHA matched. Standalone Python validator not run; direct consistency checks performed. No independent video review, external outreach, protected assets, paid services, member data or deployment. Next 044–055, source leads, and original modern product prototype development in parallel. See current main for containing checkpoint.

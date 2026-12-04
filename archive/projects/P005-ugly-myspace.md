@@ -16,3 +16,6 @@ The show reports a winner. Original entries, gallery, voting records, winner's p
 **Proposed modern application (NEW_LORE):** a low-stakes creative workshop for unconventional, imperfect work and shared learning; celebrate experimentation without ridiculing creators or sacrificing accessible product design. No contest launched. Next: 076–079, 082, 084 and other leads.
 
 Source: [S001](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json), blob 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Rights to original third-party assets unestablished; link rather than reproduce.
+
+## Batch 006 — voting schedule and participation
+077 (July 6) reminds viewers about challenge; 078 (July 7) reports more than 100 entries, not independently counted. 082 (July 13) describes ten finalists selected Friday, additional iteration over weekend, final vote Monday. 084 (July 17) reports the finalist vote occurred and calls for final voting; 085 announces winner. No actual ballot data, prize delivery or entry gallery recovered. D008: extract the principle of accessible experimentation and iteration, not a mandate to recreate the contest or platform.

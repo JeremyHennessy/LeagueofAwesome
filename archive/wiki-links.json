@@ -154,7 +154,25 @@
         "zefrank-theshow-032",
         "zefrank-theshow-093"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "http://www.zefrank.com/thewiki/Hard_Charger",
+          "method": "public web open; normalized HTTPS URL",
+          "outcome": "inaccessible via web tool; no HTTP status or permanent loss established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200605*/http://www.zefrank.com/thewiki/Hard_Charger",
+          "method": "public Wayback capture listing",
+          "outcome": "inaccessible via web tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json",
+        "https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/The_League_of_Awesomeness",

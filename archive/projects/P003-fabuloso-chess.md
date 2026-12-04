@@ -26,3 +26,6 @@ Source episode text: [S001](https://github.com/jphastings/zefrank-theshow-20year
 - S010 fan music wiki search excerpt offers additional song metadata; page open failed. No verified complete set list.
 - S020 historical chess wiki and public archive listing attempted, both inaccessible; no conclusion of permanent loss.
 Next: find remaining moves, original agreement, vote history and actual performance. The collective win by resignation is supported by 105–106 and 242; no fabricated full game. Dossier remains incomplete.
+
+## Batch 006 — additional selected move reports and coordination
+076 (July 5): bishop to d3; 077 (July 6): castling reported, side unknown; 078 (July 7): pawn to a3; 079 (July 10): host asks for missing move and warns about a future forfeiture, not proof of actual forfeiture; 082 (July 13): knight to c6; 084 (July 17): e4. Preserve these as reported fragments, not a reconstructed complete legal score. D008: use the game as evidence about collective strategy and follow-through; no automatic chess rematch planned.

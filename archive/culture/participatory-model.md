@@ -26,3 +26,6 @@ This is the first evidence-to-product mapping for W07. No application code, memb
 - Small kindness (085): offer voluntary, consent-based local help; do not claim outcomes from an invitation.
 
 Proposals only; no application code or live community service.
+
+## Owner clarification — D008, December 4, 2026
+Historical research informs personality, principles and collaboration design; it does not prescribe repeating historical projects. Keep the archive as institutional memory. Inherit and evolve recognizable core rituals (including Power Moves), but evaluate new missions against contemporary needs and founding values. See [Modern League design doctrine](../../docs/MODERN_LEAGUE.md). Prior modern-application sections are hypotheses about transferable mechanisms, not commitments to reenactments.

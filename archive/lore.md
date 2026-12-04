@@ -51,3 +51,14 @@ Source IDs refer to archive/episodes.json. Modern values are interpretive propos
 - **Amateur experimentation (075,083,085):** accessible creative tools and open voting, see P005 and S021. Preserve creative freedom while avoiding humiliation and inaccessible design.
 - **Small kindness (085):** named water-assistance day is an invitation, not a verified humanitarian outcome.
 - **Chess follow-through (105–106,242; S018):** resignation, clarification, and subsequent performance; exact stakes fulfillment unresolved. See P003.
+
+## Sixth review batch — the Council must earn respect
+
+- **Earned respect (032, May 1):** the host contrasts earned respect with authority demanding it irrespective of conduct. Modern implication: transparent Council decisions, criticism, corrections and human review.
+- **Shared creative identity (033–034):** viewer-created ringtone and music accompany recognizable rituals. Credit actual contributions; never infer rights to copy original assets.
+- **Hall of Fame (039):** comic induction of Bob Ross is historical fictional lore, not evidence of an actual affiliation.
+- **Community chooses formats (039–041):** a last-comment prompt and announced comment experiment reveal an evolving conversation rather than fixed formats. Subsequent records must establish outcomes.
+- **Self-correction and criticism (040,082):** the host acknowledges selecting the wrong comment and later announces a space for critique of himself. Preserve openness to dissent, not abusive comments as a rule.
+- **Iteration and unfinished work (078,079,082,084):** reported participation, finalists improving entries and a missing chess move illustrate creativity and coordination friction.
+
+D008 distinguishes inherited traditions from historical artifacts. Retain evidence of uncomfortable humor without treating it as a modern behavioral standard. The League is an original contemporary institution, not a restaging of the old show.

@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 56,
+    "transcript_reviews": 73,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 57,
-    "known_partial_text_reviews": 3,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations currently cover batches 003–005; prior records may also have gaps."
+    "available_text_reviews": 74,
+    "known_partial_text_reviews": 5,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–006; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -649,10 +649,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4777,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A follow-up comic video-game sketch leads into Hard Charger mythology and an absurd recognition sign. The host questions treating ideological conflict as a problem solved by killing people and challenges authority demanding respect irrespective of conduct. A senator checking executive power illustrates accountability across partisan labels; historical news claims remain unverified.",
+      "themes": "accountability; nonviolence; scrutiny across labels; playful identity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Hard Chargers",
+        "Dirty Space News",
+        "Sports Racer identifiers"
+      ]
     },
     {
       "id": "zefrank-theshow-033",
@@ -661,10 +670,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4909,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel footage contrasts familiar and unfamiliar designs, expresses homesickness, and plays with mock product promotion. The host thanks a viewer for producing a Sports Racer ringtone, then invokes League membership and comic exclusions. This attests a viewer-created audio contribution in the text, not verified audio or an official membership rule.",
+      "themes": "shared creative identity; homesickness; accessibility of contributions; humour",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racer ringtone",
+        "League of Awesomeness",
+        "Duckies",
+        "Hard Chargers"
+      ]
     },
     {
       "id": "zefrank-theshow-034",
@@ -673,10 +692,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3894,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer challenges the host's treatment of Europe, answered with exaggerated accents. Historical news contrasts a robotics student's reported immigration difficulties with military technology priorities. A viewer-submitted duck-themed power move and separately credited music are recognized. Stereotypes and period commentary should not become modern norms.",
+      "themes": "cross-cultural self-reflection; human talent; creative collaboration; recognition",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Something from the Comments",
+        "Viewer music"
+      ]
     },
     {
       "id": "zefrank-theshow-035",
@@ -685,10 +713,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2598,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel observations about unequal access to beaches lead into a critique of intelligent-design reasoning and the distinction between scientific appearance and explanatory evidence. The record has incomplete quoted passages after several introductory clauses and the viewer-comment transition; it was read in full as available, not certified complete.",
+      "themes": "access; skepticism; scientific reasoning; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-036",
@@ -697,10 +733,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3068,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A guest tip, extinction and asteroid-risk reporting, and emerging social networks lead into discussion of impersonal growth and tradeoffs of imposing protective controls on online communities. The opening leaves a viewer-comment quotation incomplete. Learn from questions about growth and safety without adopting historical positions as policy or minimizing safeguarding needs.",
+      "themes": "risk literacy; human-scale community; safety tradeoffs; collaboration",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Tuesday Tips",
+        "Duckies",
+        "MySpace"
+      ]
     },
     {
       "id": "zefrank-theshow-037",
@@ -709,10 +754,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5046,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel comedy with an elaborately described opening and duck motif leads into historical commentary about institutional power and political leaders' asserted personal insights. A viewer question prompts a recurring comic song. The transcriber asks for help identifying opening music, an unresolved artifact attribution.",
+      "themes": "curiosity; uncertainty; everyday absurdity; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Duckies",
+        "Something from the Comments",
+        "Bonnet de douche"
+      ]
     },
     {
       "id": "zefrank-theshow-038",
@@ -721,10 +775,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2238,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A fabricated language lesson introduces newcomers to a false version of the show. During travel commentary the host invents alternative interpretations of signs and explains a photo-zoom technique before imagining an extravagant effect of his own. Ordinary objects become creative prompts, but no formal sign-submission project is established by this episode alone.",
+      "themes": "visual literacy; creative reinterpretation; play; newcomer ritual",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Are the new viewers gone yet?",
+        "Solamente gags",
+        "Alternate meanings for signs"
+      ]
     },
     {
       "id": "zefrank-theshow-039",
@@ -733,10 +796,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3158,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel and safety-card observations include a comic claim that Bob Ross was inducted into the League's Hall of Fame. The host reflects on signs and digital representations, notes loss of internet access and proposes a next-day sarcastic response to the final viewer comment. The Hall of Fame reference is fictional recognition, not real affiliation; the comment ritual is followed by 040.",
+      "themes": "shared mythology; visual interpretation; access; audience co-creation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "League Hall of Fame",
+        "Hard Chargers",
+        "Tharcathtic Barthelona Thurthday"
+      ]
     },
     {
       "id": "zefrank-theshow-040",
@@ -745,10 +817,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3732,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "With internet access restored, comments frame jokes about a record-deal invitation and historical political language. The planned sarcastic last-comment segment includes a self-correction about selecting the wrong comment. This supports bounded audience-led formats and admitting errors, not scientific inference of dishonesty from speech alone.",
+      "themes": "feedback; self-correction; language scrutiny; audience interaction",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Tharcathtic Barthelona Thurthday"
+      ]
     },
     {
       "id": "zefrank-theshow-041",
@@ -757,10 +837,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3777,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A mock hiding guide opens the show. A viewer criticizes first-comment posts; the host questions fixed conversational conventions and announces an intended Comment King of the Hill experiment. Historical news commentary examines surveillance and oversight. The proposal is directly attested; launch, mechanics and outcome need further evidence.",
+      "themes": "community experimentation; open participation; privacy; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Comment King of the Hill",
+        "Hard Chargers",
+        "Are the new viewers gone yet?"
+      ]
     },
     {
       "id": "zefrank-theshow-042",
@@ -769,10 +858,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2263,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A travel-delay narrative uses dialogue between comic versions of the host to describe frustrating communication, inconvenience and observations of airport workers. The host states that it was recorded Sunday before Monday travel; retain May 15 indexed release date and distinguish production timing. No organized project established.",
+      "themes": "empathy; communication under stress; self-deprecation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge",
+        "Travel episodes"
+      ]
     },
     {
       "id": "zefrank-theshow-043",
@@ -1250,10 +1347,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3330,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A day prompt invites viewers to ask others how they are doing, followed by comic dialogue about metaphor and analogy and deliberately fabricated Independence Day history based on hot dogs. The care prompt should be adapted with respect for boundaries rather than insistence on disclosure. Ends with a reported chess move.",
+      "themes": "care; language; absurd fictional history; voluntary participation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Chess",
+        "Daily prompts"
+      ]
     },
     {
       "id": "zefrank-theshow-077",
@@ -1262,10 +1367,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4463,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A mock newcomer tutorial and reminder about the Ugly MySpace challenge precede self-conscious comedy and historical research/news discussion. The host reports castling in the chess game. The drug-study and political claims are not medical advice or independently checked findings.",
+      "themes": "imperfection; audience dialogue; creative deadlines",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Fabuloso Chess",
+        "Are the new viewers gone yet?"
+      ]
     },
     {
       "id": "zefrank-theshow-078",
@@ -1274,10 +1388,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4126,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host reports more than 100 entries in the Ugly MySpace challenge and encourages further submissions. A viewer request prompts a plain-language, deliberately ridiculous visual explanation of redistricting and distortion of representation. Ends with a chess move. Entry count is reported, not independently audited; political specifics remain historical claims.",
+      "themes": "participation; explanation of complex systems; experimentation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Fabuloso Chess",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-079",
@@ -1286,10 +1409,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3159,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host jokes about illness, appearance and self-presentation before scrutinizing historical reporting about privileged access and influence. Closes by asking the Fabulosos for their missing move and warning about a possible lost turn. This establishes reported coordination friction, not proof of actual forfeiture.",
+      "themes": "self-deprecation; accountability; collaboration friction",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Chess",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-080",
@@ -1331,10 +1462,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3764,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Clarifies that the next day's Ugly MySpace vote will select ten finalists, who can develop entries before a final Monday vote. In response to criticism, announces a dedicated forum for criticism of the host. Historical legal commentary follows. Ends with a reported chess move; no forum posts or voting records inspected.",
+      "themes": "iterative creation; structured voting; criticism of leadership; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Fabuloso Chess",
+        "Criticism forum"
+      ]
     },
     {
       "id": "zefrank-theshow-083",
@@ -1364,10 +1504,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2849,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Reports that ten finalists were chosen Friday and calls for a final vote. Expresses anxiety about an audition and includes a viewer-submitted child's gesture; actual footage not inspected or reproduced. Ends with a chess move. Supports finalist schedule, not vote totals or prize delivery.",
+      "themes": "vulnerability; participatory decision-making; recognition; iteration",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ugly MySpace showdown",
+        "Power Moves",
+        "Fabuloso Chess"
+      ]
     },
     {
       "id": "zefrank-theshow-085",
