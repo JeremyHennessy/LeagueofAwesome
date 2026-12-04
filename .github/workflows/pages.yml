@@ -25,6 +25,8 @@ jobs:
           persist-credentials: false
       - name: Validate canonical archive
         run: python3 scripts/validate_archive.py
+      - name: Check source palette contrast
+        run: python3 scripts/check_palette.py
       - name: Install pinned build and QA dependencies
         run: |
           python3 -m venv .pages-venv
