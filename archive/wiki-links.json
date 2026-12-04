@@ -556,7 +556,26 @@
       "episode_ids": [
         "zefrank-theshow-225"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/Earth_Sandwich",
+          "method": "public web fetch, HTTPS equivalent of historic HTTP link",
+          "outcome": "not accessible through web tool; no HTTP status established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200606*/http://www.zefrank.com/thewiki/Earth_Sandwich",
+          "method": "public archived-capture listing attempt",
+          "outcome": "not accessible through web tool; archived capture existence unresolved"
+        }
+      ],
+      "alternative_sources": [
+        "https://duncan.co/earth-sandwich/",
+        "https://duncan.co/the-other-half-of-the-earth-sandwich-video/",
+        "https://jeffmilner.com/index.php/2006/05/31/if-the-earth-were-a-sandwich/"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/SportsRacer_Holiday_MySpace_Adoption_Program",

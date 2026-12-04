@@ -4,9 +4,9 @@
 
 | Project / motif | Evidence status | Episode evidence or lead | Source / lead | Research note |
 |---|---|---|---|---|
-| Earth Sandwich | confirmed | 043; 225 | [link](https://duncan.co/earth-sandwich/) | Participants coordinate opposite points of Earth with bread; accessible secondary contributions and evidence requirements; dates and participant accounts need precise reconciliation. |
-| Fabuloso Friday | confirmed | 225; 060 (linked lead) | [link](https://blog.ted.com/ze_frank_and_hi/) | Community authorship of an episode using a wiki; separate drafts, performed result and reaction. |
-| Fabuloso Chess | confirmed | 080,081,106,242 (linked leads) | [link](https://joco.wiki.gg/wiki/Songs_from_Ze_Frank%27s_%22The_Show%22) | Viewer-coordinated chess against the host; document rules, moves and outcome. |
+| Earth Sandwich | confirmed; dossier in progress | 043; 061; 225; 249 | [link](https://duncan.co/earth-sandwich/) | [Dossier P001](projects/P001-earth-sandwich.md): launch, June 12 announcement, participant confirmation and publication-date discrepancy; footage/coordinates not independently verified. |
+| Fabuloso Friday | confirmed; dossier in progress | 056; 060 (script); 061; 225 | [link](https://blog.ted.com/ze_frank_and_hi/) | [Dossier P002](projects/P002-fabuloso-friday.md): June 5 invitation, June 9 script-like record and June 12 response independently contextualized by TED. Video comparison pending. |
+| Fabuloso Chess | confirmed | 080,242 (reviewed); 081,106 (leads) | [link](https://joco.wiki.gg/wiki/Songs_from_Ze_Frank%27s_%22The_Show%22) | Viewer-coordinated chess against the host; document rules, moves and outcome. |
 | Human Baton / Running Fool | confirmed | 225 | [link](https://www.core77.com/posts/5705/) | Community relay and hospitality across the US; reconstruct actual itinerary without publishing private addresses. |
 | Ugly MySpace showdown | mentioned in reviewed transcript | 225; 075 (linked lead) | [link](http://www.zefrank.com/thewiki/I_knows_me_some_ugly_myspace_showdown) | Recover format, timeline, submissions and outcome. |
 | Sports Racer holiday MySpace adoption | mentioned in reviewed transcript | 225 | [link](http://www.zefrank.com/thewiki/SportsRacer_Holiday_MySpace_Adoption_Program) | Recover actual mechanics before modern adaptation. |

@@ -7,13 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript reviews recorded | 15 |
-| Remaining indexed records awaiting transcript review | 234 |
+| Individual transcript-like record reviews | 26 |
+| Individual community script-like record reviews | 1 |
+| Total available-text reviews | 27 |
+| Remaining indexed records awaiting available-text review | 222 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
+| Wiki URLs with documented retrieval attempt | 1 |
 | Wiki pages individually recovered | 0 |
-| Initial project/culture register entries | 23 |
+| Project/culture register entries | 23 |
+| Project dossiers initiated / complete | 2 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -30,9 +34,12 @@ Monthly source counts: 2006-03: 11; 2006-04: 20; 2006-05: 22; 2006-06: 22; 2006-
 
 Original website and Internet Archive collection did not open directly in initial web inspection; secondary transcript mirror is accessible. Rights for full text republication not established. Source descriptions may contain editorial/transcription errors. Original wiki and ORG page survival not yet audited. No full-project coverage claim, no member census, no contact with Ze and no external endorsement. No background execution configured by this commit.
 
-March 13 record 245 reviewed: 80 numbered farewell messages in the available transcript; historical audience testimony, not a current member census. Episode 242 transcript ends at an incomplete set-list heading. Next batch: chronological 003 onward, plus 060 and other project-rich episodes. Maintain the distinction between machine indexing and actual analytical review.
+March 13 record 245 reviewed: 80 numbered farewell messages in the available transcript; historical audience testimony, not a current member census. Episode 242 transcript ends at an incomplete set-list heading. Historical next batch: 003 onward (superseded by batch 003 below). Maintain the distinction between machine indexing and actual analytical review.
 
 ## Master-plan audit (2026-12-04)
 All ten baseline files inspected. Upstream blob refetched and parsed: 985,957 HTML-description characters, 249 unique dated records. All episode ID/date/length comparisons and all 80 extracted wiki link-to-episode arrays match; 15 existing reviewed records have notes and themes. 23 project/culture rows confirmed as rows, not completed dossiers. No additional episode reviews, video inspection, wiki recovery or external contact performed in this audit. No complete project dossier under the new protocol has been established. Source quality and rights remain unresolved.
 
 The expanded master plan, research protocol, requirements and source registers, Head Council handbook, decision register, and reusable prompt control subsequent work. Run the portable validation script on a checkout; its execution status is separate from this metadata audit. Next substantive batch: 003–011 and 060 where feasible; attempt one public archival lead; update exact dispositions. The March 17, 2027 milestone and static prototype approach are proposals, not guarantees or owner-approved release dates. No recurring task, website or public campaign created.
+
+## Batch 003 — 2026-12-04
+Parent checkpoint 878e6abb9f752ef88a033b216bc1ce3f186a1814. Read complete available text for 003–011, 056, 060 and 061. 056 is known partial; 060 is a community script-like record and is counted separately, not a verified original manuscript. 26 transcript-like reviews plus 1 script-like review = 27/249 (10.8%), 222 awaiting. All previous review notes retained. Two source-backed but incomplete dossiers created: P001 Earth Sandwich and P002 Fabuloso Friday. June 12 announcement and participant's June 15 video-submission date are distinguished, exact completion timeline remains open. Historical wiki attempt recorded for Earth Sandwich, plus TED-linked original site and March 13 archive item/metadata attempts, all inaccessible through web tool. No video viewed, no new rights clearance, no public outreach or website deployment. All 249 episode metadata and 80 wiki arrays rechecked against pinned source; no mismatch. Existing validator updated to recognize script review status; standalone Python execution not performed in this session. Next: chronological 012–021, 057–059 and more archival leads as feasible. See current main for containing checkpoint.

@@ -1,0 +1,31 @@
+# P001 — Earth Sandwich
+**Historical project; dossier in progress.** Reviewed 2026-12-04. Existence confirmed from the fan-preserved episode text and accessible participant accounts; exact execution details remain partly unresolved.
+
+## Premise and mechanics
+Episode 043 (2006-05-16) presents the challenge: place bread simultaneously at antipodal points, supply evidence, and use a geographic opposite-point tool. Those unable to find a viable counterpart could submit a photo of their own contribution. A playful certificate and another reward were offered; the fictional deadline was expressed in arbitrary units. The rules created an easily understood global task with genuine geographical and coordination constraints.
+
+## Timeline and evidence
+| Date | Event / evidence | Classification |
+|---|---|---|
+| 2006-05-16 | Challenge issued in episode 043 | Confirmed in available transcript; original video not reviewed |
+| 2006-05-31 | [Jeff Milner](https://jeffmilner.com/index.php/2006/05/31/if-the-earth-were-a-sandwich/) discusses seeking a counterpart using the geographic concept | Contemporary participant/observer account; no evidence his proposed attempt succeeded |
+| 2006-06-09 | Episode 060 community script-like record includes globe/bread imagery | Script direction, not observed footage |
+| 2006-06-12 | Episode 061 announces success, credits Jonathan and Duncan, refers viewers to video and grants playful recognition | Reported by presenter in fan transcript; announcement date supported by index |
+| 2006-06-15 | [Duncan's post](https://duncan.co/earth-sandwich/) is dated June 15; June 15, 2026 update retrospectively asserts that video documentation was submitted on the 2006 date | Participant report; earlier June 12 announcement means dates need reconciliation, possibly distinct publication events |
+| 2006-06-21 | [Duncan's contemporary account of the other half](https://duncan.co/the-other-half-of-the-earth-sandwich-video/) identifies Morgan in New Zealand and the brothers' travel through Spain | Direct participant account supporting both sides; no private address retained |
+| 2007-02-13 | Episode 225 lists project among internship accomplishments | Presenter retrospective |
+| 2007-03-17 | Episode 249 references project and video in retrospective footage descriptions | Transcript reference; footage not viewed |
+| 2026-06-15 | Duncan's retrospective playfully reports overdue certification | Current participant-authored revival of original mythology, not independent proof of original institutional authority |
+
+## Artifacts and outcomes
+The source episode refers to a geographic tool, a contribution gallery, and video documentation. Duncan's page links a video and displays a certificate image; the web text was retrieved but the audiovisual recording and certificate image contents were not independently inspected. The original historical wiki page and attempted archive listing were inaccessible through the available web tool on 2026-12-04. No permanent loss is inferred. The successful Spain/New Zealand collaboration is supported by participant reporting and the show; simultaneity, exact coordinates, precedence over all other attempts and exact publication date remain unverified.
+
+Credits: Ze Frank for issuing the challenge; Jon/Jonathan and Duncan Rawlinson and Morgan for the collaboration as reported by the participant source. No personal addresses or identity dossiers. Rights for reproducing recordings, images, songs, original tools or participant submissions are not established. Link rather than copy.
+
+## Proposed modern lesson (NEW_LORE)
+Design missions with simple shared rules, a real coordination task, several useful participation routes, modest time limits, and visible evidence. Recognize contributors without ranking their human worth. A modern paired collaboration could unite people across regions without requiring travel, expenses, public precise locations, or unsafe behavior. No mission launched.
+
+## Open work
+Recover original video/tool/gallery and archived wiki; establish dates, artifact provenance and outcome evidence. Resolve the June 12 announcement vs June 15 publication/submission claim; do not collapse them into one invented completion date. No completed dossier claim.
+
+Episode source: [S001](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json), blob 667d6e0445d117e7e5e5e6501cee80af2df6cce2; see canonical episode IDs and [source register](../../docs/SOURCE_REGISTER.md).

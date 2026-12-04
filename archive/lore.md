@@ -21,3 +21,12 @@ Source IDs refer to archive/episodes.json. Modern values are interpretive propos
 - **Happy Week (127, 132):** a viewer-requested theme implemented through fictional institutional rules. Modern application: community input can change the agenda, without coercive punishment.
 - **Accountability (242):** the presenter publicly acknowledges a lost challenge and honors its stakes; the Ray project is reported completed, artifact still unverified.
 - **The audience's own voice (245):** direct historical testimony of collaboration, confidence, gratitude and continuing momentum; see [voices](voices.md).
+
+## Third review batch — March openings and June collaboration
+
+- **Duckies (005, 2006-03-23):** early observed appearance in this review sequence, not established first-ever appearance; spoken date is inconsistent with index.
+- **Our Dear and Glorious Leader (008, 2006-03-28):** ironic label applied to Google; distinguish the platform gag from any real authority and from the fictional League.
+- **Audience reciprocity (010, 2006-03-30; 056, 2006-06-05):** the presenter thanks the audience for making the monologue more than solitary speech and later frames shared viewing as relief from loneliness. Do not generalize personal statements to all viewers.
+- **Distributed authorship (056, 060, 061):** viewer-written material is invited under a time constraint; a surviving script-like record documents the proposed performance, and the next reviewed episode credits the writers. See P002 and source S007. Exact stage execution remains unknown.
+- **Recognition through participation (061):** the Earth Sandwich announcement grants playful status for a completed contribution. See P001. Modern interpretation: celebrate outcomes rather than prestige.
+- **Counterexamples (006, 060):** the original used jokes about obedience, insult and control. The revival should distinguish voluntary satire from actual governance or humiliating membership requirements.

@@ -11,9 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 15,
+    "transcript_reviews": 26,
     "video_reviews": 0,
-    "original_script_authenticity_verified": 0
+    "original_script_authenticity_verified": 0,
+    "script_reviews": 1,
+    "available_text_reviews": 27,
+    "known_partial_text_reviews": 1,
+    "notes": "Available-text review includes fan transcript-like records and a community script-like record; not independent audiovisual review. Explicit completeness annotations currently cover the latest batch only; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -47,10 +51,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3904,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A personable news roundup contrasts everyday worries with public affairs. It questions search suggestions that steer users toward a particular framing, simplistic debates about young people's internet use, and email-pricing barriers to participation. The power-move refrain returns. Political and legal items are historical commentary, not independently fact-checked.",
+      "themes": "media literacy; access; skepticism; audience rituals",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-004",
@@ -59,10 +71,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3548,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel and hotel-room comedy frame discussion of intellectual-property claims, software and search-platform competition, religious freedom and selective news coverage. The presenter juxtaposes institutional power with the desire to feel noticed. Technology enthusiasm is tempered by mock anxiety about a dominant search company.",
+      "themes": "information access; institutional scrutiny; humour; technology skepticism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racers",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-005",
@@ -71,10 +91,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2508,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A deliberately unpolished morning show juxtaposes standardized-test scoring errors, accountability for abuses, medical news, religious attribution in sports and a legal ruling. Duckie language appears in the opening. The speaker's claim that Belarus is fictional is a joke, not geographical fact. Spoken date conflicts with the indexed March 23 date; no video check.",
+      "themes": "accountability; skepticism; absurdity; self-deprecation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Duckies"
+      ]
     },
     {
       "id": "zefrank-theshow-006",
@@ -83,10 +110,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3033,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel footage and hotel comedy alternate with historical political commentary about rebuilding, progress narratives, media and religious freedom. The mock invitation to express an opinion becomes a joke about the show's own authority. The contrast between intimacy and a controlling presenter is important; do not read the comic instruction as an actual norm against dissent.",
+      "themes": "media literacy; self-parody; critique of authority; intimacy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-007",
@@ -95,10 +129,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3153,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A playful reference to another video blog and an invitation for viewers to adjust their posture sit alongside historical commentary about immigration, scientific labor, political civility and judicial impartiality. The episode uses discrepancies between rhetoric and conduct to generate satire. No actual collaborative challenge is established in this record.",
+      "themes": "human connection; accountability; critical thinking; web culture",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racers",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-008",
@@ -107,10 +149,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4068,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel observations and absurd sketches accompany questions about press transparency and the reliability of online document collections. The repeated mock title for Google marks an ironic relationship with information platforms. A closing observation emphasizes educating decision-makers rather than relying on technology alone.",
+      "themes": "provenance; media literacy; human judgment; technology skepticism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge",
+        "Our Dear and Glorious Leader"
+      ]
     },
     {
       "id": "zefrank-theshow-009",
@@ -119,10 +169,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3990,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An eclipse joke, discussion of copyright enforcement versus new distribution models, scrutiny of a search company's practices, and historical political commentary share the episode with sleep and loneliness research references. The mock apocalyptic eclipse explanation is fiction. The host's response to critical email is comic and not evidence about correspondents' actual lives.",
+      "themes": "science literacy; experimentation; skepticism; loneliness; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-010",
@@ -131,10 +188,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4413,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter questions age as a measure of accomplishment and reflects on waiting for happiness rather than living. A historical example of a miscaptioned campaign photograph illustrates the value of a local observer's knowledge; the audience is explicitly thanked for making the monologue a shared experience. The factual news story remains a source claim pending independent check.",
+      "themes": "connection; evidence; local knowledge; questioning status; gratitude",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Sports Racers"
+      ]
     },
     {
       "id": "zefrank-theshow-011",
@@ -143,10 +208,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3772,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Birthday footage, deliberately ridiculous pet advice, and historical news satire build a contrast between intimacy, internet communities, access to the web, and political rhetoric. A joke about specialized online communities highlights the ease of forming groups around unusual interests. The closing birthday greeting is a small ordinary social connection; the absurd advice is not a safety recommendation.",
+      "themes": "belonging; absurdity; media literacy; ordinary connection",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racers",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-012",
@@ -683,10 +756,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2079,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The opening invites viewers to write and supply visual material for Fabuloso Friday, with a suggested duration under three minutes. The show reflects on loneliness, illness, emotion and merchandise as a social signal. The available record contains placeholder notes for an omitted news section and uncertain muted speech, so it is a known partial transcript, not the complete episode.",
+      "themes": "co-creation; bounded contributions; vulnerability; belonging",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-057",
@@ -731,10 +812,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 12182,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "script_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The available record is a community-authored script-like document, with staged props, camera directions, topical jokes about marriage debate, astronomy, caffeine and football, plus song directions. It explicitly turns control of the presenter over to the contributors within the comedy. TED's June 19 contemporary account corroborates the viewer-written project; this source does not establish that every scripted line was performed. Do not treat the script as a verbatim video transcript.",
+      "themes": "collaborative authorship; shared control; satire; execution constraints",
+      "review_material_type": "community_script_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Fabulosos",
+        "Earth Sandwich"
+      ]
     },
     {
       "id": "zefrank-theshow-061",
@@ -743,10 +833,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2782,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel and word-search observations examine the satisfaction of imposing order on a confusing world. The host praises the previous viewer-written episode and promises a modified repeat, then announces the completed Earth Sandwich, credits the Rawlinson brothers, awards fictional recognition and references video documentation. The indexed June 12 announcement precedes the June 15 submission date asserted in a 2026 participant retrospective; distinguish announcement, accomplishment and publication.",
+      "themes": "collective recognition; shared authorship; playful cooperation; pattern-making",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Earth Sandwich",
+        "League of Awesomeness"
+      ]
     },
     {
       "id": "zefrank-theshow-062",

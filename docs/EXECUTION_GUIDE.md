@@ -29,3 +29,6 @@ Next: chronological transcript review beginning 2006-03-21 (001 and 002 already 
 
 ## Expanded controlling plan — 2026-12-04
 [Master execution plan](MASTER_EXECUTION_PLAN.md) is now the detailed work queue. Original W01–W04 map directly to master W01–W04; original W05 maps to master W05, W09 and W10; original W06 maps to master W07–W08. Master W06 adds research infrastructure and quality control. Use [research protocol](RESEARCH_PROTOCOL.md), [requirements](REQUIREMENTS.md), [source register](SOURCE_REGISTER.md), [status](STATUS.md) and [reusable prompt](CONTINUE_PROMPT.md). No previous acceptance criterion is waived. Next batch remains 003–011 plus 060 as feasible.
+
+## Current restart checkpoint
+Batch 003 supersedes the initial 003–011 queue: next 012–021, then remaining chronological records and project anchors 057–059. Record 060 was a script-like document; count it separately. Refer to live STATUS.md for the next batch, not historical instructions above.

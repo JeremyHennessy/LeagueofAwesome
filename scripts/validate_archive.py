@@ -31,10 +31,13 @@ require(all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) for d in dates), "Invalid date
 require(len(episodes) == index["coverage"]["source_records"], "Episode count mismatch")
 require(len(set(dates)) == index["coverage"]["unique_dates"], "Date count mismatch")
 reviewed = [e for e in episodes if e["review_status"] == "transcript_reviewed"]
-require(len(reviewed) == index["coverage"]["transcript_reviews"], "Review count mismatch")
+require(len(reviewed) == index["coverage"]["transcript_reviews"], "Transcript review count mismatch")
+script_reviewed = [e for e in episodes if e["review_status"] == "script_reviewed"]
+require(len(script_reviewed) == index["coverage"].get("script_reviews", 0), "Script review count mismatch")
+require(len(reviewed) + len(script_reviewed) == index["coverage"].get("available_text_reviews", len(reviewed)), "Available-text review count mismatch")
 for e in episodes:
-    require(e["review_status"] in {"indexed_not_reviewed", "transcript_reviewed", "unavailable_documented"}, "Unknown review status: " + e["id"])
-for e in reviewed:
+    require(e["review_status"] in {"indexed_not_reviewed", "transcript_reviewed", "script_reviewed", "unavailable_documented"}, "Unknown review status: " + e["id"])
+for e in reviewed + script_reviewed:
     require(bool(e.get("review_note") and e.get("themes")), "Missing analytical note/themes: " + e["id"])
 require(sum(e.get("video_review_status") == "reviewed" for e in episodes) == index["coverage"]["video_reviews"], "Video count mismatch")
 urls = [l["url"] for l in links]
@@ -70,5 +73,5 @@ if errors:
     for error in errors:
         print("FAIL:", error)
     raise SystemExit(1)
-print(f"PASS: {len(episodes)} indexed records, {len(reviewed)} transcript reviews, {len(links)} historical wiki URL strings.")
+print(f"PASS: {len(episodes)} indexed records, {len(reviewed)} transcript-like reviews, {len(script_reviewed)} script-like reviews, {len(links)} historical wiki URL strings.")
 print("Structural checks only; historical authenticity, review quality, completeness and rights are not established.")
