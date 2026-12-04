@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 26,
+    "transcript_reviews": 40,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 27,
-    "known_partial_text_reviews": 1,
-    "notes": "Available-text review includes fan transcript-like records and a community script-like record; not independent audiovisual review. Explicit completeness annotations currently cover the latest batch only; prior records may also have gaps."
+    "available_text_reviews": 41,
+    "known_partial_text_reviews": 3,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations currently cover batches 003 and 004 only; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -228,10 +228,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5802,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A science-news roundup examines how assumptions about the comparison group can change apparent benefits of drinking, mixes other medical-news claims with playful wordplay, and questions accountability in political reporting. Loneliness recurs in a discussion of isolated labor; niche knitting blogs exemplify online creative subcultures. Historical health/news claims are not independently verified or current guidance.",
+      "themes": "scientific skepticism; methodology; accountability; online subcultures; loneliness",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racers",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-013",
@@ -240,10 +248,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4430,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks whether the host could also do errands, illustrating the developing comment-to-episode conversation. Discussion of audience-created advertising raises the possibility that voluntary creativity can become uncompensated commercial work. The episode also contrasts anonymity, expression and misunderstanding in blogging and online friendship. Other science and political headlines remain historical source claims.",
+      "themes": "participation; value of creative labor; online identity; interpretation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Sports Racers"
+      ]
     },
     {
       "id": "zefrank-theshow-014",
@@ -252,10 +268,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5820,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host jokes about photo tagging and searchability, answers a viewer who relies on the show for outside news, and examines restrictions on digital distribution and official information. A musician's webcast becomes an example of direct online audience-building versus established industry arrangements. The record also contains satire about borders and an official misconduct report; those claims have not been independently verified.",
+      "themes": "information access; metadata; audience dependence; creative independence; skepticism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-015",
@@ -264,10 +288,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4670,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A student previously quoted on the show responds in the blog comments, saying the published quotation was misrepresented. The host plays with this feedback, names his own move Thunder Claw and introduces Turbo as a sidekick alongside the already-mentioned Hoops. The episode also contrasts scientific predictions with claims that offer no testable prediction. The response is a comic exchange, not a formal correction or verified consent to a nickname.",
+      "themes": "feedback loops; playful recognition; testability; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Thunder Claw",
+        "Sports Racer sidekicks",
+        "Power Moves",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-016",
@@ -276,10 +310,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4106,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Recurring astronomy wordplay turns scientific headlines into accessible but deliberately juvenile comedy. The episode moves from technical news to historical healthcare, government charges and disclosure controversies. It shows the mixture of real scientific topics and absurd presentation; neither the jokes nor the source's medical/political claims should be treated as factual guidance without checking.",
+      "themes": "science communication; humour; scrutiny of authority",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Dirty Space News",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-017",
@@ -288,10 +330,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5143,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks how to become a sidekick; the host offers submitting a power move as an alternative to writing a long comment, and presents a viewer contribution with a new nickname. Duckie music recurs. Discussion of surveillance and foreign policy shares space with an intentionally absurd answer to a personal advice question. The explicit invitation is strong evidence for low-barrier creative participation.",
+      "themes": "low-barrier contributions; recognition; audience dialogue; privacy; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Sports Racer sidekicks",
+        "Duckies",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-018",
@@ -300,10 +352,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4426,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Topical commentary questions inconsistent official explanations and incentives for poorly performing contractors. In the closing viewer segment, a cat submission is jokingly rejected as ineligible for the League while a person's power move is praised and receives a nickname. This is an early reviewed reference to the fictional League, not evidence of a real membership institution or an actual rule for the revival.",
+      "themes": "accountability; creative recognition; fictional membership rules",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "League of Awesomeness",
+        "Power Moves",
+        "Sports Racer sidekicks"
+      ]
     },
     {
       "id": "zefrank-theshow-019",
@@ -312,10 +373,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3564,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Mock advice on friendship leads into a discussion of a film advocating that scientists communicate to ordinary people with clarity and humor. Historical claims about intelligence reporting and political conflict are questioned through satire. The episode ends with an observation about shared expression at a baseball game. Some advice/list content appears absent after an introductory colon; the available text was read but may omit visual material.",
+      "themes": "plain-language communication; friendship; skepticism; collective expression",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racers",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-020",
@@ -324,10 +393,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3907,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host turns a political spokesperson's use of Hard Charger into a fictional rival identity excluded from the League. Jokes about strangers and phone etiquette precede scrutiny of surveillance, data collection and emerging platforms. The episode uses in-group rhetoric as comedy; the revival should not translate this fictional antagonism into hostility toward outsiders.",
+      "themes": "privacy; media literacy; in-group satire; fictional rivalry",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Hard Chargers",
+        "League of Awesomeness",
+        "Our Dear and Glorious Leader",
+        "Something from the Neighborhood"
+      ]
     },
     {
       "id": "zefrank-theshow-021",
@@ -336,10 +415,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5361,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A recurring viewer-comment segment associates satisfying thought with laughter through deliberately irreverent analogy. Historical news commentary includes disagreement about official policy and alleged email filtering. The episode reinforces a link between intellectual engagement and humour, without establishing that its comic claims are scientific explanations.",
+      "themes": "intellectual play; humour; communication access; viewer dialogue",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Duckies",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-022",
@@ -776,10 +864,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3563,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host reflects on adulthood as a loss of playfulness and responds to viewers asking about the show's direction and partisan audience boundaries. Political-party satire contrasts labels with actual participation, and comments on MySpace's changing appeal lead back to the upcoming Fabuloso Friday. The invitation to creators is explicit; the jokes about parties are not present-day political recommendations.",
+      "themes": "adult creativity; participation over labels; belonging; experimentation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Fabulosos",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-058",
@@ -788,10 +885,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3983,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer's comment about the price of merchandise prompts a joking appeal to fund a shirt. The presenter explains that the upcoming Fabuloso Friday script is a wiki anyone can contribute to, references its evolving contents and reflects on the limits of participatory decision-making. Other current-affairs satire is historical commentary. This establishes a fundraising lead distinct from later shirt design.",
+      "themes": "open authorship; accessibility; voluntary assistance; collective editing",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Design the German kid a shirt",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-059",
@@ -800,10 +906,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2905,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The presenter thanks a still-small audience for what it has created together, challenges the avoidance of difficult conversations, reports that sixty dollars has been raised for a viewer's shirt and asks for design submissions. He also reports more than a thousand script revisions, instructs the Fabulosos to use polls to nominate a submitter, and gives a midnight deadline and three-minute constraint. These quantities and procedures are reported in the source, not independently counted.",
+      "themes": "community appreciation; constructive disagreement; collective assistance; distributed decision-making; bounded deadlines",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Fabulosos",
+        "Design the German kid a shirt",
+        "Earth Sandwich"
+      ]
     },
     {
       "id": "zefrank-theshow-060",
@@ -950,10 +1066,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3469,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A news segment scrutinizes the removal of privacy language and changes to voting-rights protections. The host introduces a one-minute viewer-written segment, then announces that the fictional League requires a chess game begun during the show to be completed. The audience is asked for its first move by Sunday midnight and suggestions for stakes. The actual contributed minute is absent from this available text; project launch is reported but complete footage remains unreviewed.",
+      "themes": "co-authorship; commitments; collaborative play; privacy; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Fabuloso Chess",
+        "League of Awesomeness",
+        "Say the Opposite"
+      ]
     },
     {
       "id": "zefrank-theshow-071",

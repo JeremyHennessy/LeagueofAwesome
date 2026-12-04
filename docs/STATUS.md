@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 26 |
+| Individual transcript-like record reviews | 40 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 27 |
-| Remaining indexed records awaiting available-text review | 222 |
+| Total available-text reviews | 41 |
+| Remaining indexed records awaiting available-text review | 208 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 1 |
+| Wiki URLs with documented retrieval attempt | 2 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 23 |
-| Project dossiers initiated / complete | 2 / 0 |
+| Project/culture register entries | 26 |
+| Project dossiers initiated / complete | 4 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -43,3 +43,6 @@ The expanded master plan, research protocol, requirements and source registers, 
 
 ## Batch 003 — 2026-12-04
 Parent checkpoint 878e6abb9f752ef88a033b216bc1ce3f186a1814. Read complete available text for 003–011, 056, 060 and 061. 056 is known partial; 060 is a community script-like record and is counted separately, not a verified original manuscript. 26 transcript-like reviews plus 1 script-like review = 27/249 (10.8%), 222 awaiting. All previous review notes retained. Two source-backed but incomplete dossiers created: P001 Earth Sandwich and P002 Fabuloso Friday. June 12 announcement and participant's June 15 video-submission date are distinguished, exact completion timeline remains open. Historical wiki attempt recorded for Earth Sandwich, plus TED-linked original site and March 13 archive item/metadata attempts, all inaccessible through web tool. No video viewed, no new rights clearance, no public outreach or website deployment. All 249 episode metadata and 80 wiki arrays rechecked against pinned source; no mismatch. Existing validator updated to recognize script review status; standalone Python execution not performed in this session. Next: chronological 012–021, 057–059 and more archival leads as feasible. See current main for containing checkpoint.
+
+## Batch 004 — 2026-12-04
+Parent checkpoint f874208d4a055091004e59c103339d04642b8c92. Read full available records 012–021, 057–059, 070: 14 additional transcript-like records. 40 transcript-like + 1 script-like reviews = 41/249 (16.5%); 208 awaiting. Known partial records explicitly annotated now 019, 056, 070 (prior completeness annotations not comprehensive). All 27 previous reviews retained. Recovered and inspected all four pages of S009, Michael Z. Newman's contemporary paper; no original video observation. Original Fabuloso script-discussion URL and Wayback listing attempts inaccessible, so wiki lead dispositions: 2 attempted, 0 recovered, 78 not attempted. P002 expanded with poll/revision/deadline evidence; P003 chess and P004 shirt-assistance dossiers initiated, all four dossiers incomplete. Three new project/practice leads from scholarly source, 26 rows total. Added source-linked participatory culture/product mapping; no website code or launch. All 249 IDs/dates/description lengths and all 80 wiki episode mappings checked against pinned blob; no mismatch. Standalone Python validator not executed; equivalent metadata checks performed via connector session. Next: 022–031, project anchors 081, 085, 106 and additional archival source attempts. No new rights clearance, external outreach, funds or member data collected. See current main for containing checkpoint.

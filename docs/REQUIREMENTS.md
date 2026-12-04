@@ -6,22 +6,22 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W01.1 | Ingest initial source metadata | COMPLETE | 249 IDs, 249 dates, 80 exact wiki URLs match S001 | Recheck on source change; do not confuse with full review |
 | W01.2 | Reconcile census and additional versions | IN_PROGRESS | 249 vs 248; March 13 candidate | Verify creator/archive listing, document residual disagreement |
 | W01.3 | Identify original manuscripts, videos and rights | OPEN | 0 independently authenticated manuscripts | Source-specific status, gaps, provenance and rights |
-| W02.1 | Review all available episode texts | IN_PROGRESS | 27/249 available texts reviewed (26 transcript-like + 1 script-like); 222 awaiting | Next 012–021; all remaining dispositions |
+| W02.1 | Review all available episode texts | IN_PROGRESS | 41/249 available texts reviewed (40 transcript-like + 1 script-like); 208 awaiting | Next 022–031; anchors 081, 085, 106; all remaining dispositions |
 | W02.2 | Independent audiovisual review | OPEN | 0/249 | Access and actual video observation, report partial/unavailable |
-| W02.3 | Audit review fidelity and completeness | OPEN | Latest 12 include material type and completeness; 056 known partial; earlier records need annotations | Add source and completeness fields without deleting notes |
-| W03.1 | Enumerate/classify/deduplicate projects | IN_PROGRESS | 23 entries, including non-project motifs | Full transcript and public source sweeps, stable IDs |
-| W03.2 | Recover historical wiki/public community sources | OPEN | 80 exact URL leads, 1 attempted, 0 recovered | Document every disposition; privacy exclusions allowed |
-| W03.3 | Full project dossiers and artifacts | OPEN | 2 in-progress dossiers P001/P002; 0 complete | Document mechanics, dates, results, rights and limitations |
-| W03.4 | Search beyond explicit wiki links | OPEN | Initial leads only | Record source-class sweeps and bounded saturation |
-| W04.1 | Evidence-linked historical lore | IN_PROGRESS | archive/lore.md initial; 245 farewell analysis | First appearances, glossary, timeline and contradictions |
+| W02.3 | Audit review fidelity and completeness | OPEN | 26 recent reviews include material type/completeness; 019, 056, 070 flagged partial; earlier records need annotations | Add source and completeness fields without deleting notes |
+| W03.1 | Enumerate/classify/deduplicate projects | IN_PROGRESS | 26 entries, including non-project motifs | Full transcript and public source sweeps, stable IDs |
+| W03.2 | Recover historical wiki/public community sources | OPEN | 80 exact URL leads, 2 attempted, 0 recovered | Document every disposition; privacy exclusions allowed |
+| W03.3 | Full project dossiers and artifacts | OPEN | 4 in-progress dossiers P001–P004; 0 complete | Document mechanics, dates, results, rights and limitations |
+| W03.4 | Search beyond explicit wiki links | OPEN | S009 contemporary scholarly paper fully read; three additional project/practice leads | Record source-class sweeps and bounded saturation |
+| W04.1 | Evidence-linked historical lore | IN_PROGRESS | archive/lore.md expanded with April/June rituals; 245 farewell analysis; S009 | First appearances, glossary, timeline and contradictions |
 | W04.2 | Whole-corpus cultural synthesis | OPEN | Provisional themes; selective testimony | Codebook, counterexamples, source-linked conclusions |
 | W05.1 | Define provisional Head Council | COMPLETE | council/CHARTER.md and operating handbook | Role documented as fictional/AI-assisted, accountable to humans |
 | W05.2 | Human-reviewed charter and governance | PROPOSED | Provisional charter only | Ratification, moderation, appeal and conflict policies |
 | W05.3 | Dispatches, decision and correction records | IN_PROGRESS | Charter dispatch and initial DECISIONS.md | Maintain evidence and separate historical/new lore |
 | W06.1 | Repeatable repository validation | IN_PROGRESS | One-time full index/link consistency audit; portable validator added | Run validator on actual files; repeat on every material batch |
 | W06.2 | Provenance/retrieval record | IN_PROGRESS | SOURCE_REGISTER.md expanded with retrieved and unavailable sources | Record actual dates/outcomes, rights, version and source quality |
-| W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 2 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
-| W07.1 | Website information architecture and design | PROPOSED | Master plan, no application files | Internal preview and owner review |
+| W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 4 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
+| W07.1 | Website information architecture and design | PROPOSED | Master plan and archive/culture/participatory-model.md evidence mapping; no application files | Internal preview and owner review |
 | W07.2 | Searchable archive and project atlas | OPEN | No site | Working static prototype using actual archive |
 | W07.3 | Live deployment and accessibility QA | PROPOSED | 0 deployments | Authorization, real browser/device tests, rollback checkpoint |
 | W08.1 | Permission and affiliation clearance | OPEN | No endorsement or rights clearance | Draft respectful request; send only with authorization |

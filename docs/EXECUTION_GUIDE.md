@@ -32,3 +32,5 @@ Next: chronological transcript review beginning 2006-03-21 (001 and 002 already 
 
 ## Current restart checkpoint
 Batch 003 supersedes the initial 003–011 queue: next 012–021, then remaining chronological records and project anchors 057–059. Record 060 was a script-like document; count it separately. Refer to live STATUS.md for the next batch, not historical instructions above.
+
+Batch 004 supersedes the previous restart queue: next 022–031 and anchors 081, 085, 106. Consult STATUS.md for current coverage and source register for actual retrieval results. S009 now inspected in full; preserve historical scholarship separately from new design proposals.

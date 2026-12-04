@@ -234,7 +234,26 @@
       "episode_ids": [
         "zefrank-theshow-060"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "http://www.zefrank.com/thewiki/Talk:Fabuloso_Friday/The_Script",
+          "method": "public web fetch; redirected/normalized HTTPS URL",
+          "outcome": "web tool returned inaccessible URL; no HTTP status established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200606*/http://www.zefrank.com/thewiki/Talk:Fabuloso_Friday/The_Script",
+          "method": "public Wayback capture-listing attempt",
+          "outcome": "web tool returned inaccessible URL; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json",
+        "https://blog.ted.com/ze_frank_and_hi/",
+        "https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/Annoying_Pricks",

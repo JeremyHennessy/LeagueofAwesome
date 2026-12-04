@@ -1,0 +1,19 @@
+# P003 — Fabuloso Chess
+Historical collective game; dossier in progress, 2026-12-04.
+
+## Evidence and chronology
+- 2006-06-23 (070): the presenter introduces a viewer-written segment and says the fictional League requires any game begun on the show to be played to completion. He announces Fabuloso Chess, asks for a first move by Sunday midnight and invites ideas about stakes. The contributed minute is absent from the available record.
+- 2006-07-11 (080): the presenter gives a chess move while addressing the Fabulosos. This confirms an ongoing game but not a recoverable full move list.
+- 2007-03-08 (242): the host reports losing to the Fabulosos and fulfilling a ten-minute song-performance obligation. The available record ends at a set-list heading. The actual performance and exact stakes agreement have not been independently inspected.
+- Michael Z. Newman, *The Community as Artist: The Show with Ze Frank* (2007, pp. 1–2; [S009](https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf)), describes collective forum-based move planning and the host giving his moves in episodes. This independently corroborates the distributed game mechanism.
+
+## Artifact and outcome
+The historical source archive identifies wiki links for the game, including the Fabuloso Friday 2 chess subpage and prize page. These exact game pages remain unexamined; the source index contains leads for 081 and 106. Winner and fulfillment are reported by the host; no full board position, move list, vote history, original forum records, performance video, or song set list independently recovered. Credit the collective Fabulosos and the host; individual contributors and exact participation numbers unknown.
+
+## Modern application — proposed, not historical
+A collective strategy challenge can encourage participants to explain reasoning, consider alternatives, coordinate on a finite decision, and accept an observable result. Prefer a harmless game or collaborative problem-solving task with clear, non-coercive rules, accessible contribution paths and a publicly reviewable outcome. Do not make participants subject to fictional obligations.
+
+## Next evidence
+Read 081 and 106, locate earlier/later move references across the corpus, recover public original wiki/forum material if available, and independently verify performance and final game outcome. Rights to recordings and forum posts unestablished. Dossier not complete.
+
+Source episode text: [S001](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json), blob 667d6e0445d117e7e5e5e6501cee80af2df6cce2.
