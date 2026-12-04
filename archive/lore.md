@@ -152,3 +152,12 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Honest success criteria (177,178): planning and changing rules do not equal outcomes; define what counts before testing.
 - ORG (178): limited volunteer test invitation before planned expansion, not evidence of a completed rollout.
 - Community mythology (166,168,177): rituals and language build belonging, but newcomers must not be required to understand all the jokes.
+
+## Sixteenth review batch — human-scale community and contribution
+- Invisible work (179,180,184): volunteers document the show alongside other responsibilities; no complete original revision history.
+- Staged ORG access (185): initial cohort invited to explore features, without proof of actual tester numbers or success. Fifth-wall reflection examines the creator-audience relationship.
+- Quack pack (186): open play spaces versus portable trusted relationships; metaphor, not a verified feature. Privacy and exit matter.
+- Human Baton (182–185,187–188): dated departure and progress reports strengthen chronology without independent footage.
+- Consent counterexample (187–190): good intentions do not establish consent. Modern welcoming must be opt-in.
+- Baseline (189): changing capacity suggests flexible, low-pressure contributions; anecdotal, not medical guidance.
+- Learning together (180): rest and explaining links between ideas are a personal approach, not a universal claim.

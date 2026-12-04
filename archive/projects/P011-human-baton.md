@@ -19,3 +19,6 @@ S043 direct humanbaton.com and public Wayback listing attempts were inaccessible
 
 ## Additional evidence, batch 015
 Episode 172 (November 22, 2006) thanks Sports Racers for helping with the upcoming relay, supporting the planning phase before the completion reports. The named grant is also mentioned, but funding details, authority and beneficiary records remain unknown.
+
+## Batch 016 — departure and ongoing reports
+182 (December 8) announces departure; 183 (December 11) and 185 (December 13) contain source-described participant greetings and updates; 184 requests documentation, and 187–188 report continued travel. These anchors strengthen chronology before completion reports S008/S040. No exact route, original photos, lodging arrangements or image permission independently verified.

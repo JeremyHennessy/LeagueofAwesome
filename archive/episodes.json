@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 183,
+    "transcript_reviews": 195,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 184,
-    "known_partial_text_reviews": 14,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–015 and anchor follow-up 011A; prior records may also have gaps."
+    "available_text_reviews": 196,
+    "known_partial_text_reviews": 16,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–016 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -3619,10 +3619,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4229,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The opening directly invites viewers to transcribe the episode. A forum question prompts an exaggerated comic history of underwear, mixing historical references with invented claims and a mock technical demonstration. Not reliable historical or health guidance. The opening is evidence of distributed documentation.",
+      "themes": "volunteer transcription; audience questions; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer episode transcription",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-180",
@@ -3631,10 +3639,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4368,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A transcriber note describes balancing exams and voluntary work. A viewer asks about a study break; the host distinguishes a reported research finding from a personal approach involving repetition, rewriting, rest and explaining connections through stories. Several dialogue or visual cues lack content. The personal approach is not established as universal advice.",
+      "themes": "learning; rest; storytelling; voluntary participation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer episode transcription",
+        "Study and storytelling exercise",
+        "Holiday song invitation"
+      ]
     },
     {
       "id": "zefrank-theshow-181",
@@ -3643,10 +3660,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2765,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A greeting expresses comic unease about a duck-shaped merchandise item; the host responds with product parody. The record credits a rendition of the duck song and imagines web intelligence behind unrelated news stories. The conspiracy is fictional satire, not an explanation of actual harm. Audio, merchandise and footage not independently examined.",
+      "themes": "shared symbols; musical contribution; technology satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "ZeDuckie",
+        "Duckies",
+        "General viewer music remixes"
+      ]
     },
     {
       "id": "zefrank-theshow-182",
@@ -3655,10 +3681,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3967,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A source-described Line Rider animation introduces the Friday segment. Historical commentary critiques ambiguous policy goals and Holocaust denial, which is false. The host announces that RunningFool begins the cross-country relay that day, promising coverage during the next month. A dated announcement, not independent journey footage.",
+      "themes": "creative contribution; accountability; relay coordination",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Human Baton / Running Fool"
+      ]
     },
     {
       "id": "zefrank-theshow-183",
@@ -3667,10 +3701,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4582,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A participant greeting and early progress update establish the relay as underway in the show's narrative. Historical commentary criticizes institutional failure to protect young people and selective handling of evidence. The ending describes a fruit-salad visual metaphor. The relay report is not independently verified footage or an exact itinerary.",
+      "themes": "distributed coordination; accountability; safeguarding",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Human Baton / Running Fool",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-184",
@@ -3679,10 +3721,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3034,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A transcriber responds to an acknowledgement of transcription. A toy-performance greeting and satire about monetary calculations of affection precede a request for more relay documentation and a described pinning image. The forum question is missing. Evidence of ongoing efforts, not verified gallery contents.",
+      "themes": "invisible labour; creative expression; documentation; consumerism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer episode transcription",
+        "Human Baton / Running Fool"
+      ]
     },
     {
       "id": "zefrank-theshow-185",
@@ -3691,10 +3741,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2505,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A relay greeting precedes a question about the relationship between creator and audience, revisiting the fifth-wall motif. The initial ORG sign-up cohort is invited to explore the service; points and relay-photo submission are mentioned. Stronger evidence of staged access than the December 4 announcement, not verified usage, tester count or successful wider rollout.",
+      "themes": "reciprocity; staged access; community identity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "ORG",
+        "Awesomeness points",
+        "Human Baton / Running Fool",
+        "Fifth wall"
+      ]
     },
     {
       "id": "zefrank-theshow-186",
@@ -3703,10 +3763,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4294,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A personal recollection contrasts open childhood play spaces with later trusted groups, alongside historical examples of online privacy failures, abuse and platform portability. The quack-pack question serves as a metaphor for social trust, not proof of an ORG feature. Modern implications: voluntary group connection, understandable privacy, safety and freedom to leave.",
+      "themes": "trust; boundaries; portability; community safety",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Quack pack",
+        "ORG",
+        "Playground to posse"
+      ]
     },
     {
       "id": "zefrank-theshow-187",
@@ -3715,10 +3784,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4905,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host announces a holiday social-network experiment intended to address loneliness through a surprise collective gesture toward an unfamiliar person. This establishes an invitation, not recipient consent or benefit. Commentary also discusses creative borrowing and reports relay progress. Do not imitate unsolicited mass attention or identify strangers.",
+      "themes": "belonging; consent counterexample; attribution; cooperation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racer holiday MySpace adoption",
+        "Human Baton / Running Fool"
+      ]
     },
     {
       "id": "zefrank-theshow-188",
@@ -3727,10 +3804,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3887,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Group greetings and a relay update describe continuing volunteer cooperation. The presenter marks nine months of the show and revisits the holiday social-network initiative. The remainder includes an intentionally absurd response to a viewer question, not scientific evidence. No recipient consent, outcome or exact relay itinerary established.",
+      "themes": "shared milestones; coordination; consent; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Human Baton / Running Fool",
+        "Sports Racer holiday MySpace adoption"
+      ]
     },
     {
       "id": "zefrank-theshow-189",
@@ -3739,10 +3824,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2786,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host describes an actor's personal technique of noticing current feelings without requiring them to change, then adapting the task to available energy and focus. The reflection recognizes changing capacity rather than assuming every commitment is equally manageable each day. Anecdotal, not clinical advice.",
+      "themes": "self-awareness; flexible contribution; rest",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Baseline / recalibration"
+      ]
     },
     {
       "id": "zefrank-theshow-190",
@@ -3751,10 +3843,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2596,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting precedes satire about competitive holiday gifting and pressure on recipients. The host announces closing nominations for the holiday social-network initiative and a promised gift; selection and actual outcome await later evidence. The gift-giving jokes are not modern instructions.",
+      "themes": "gift culture; deadlines; consent; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Sports Racer holiday MySpace adoption"
+      ]
     },
     {
       "id": "zefrank-theshow-191",

@@ -14,3 +14,6 @@ The source descriptions support varied artistic forms and a response to a specif
 
 ## Modern implication
 Invite a range of voluntary creative contributions in original formats; specify constraints and credit contributors with consent. Avoid reproducing the historical imagery, songs or animation. A creative prompt is not a verified artifact.
+
+## Batch 016
+182 describes a Line Rider-based Friday opening; 187 also describes an animated opening. Evidence of variety and continued use, not independently observed artwork or attribution.

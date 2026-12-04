@@ -58,3 +58,5 @@ Batch 013: next 154,155,156,157,158,159,160,161,162,163,164,165. Increment 006 C
 Batch 014: next 166,167,168,169,170,171,172,173,174,176,177,178. Prior batch 013 CI passed; new batch requires its own check. Pumpkin gallery link and award reporting recovered as source pointers; original images and costume footage remain unavailable. Follow canonical status.
 
 Batch 015: next 179,180,181,182,183,184,185,186,187,188,189,190. Prior batch 014 CI passed; latest data requires own CI. Gratitude, ORG testing, creative association and Fire Eagle animation evidence recorded; original media inaccessible. Follow canonical status.
+
+Batch 016: next 191,192,193,194,195,196,197,198,199,200,201,202. Batch 015 CI passed; new data requires own CI. Consent-first welcome, ORG cohort invitation, transcription and relay chronology documented; exact holiday wiki inaccessible.

@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 183 |
+| Individual transcript-like record reviews | 195 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 184 |
-| Remaining indexed records awaiting available-text review | 65 |
+| Total available-text reviews | 196 |
+| Remaining indexed records awaiting available-text review | 53 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 11 |
+| Wiki URLs with documented retrieval attempt | 12 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 65 |
-| Project dossiers initiated / complete | 16 / 0 |
+| Project/culture register entries | 69 |
+| Project dossiers initiated / complete | 18 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -112,3 +112,6 @@ Parent 52520713bf6c4c089911dd9a67dca90ff460b014. Prior CI run 47381963530 succee
 
 ## Batch 015 — 2026-12-04
 Parent 70844a9a0f8926e5628dd35b6b6a495cb67a5ba2. Prior run 47382913745 succeeded; job 145215493217 logs inspected: 171 transcript-like + one script-like, 16/16 browser checks, screenshot artifact 15863639211 uploaded (contents not inspected). Full available S001 records 166–174,176–178 read: 183 transcript-like + 1 script-like = 184/249 (73.9%), 65 awaiting. All 172 prior reviews unchanged. Explicit omissions in 176,177,178 bring known partial annotations to 14. Six classified project/culture leads added; 65 entries, 16 incomplete dossiers, new P016 Fire Eagle animation. 172 gratitude inventory and 174 creative association exercise documented; 178 limited ORG test invitation distinguished from successful launch. S056 source-linked video and S058 guessed Olympics wiki/Wayback destinations inaccessible; S057 contemporary August 2007 review read, documenting continued wiki/forum use and historical archive pointers. Guessed wiki path not among 80 exact leads; 11/80 attempted, 0 recovered unchanged. S039 search excerpt gives differing gratitude episode date, retained as discrepancy. All 249 source metadata and 80 exact link mappings matched pinned version; no audiovisual review, deployment, app change or external outreach. Next 179,180,181,182,183,184,185,186,187,188,189,190; CI for new commit pending. Modern doctrine adds gratitude, bounded creativity and honest testing.
+
+## Batch 016 — 2026-12-04
+Parent 41886fce76b15bcf52983639ea78ecc8f28062aa. Prior run 47383739897 succeeded; job 145218418613 logs inspected: 183 transcript-like + one script-like, 16/16 browser groups, screenshot artifact 15865605927 uploaded (contents not inspected). Full available S001 records 179–190 read: 195 transcript-like + 1 script-like = 196/249 (78.7%), 53 awaiting. All 184 prior reviews unchanged; 180/184 explicit omissions, 16 known partial annotations. Four classified leads added, 69 entries; P017 holiday MySpace and P018 transcription dossiers initiated, 18 incomplete dossiers. 185 ORG cohort access invitation, 186 quack-pack metaphor, 189 baseline reflection and relay updates documented. S059 exact holiday wiki direct and capture listing inaccessible (12/80 attempted, 0 recovered); existing S009, S035, S008 and catalogue search excerpts rechecked, no independent holiday project outcome recovered. All 249 source metadata and 80 exact link mappings matched. No video/audio reviewed, app code change, public deployment, member processing or outreach. Next 191,192,193,194,195,196,197,198,199,200,201,202; new CI pending. Modern doctrine adds consent-first welcome, flexible contribution and human-scale trust.

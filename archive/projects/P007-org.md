@@ -27,3 +27,6 @@ Episode 141, October 6: the host hints at coming ORG features and reports an ini
 
 ## Additional evidence, batch 015
 Episode 178 (December 4, 2006) announces a test invitation capped at the first hundred volunteers, then a planned wider opening. Do not infer actual number of testers, service functionality or successful launch. S057 (August 3, 2007) reports that the wiki and forum continued after the show; it does not establish ORG availability on that date. These sources strengthen the rationale for staged, consented testing and continuity.
+
+## Batch 016 — cohort access and social trust
+185 (December 13, 2006) tells the initial sign-up cohort to explore the ORG and mentions points and relay-photo submissions. More concrete than 178's test invitation; no observed interface, actual participant count or verified broader rollout. 186 (December 14) discusses open play spaces, portable trusted groups and online privacy; quack pack is a metaphor, not an established feature. S035 and S009 support later collaborative activity. Modern opt-in groups, understandable controls and exit rights are proposed, not implemented.

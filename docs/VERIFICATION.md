@@ -44,3 +44,8 @@ Repeat on each material archive/prototype change. A green result is only evidenc
 - Tested commit 70844a9a0f8926e5628dd35b6b6a495cb67a5ba2; [run 47382913745](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47382913745), job 145215493217. Actual logs inspected, run/job success.
 - Structural validation passed at 17:04:14Z: 249 indexed, 171 transcript-like and one script-like review, 80 wiki URLs. 16/16 browser groups passed at 17:05:04Z.
 - Artifact 15863639211, 201564 bytes, uploaded successfully; image contents not inspected. Not full accessibility, security or production readiness.
+
+## 2026-12-04 — batch 015 CI
+- Tested commit 41886fce76b15bcf52983639ea78ecc8f28062aa; [run 47383739897](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47383739897), job 145218418613. Actual logs inspected, run/job success.
+- Structural validation passed at 17:08:45Z: 249 indexed, 183 transcript-like and one script-like review, 80 wiki URLs. 16/16 browser groups passed at 17:09:29Z.
+- Artifact 15865605927 (201564 bytes) uploaded; images not inspected. Not full accessibility/security or production readiness.
