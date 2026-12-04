@@ -27,7 +27,7 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W08.1 | Permission and affiliation clearance | OPEN | No endorsement or rights clearance | Draft respectful request; send only with authorization |
 | W08.2 | Voluntary community reconnection | PROPOSED | No outreach and no member census | Approved public invitation, opt-in and consent |
 | W08.3 | Member service privacy/security/moderation | PROPOSED | No backend or data collection; contributor compact draft defines proposed rights/withdrawal | Tested consent, deletion, abuse response and oversight |
-| W09.1 | Mission proposals and evaluation | IN_PROGRESS | Roll Call plus three new mission concepts M001–M003; none launched | Finite scope, contribution paths, measures and human approval |
+| W09.1 | Mission proposals and evaluation | IN_PROGRESS | Roll Call and M001–M003 proposed; private M003 experiment planning desk implemented, CI pending; none launched | Verify planner, refine finite scope, measures and human approval |
 | W09.2 | Actual completed mission | PROPOSED | 0 executed | Document consented outcome and lessons; no fabricated impact |
 | W10.1 | Sustainable operations and release discipline | IN_PROGRESS | Git baseline, initial operating plan | Costs, governance, incidents, rollback, public corrections |
 | W10.2 | March 17 anniversary milestone | PROPOSED | Planning target only | Launch only if gates pass; otherwise honest progress report |

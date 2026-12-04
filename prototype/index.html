@@ -41,7 +41,7 @@
       <div class="cards">
         <article><p class="tag">M001 · Proposed</p><h3>Make One Thing Easier</h3><p>Find an everyday obstacle with a willing partner and create a small reusable guide, accessible resource or useful tool.</p><p class="small"><strong>Evidence:</strong> A usable artifact and consented feedback.</p></article>
         <article><p class="tag">M002 · Proposed</p><h3>Two Places, One Question</h3><p>Compare experiences across regions and turn a shared question into a useful, source-linked finding.</p><p class="small"><strong>Evidence:</strong> Two perspectives, a documented method and a practical result.</p></article>
-        <article><p class="tag">M003 · Proposed</p><h3>The Unfinished Department</h3><p>Give an idea a first attempt, however imperfect. Share the experiment and what you learned.</p><p class="small"><strong>Evidence:</strong> A prototype or documented attempt, including failure.</p></article>
+        <article><p class="tag">M003 · Proposed</p><h3>The Unfinished Department</h3><p>Give an idea a first attempt, however imperfect. Share the experiment and what you learned.</p><p class="small"><strong>Evidence:</strong> A prototype or documented attempt, including failure.</p><p><a href="#braincrack">Plan a private experiment</a></p></article>
       </div>
     </section>
     <section id="power" class="workshop" aria-labelledby="power-title">
@@ -54,11 +54,25 @@
         <label for="draft">Your draft — select and copy if you wish</label><textarea id="draft" rows="5" readonly placeholder="Your draft will appear here."></textarea>
       </form>
     </section>
+    <section id="braincrack" class="workshop" aria-labelledby="braincrack-title">
+      <div><p class="eyebrow dark">02B / Department of Braincrack</p><h2 id="braincrack-title">Give an unfinished idea a small beginning.</h2><p>Do not wait to become an expert. Choose a safe, manageable experiment, decide what you hope to learn, and give yourself permission to stop or change direction.</p><p>For the proposed Unfinished Department mission, this private planning desk is usable now without joining anything. No public mission has launched. You can copy your plan and try it independently if appropriate.</p><p class="small" id="experiment-privacy">Keep it low-risk and within your own authority. Obtain permission before involving other people or their property. This tool only formats a draft locally; it does not assess safety, approve, run, save, or share your experiment. Avoid identifying or sensitive details.</p></div>
+      <form id="experiment-form" autocomplete="off" aria-describedby="experiment-privacy">
+        <label for="idea">The idea I have been putting off</label><input id="idea" maxlength="200" required placeholder="Make confusing instructions easier to understand">
+        <label for="trial">The smallest safe thing I can try</label><input id="trial" maxlength="240" required placeholder="Rewrite one public instruction in plain language">
+        <label for="timebox">Time I can comfortably set aside</label><select id="timebox"><option value="15 minutes">15 minutes</option><option value="30 minutes" selected>30 minutes</option><option value="1 hour">1 hour</option><option value="One short session">One short session</option></select>
+        <label for="evidence">What would help me learn?</label><input id="evidence" maxlength="240" required placeholder="Compare both versions for clarity and identify one improvement">
+        <label for="boundary">Permission or limit to respect (optional)</label><input id="boundary" maxlength="200" placeholder="Use only public material; do not publish without permission">
+        <button type="submit">Draft my small experiment</button>
+        <label for="experiment-draft">Private experiment plan — select and copy if you wish</label><textarea id="experiment-draft" rows="12" readonly placeholder="Your plan will appear here."></textarea>
+        <p id="experiment-status" role="status" class="small">No experiment drafted.</p>
+        <button type="reset">Clear experiment fields</button>
+      </form>
+    </section>
     <section id="field" aria-labelledby="field-title">
       <p class="eyebrow dark">03 / Field Guide</p><h2 id="field-title">A little orientation.</h2>
       <div class="cards compact">
         <article><h3>Power Moves</h3><p>Put your particular abilities, ordinary or extraordinary, to good use. A playful gesture counts, too.</p></article>
-        <article><h3>Braincrack</h3><p>An inherited idea about the danger of hoarding perfect imagined projects. In this League, we make small experiments.</p></article>
+        <article><h3>Braincrack</h3><p>An inherited idea about the danger of hoarding perfect imagined projects. In this League, we make small experiments.</p><p><a href="#braincrack">Open the experiment desk</a></p></article>
         <article><h3>The ORG</h3><p>Our proposed future space for voluntary connection and collaboration. Not yet available; this prototype collects no member data.</p></article>
         <article><h3>The Council</h3><p>Our fictional institutional voice. It can research, propose and explain, not command people.</p></article>
       </div>

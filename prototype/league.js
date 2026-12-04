@@ -14,6 +14,20 @@ function projectRows(markdown){return markdown.split(/\r?\n/).filter(s=>s.starts
 
 function powerDraft(skill,benefit,firstStep){return "My power move: "+(skill.trim()||"Something I can offer")+"\nWho or what it could help: "+(benefit.trim()||"Still exploring")+"\nOne small next step: "+(firstStep.trim()||"Try one manageable experiment")}
 
+function experimentDraft(idea,trial,timebox,evidence,boundary){
+ return [
+  "THE UNFINISHED DEPARTMENT — private experiment plan",
+  "Idea: "+idea.trim(),
+  "First test: "+trial.trim(),
+  "Time box: "+timebox,
+  "Evidence to look for: "+evidence.trim(),
+  "Limits / permission: "+(boundary.trim()||"Keep it low-risk; get permission before involving others."),
+  "Stop if the task exceeds the time box or permissions, or feels unsafe.",
+  "After the test: What happened? What did I learn? Continue, revise, or stop?",
+  "Status: Draft only — no approval, activity or outcome recorded."
+ ].join("\n");
+}
+
 const el=id=>document.getElementById(id);
 function node(tag,content,className){const n=document.createElement(tag);if(content!==undefined)n.textContent=content;if(className)n.className=className;return n}
 function link(label,href){const n=node("a",label);n.href=href;return n}
@@ -50,6 +64,21 @@ function renderProjects(){
  el("project-list").replaceChildren(...found.map(projectCard));
 }
 el("power-form").addEventListener("submit",e=>{e.preventDefault();el("draft").value=powerDraft(el("skill").value,el("benefit").value,el("step").value)});
+el("experiment-form").addEventListener("submit",e=>{
+ e.preventDefault();
+ const fields=["idea","trial","evidence"];
+ if(fields.some(id=>!el(id).value.trim())){
+  el("experiment-status").textContent="Add a nonblank idea, test and learning criterion.";
+  el(fields.find(id=>!el(id).value.trim())).focus();
+  return;
+ }
+ el("experiment-draft").value=experimentDraft(el("idea").value,el("trial").value,el("timebox").value,el("evidence").value,el("boundary").value);
+ el("experiment-status").textContent="Draft ready. Nothing was sent or saved.";
+});
+el("experiment-form").addEventListener("reset",()=>{
+ el("experiment-draft").value="";
+ el("experiment-status").textContent="Experiment fields cleared.";
+});
 el("episode-search").addEventListener("input",()=>{limit=24;renderEpisodes()});
 el("review-filter").addEventListener("change",()=>{limit=24;renderEpisodes()});
 el("more").addEventListener("click",()=>{limit+=24;renderEpisodes()});

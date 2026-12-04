@@ -93,6 +93,33 @@ try:
         assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
         assert not any(not u.startswith(origin + "/") or m != "GET" for m, u in requests), requests
         passed("Private draft: no submission or browser storage")
+        before_experiment = len(requests)
+        page.get_by_role("link", name="Plan a private experiment", exact=True).click()
+        expect(page.locator("#braincrack")).to_be_visible()
+        assert page.evaluate("location.hash") == "#braincrack"
+        page.get_by_role("button", name="Draft my small experiment", exact=True).click()
+        expect(page.locator("#experiment-draft")).to_have_value("")
+        page.get_by_label("The idea I have been putting off", exact=True).fill("Make a guide")
+        page.get_by_label("The smallest safe thing I can try", exact=True).fill("Rewrite one public instruction")
+        page.get_by_label("Time I can comfortably set aside", exact=True).select_option("15 minutes")
+        page.get_by_label("What would help me learn?", exact=True).fill("Compare the two versions")
+        page.get_by_label("Permission or limit to respect (optional)", exact=True).fill("Use public material only")
+        page.get_by_role("button", name="Draft my small experiment", exact=True).click()
+        draft = page.locator("#experiment-draft").input_value()
+        assert "Idea: Make a guide" in draft and "First test: Rewrite one public instruction" in draft
+        assert "Time box: 15 minutes" in draft and "Evidence to look for: Compare the two versions" in draft
+        assert "Limits / permission: Use public material only" in draft and "Status: Draft only" in draft
+        expect(page.locator("#experiment-status")).to_have_text("Draft ready. Nothing was sent or saved.")
+        assert len(requests) == before_experiment, requests[before_experiment:]
+        assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+        passed("Private Braincrack experiment: navigation, required input, draft and no submission")
+        page.get_by_role("button", name="Clear experiment fields", exact=True).click()
+        for field in ("idea", "trial", "evidence", "boundary", "experiment-draft"):
+            expect(page.locator("#" + field)).to_have_value("")
+        expect(page.locator("#timebox")).to_have_value("30 minutes")
+        expect(page.locator("#experiment-status")).to_have_text("Experiment fields cleared.")
+        assert len(requests) == before_experiment
+        passed("Experiment reset and privacy")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert not errors, errors
         passed("Desktop width and no uncaught page errors")
