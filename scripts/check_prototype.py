@@ -111,7 +111,7 @@ try:
             expect(journal_page.get_by_role("heading", level=1)).to_have_text("Transmissions")
             expect(journal_page.locator("article")).to_have_count(len(journal))
             for entry in journal:
-                expect(journal_page.locator("#" + entry["id"] + " h2")).to_have_text(entry["title"])
+                expect(journal_page.locator('article[id="' + entry["id"] + '"] h2')).to_have_text(entry["title"])
             assert journal_page.locator("article").first.get_attribute("id") == latest["id"]
             journal_page.close()
             passed("Canonical latest transmission, permanent links and complete editorial memory")
