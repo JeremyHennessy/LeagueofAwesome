@@ -67,3 +67,8 @@ Repeat on each material archive/prototype change. A green result is only evidenc
 Observed: desktop nav, hero headline, introductory text, both calls to action and independence disclosure are visible and do not overlap. At 390 px, navigation wraps, headline remains readable, calls to action stack and independence disclosure is visible. At 320 px, navigation wraps to two rows, the headline wraps to three lines, both calls to action fit, and disclosure continues below the initial fold. No obvious overlap or horizontal clipping in these three initial viewports. No design changes made.
 
 Scope: initial viewport only; no scrolled screenshots of missions, workshop, archive, or Council records; no measured contrast audit, assistive-technology review, actual handset test or owner visual approval. Existing width/keyboard CI is separate. Artifact has a seven-day retention policy; record hashes and origin, not a permanent artifact guarantee. Next collect scrolled section screenshots and test contrast/assistive technology before release review.
+
+## 2026-12-04 — batch 017 CI
+- Tested commit 2f9373fc916ee01f8ec64ca7a128f5d584865cd3; [run 47385842993](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47385842993), job 145225839679. Actual logs inspected, run/job success.
+- Structural validation passed at 17:20:12Z: 249 indexed, 207 transcript-like and one script-like review, 80 wiki URLs. 16/16 browser groups passed at 17:21:02Z.
+- Artifact 15868225768 (201564 bytes) uploaded; this artifact's contents not inspected. Prior viewport evidence from 47385033594 remains separately documented. Not full accessibility or production readiness.

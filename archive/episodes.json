@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 207,
+    "transcript_reviews": 219,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 208,
+    "available_text_reviews": 220,
     "known_partial_text_reviews": 18,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–017 and anchor follow-up 011A; prior records may also have gaps."
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–018 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -4105,10 +4105,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3982,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting from an ice hotel precedes a reported science experiment concerning ball lightning. The host moves from humorous scientific curiosity to a critique of assumptions, benchmarks and contrary evidence in the contemporary Iraq strategy. Scientific and political claims are historical reportage and commentary, not independently verified findings or experimental instructions.",
+      "themes": "curiosity; evidence; assumptions; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Dirty Science News",
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-204",
@@ -4117,10 +4125,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3553,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A pronunciation joke introduces a Friday discussion of the dependencies and risks of a proposed contemporary military policy. The host examines what would happen if promised cooperation failed and contrasts political incentives with consequences for people. Preserve the period commentary without converting it into a modern political position; the transferable principle is testing dependencies and credible contingencies.",
+      "themes": "contingency; evidence; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day"
+      ]
     },
     {
       "id": "zefrank-theshow-205",
@@ -4129,10 +4144,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3075,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer requests more outdoor material; the host responds with a mock nature documentary that imaginatively reclassifies commonplace urban objects as creatures. The depicted species and ecological explanations are fictional. The closing insider joke is a reminder to make contemporary creative participation understandable to newcomers. No photographs or video independently inspected.",
+      "themes": "everyday curiosity; imagination; audience requests; inclusion",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Street chickens",
+        "Bagged sloths",
+        "Duckies",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-206",
@@ -4141,10 +4166,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3265,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A credited viewer winter-song remix precedes Power Move and Knowledge rituals. The host juxtaposes Renaissance notebooks with a contemporary virtual-world controversy, using adult humour and disputed claims about online identity and earnings. The historical allegations are not independently verified; the episode is relevant to boundaries, virtual spaces and creative culture, not reliable biographical or commercial evidence.",
+      "themes": "remix; virtual community; historical juxtaposition; humour",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fun Winter remixes",
+        "Power Moves",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-207",
@@ -4153,10 +4187,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3071,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host acknowledges audience criticism of the prior episode and stages a deliberately ironic apology followed by comic descriptions of motion-controlled gaming and fictional game concepts. The apology illustrates responsiveness but not necessarily substantive correction; the imagined games are not real products or projects. A winter-song remix is noted in the source.",
+      "themes": "audience feedback; self-correction; creative parody",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fun Winter remixes",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-208",
@@ -4177,10 +4219,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4456,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer greeting and source-described winter-song remix reference earlier invented urban creatures. The presenter reports that a forum request for a weekly theme produced beans, then responds to a further prompt with a fictional family picnic allegory about traditions and resistance to change. The political analogy is historical satire, not an actual family history or modern endorsement.",
+      "themes": "shared agenda; changing traditions; creative constraints",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Beans theme",
+        "Fun Winter remixes",
+        "Bobo twins"
+      ]
     },
     {
       "id": "zefrank-theshow-210",
@@ -4189,10 +4240,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3369,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks about memory games. The presenter discusses reported cognitive-training research, distinguishes improvement on practiced tasks from practical transfer and announces an intention to work with puzzle makers. The transcriber flags a possible misattribution of a quoted interviewee as a game creator. Neither medical claims nor the proposed puzzle collaboration are independently verified here.",
+      "themes": "learning; transfer; source criticism; puzzle collaboration",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Puzzle contest / Tanga",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-211",
@@ -4201,10 +4260,17 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4190,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An anniversary greeting and travel sketches precede a personal account of competing applause during a political speech. The host contrasts gestures of opposition with demonstrating a constructive alternative. The caricatures are satire and period commentary; modern lesson is to turn criticism into accountable action rather than tribal performance.",
+      "themes": "constructive criticism; demonstration; cooperation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros"
+      ]
     },
     {
       "id": "zefrank-theshow-212",
@@ -4213,10 +4279,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2635,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A comic dialogue about fatigue and a playful imagined persona precede a mock hotel checkout guide. The absurd suggestions are not literal etiquette; beneath them are themes of noticing other people's work, leaving considerate contributions and acknowledging one's own errors. No specific artwork or visual performance verified.",
+      "themes": "play; consideration; recognition; self-awareness",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Mental costume",
+        "Mock hotel etiquette"
+      ]
     },
     {
       "id": "zefrank-theshow-213",
@@ -4225,10 +4299,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3504,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Friday commentary distinguishes criticizing a plan while it is being formed from wishing a real undertaking to succeed once people are affected. The host then reports that four Sports Racers plan to enter a toboggan competition under the team name Quack Attack. This is an announced entry, not proof of participation, a trophy or results. Modern lesson is critical planning and mutual support without pressure.",
+      "themes": "constructive criticism; uncertainty; community initiative",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "Quack Attack"
+      ]
     },
     {
       "id": "zefrank-theshow-214",
@@ -4237,10 +4319,21 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3526,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host connects two news items through deliberately invented League scripture, a fictional apocalypse, the Giant Baby and a mythical origin of Power Moves. He explicitly invites participants to submit gestures through the ORG for a forthcoming showdown, emphasizing play rather than coolness. The historical invitation is real evidence in the source; the prophecy, manual, founding summit and adversary are fiction. A contemporary profile S047 independently describes this episode's call for submissions. Outcomes and original artifacts remain unresolved.",
+      "themes": "mythology; participation; playful expression; anti-status",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Power Move Showdown",
+        "Giant Baby",
+        "Little Yellow Book",
+        "ORG"
+      ]
     },
     {
       "id": "zefrank-theshow-215",
@@ -4249,10 +4342,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4768,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer challenges the date of the news used in the fictional prophecy; the presenter playfully adapts the invented manual to the correction and repeats the Power Move call. The rest presents an extended schoolyard allegory for historical political controversy. Distinguish the comic rationalization from genuine historical correction and the invented scripture from an authentic governing document.",
+      "themes": "fictional canon; feedback; evidence versus storytelling",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Move Showdown",
+        "Giant Baby",
+        "Little Yellow Book",
+        "Forum comments"
+      ]
     },
     {
       "id": "zefrank-theshow-216",

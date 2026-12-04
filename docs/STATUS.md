@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 207 |
+| Individual transcript-like record reviews | 219 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 208 |
-| Remaining indexed records awaiting available-text review | 41 |
+| Total available-text reviews | 220 |
+| Remaining indexed records awaiting available-text review | 29 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 13 |
+| Wiki URLs with documented retrieval attempt | 14 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 73 |
-| Project dossiers initiated / complete | 19 / 0 |
+| Project/culture register entries | 79 |
+| Project dossiers initiated / complete | 20 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -121,3 +121,6 @@ Parent c15dbe16deea6bd6034fb105343511b51fa1e2ac. Prior run 47385033594 succeeded
 
 ## Product visual evidence checkpoint — 2026-12-04
 Parent 2f9373fc916ee01f8ec64ca7a128f5d584865cd3. Actual screenshot ZIP artifact 15866996543 from run 47385033594 at c15dbe16deea6bd6034fb105343511b51fa1e2ac downloaded, extracted and all three initial viewport PNGs visually inspected (1440×900, 390×844, 320×844). Landing hero and navigation appear coherent with stacked mobile CTAs, no obvious overlap/clipping; at 320 px independence disclosure extends below fold. Current HTML/CSS/JS Git blobs match tested commit. See VERIFICATION.md for hashes and exact scope. No prototype code, archive records, design approval or public deployment changed. Full scrolled-section visual review, contrast and assistive technology checks outstanding. Batch 017 CI 47385842993 was in progress when checked. Archive remains 208/249; next 203–207,209–215.
+
+## Batch 018 — 2026-12-04
+Parent 4662a08c49b324e0c27a96559d59e7e83645a914. Batch 017 CI 47385842993 succeeded; job 145225839679 logs inspected (207 transcript-like + one script-like, 16/16 browser groups, artifact 15868225768 uploaded). Prior landing viewport inspection preserved. Full available S001 203–207,209–215 read: 219 transcript-like + one script-like = 220/249 (88.4%), 29 awaiting. All 208 prior reviews unchanged; 18 known partial annotations unchanged. Six classified leads added, 79 register entries, 20 incomplete dossiers. P020 Power Moves initiated; 214–215 fictional Giant Baby and Little Yellow Book, January showdown invitation independently corroborated by S047 search excerpt; Quack Attack reported planned entry, outcome unknown; Fun Winter remix cues and S061 title metadata recorded. S062 exact Power Move wiki and Wayback listing inaccessible (14/80 attempted, 0 recovered). Targeted Quack Attack search did not establish result. All 249 source metadata and 80 wiki arrays matched pinned version. No original media reviewed, no app code or deployment change. Next 216,217,218,219,220,221,222,223,224,226,227,228; new CI pending. Modern doctrine adds playful expression without ranking, constructive criticism and useful learning transfer.

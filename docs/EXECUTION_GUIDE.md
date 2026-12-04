@@ -62,3 +62,5 @@ Batch 015: next 179,180,181,182,183,184,185,186,187,188,189,190. Prior batch 014
 Batch 016: next 191,192,193,194,195,196,197,198,199,200,201,202. Batch 015 CI passed; new data requires own CI. Consent-first welcome, ORG cohort invitation, transcription and relay chronology documented; exact holiday wiki inaccessible.
 
 Batch 017: next 203,204,205,206,207,209,210,211,212,213,214,215. Batch 016 CI passed; new data requires own CI. Mixed recipient response, ORG expanded-test report and January musical collaboration documented; discussion wiki unavailable.
+
+Batch 018: next 216,217,218,219,220,221,222,223,224,226,227,228. Batch 017 CI passed; new archive needs own CI. Power Moves dossier, showdown invitation, historical mythology and six leads documented; source wiki inaccessible.

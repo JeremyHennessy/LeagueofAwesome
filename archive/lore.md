@@ -169,3 +169,13 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - Music collaboration (197–199): an explicit invitation and reported submissions, with peer help for beginners. Preserve rights and individual choice.
 - Consciousness (200–201): historical inquiry into agency, social cognition and self-deception; no scientific doctrine imposed on the League.
 - Induction hiatus (202): comic institutional authority is fictional; modern participation must not depend on approval by the Council.
+
+## Eighteenth review batch — making play matter
+- Street chickens (205,209): audience requests prompt imaginary reinterpretation of ordinary surroundings; later shared vocabulary recurs in music. Fiction, not zoology.
+- Feedback (207): the host responds to criticism through an ironic apology; acknowledgement is distinct from correction.
+- Beans (209): forum input reportedly shapes a weekly theme; shared traditions can evolve rather than become fixed rules.
+- Learning transfer (210): the presenter distinguishes task practice from useful everyday skill, while an editor flags a possible attribution error. No clinical efficacy claim.
+- Constructive criticism (211,213): offer alternatives and evaluate plans before commitment; support actual people rather than winning arguments.
+- Quack Attack (213): reported community-initiated team entry, outcome unknown.
+- Giant Baby and Little Yellow Book (214–215): invented scripture, prophecy and origin story used to renew Power Move participation. S047 contemporary reporting corroborates the invitation and playful anti-cool purpose. Do not elevate this fictional myth into a real governing authority.
+- Power Moves (P020): open expression rather than prestige, acknowledging historical exclusionary jokes as counterexamples.

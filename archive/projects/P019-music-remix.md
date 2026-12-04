@@ -10,3 +10,6 @@ Historical dossier in progress; original rights and recordings remain unresolved
 
 ## Unknowns and modern lesson
 Exact music, backing track, submissions, authorship, licenses and later outcomes unverified. Provide original, permissioned prompts and beginner-friendly pathways; enable optional collaboration and attribution rather than assuming a license to adapt historical work.
+
+## Batch 018 — Fun Winter
+203 describes a winter song; 206,207,209 explicitly describe winter-song remixes, supporting continued viewer contributions. S061 Apple Music listing independently catalogs the original track title under a 2007 release, not the individual remixes or rights. JoCopedia S010 search excerpt identifies a later cover. Exact linkage to the January 3 instrumental invitation remains unverified. No audio listened to.
