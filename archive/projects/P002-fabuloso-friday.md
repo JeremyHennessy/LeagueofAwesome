@@ -29,3 +29,6 @@ Invite Sports Racers to co-write Council dispatches, propose alternative solutio
 Recover original wiki version history, script discussion, performed video, later Fabuloso episodes and related contemporary reporting; compare script and actual performance. Separate Fabuloso Chess into its own dossier. No completed dossier claim.
 
 Episode source: [S001](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json), blob 667d6e0445d117e7e5e5e6501cee80af2df6cce2; see [source register](../../docs/SOURCE_REGISTER.md).
+
+## Batch 007 — development before the first episode
+054 (June 1) announces audience guidance for the next week's production after comment confusion; the source is partial. 055 (June 2) confirms the next Friday show will be viewer-created. This precedes the formal June 5 invitation (056). 049 records a viewer's concern that comments had displaced the content. The revival should preserve different levels of participation and avoid assuming all members want to co-author every output. No original project relaunch planned under D008.

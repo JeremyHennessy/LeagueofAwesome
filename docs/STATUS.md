@@ -7,16 +7,16 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 73 |
+| Individual transcript-like record reviews | 85 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 74 |
-| Remaining indexed records awaiting available-text review | 175 |
+| Total available-text reviews | 86 |
+| Remaining indexed records awaiting available-text review | 163 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
 | Wiki URLs with documented retrieval attempt | 4 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 34 |
+| Project/culture register entries | 37 |
 | Project dossiers initiated / complete | 6 / 0 |
 | Public membership or website deployments | 0 |
 
@@ -55,3 +55,6 @@ Historical scrape informs personality and guidance, not replication. Owner expli
 
 ## Batch 006 — 2026-12-04
 Parent checkpoint 213a79981ffc71ab1f0c7db7235b68dabb28109c. Owner directive D008 recorded in preceding commit. Reviewed full available texts 032–042,076–079,082,084: 17 additions; 73 transcript-like + 1 script-like = 74/249 (29.7%), 175 awaiting. All 57 prior reviews preserved; 59 recent reviews annotated, five explicitly partial (not exhaustive). Six project/culture leads added, 34 register rows; six existing dossiers remain in progress, P003/P005 expanded. Four of 80 wiki URLs attempted, zero recovered; Hard Charger direct/Wayback inaccessible. S023 proceedings excerpt read, full source remains unreviewed. All IDs/dates/description lengths and wiki episode mappings checked against pinned source; no differences found. Source fetch/explicit blob retrieval transient errors, final pinned SHA matched. Standalone Python validator not run; direct consistency checks performed. No independent video review, external outreach, protected assets, paid services, member data or deployment. Next 044–055, source leads, and original modern product prototype development in parallel. See current main for containing checkpoint.
+
+## Batch 007 — 2026-12-04
+Parent checkpoint de3b3a533ebd1e8234a2c806a716bd92cdc45459. D008 reaffirmed by owner; no old-project replication. Full available texts 044–055 read: 12 additions, 85 transcript-like + 1 script-like = 86/249 (34.5%), 163 awaiting. All 74 prior notes unchanged; six explicit partial annotations (not exhaustive). Three project/practice rows added (37 total); P001/P002 expanded; six dossiers still incomplete. S025–S029 source leads added; original May 23 episode URL unavailable via web tool, no permanent loss inferred. Four historical wiki URLs previously attempted, zero recovered. All 249 metadata/80 wiki arrays matched pinned source. Standalone Python validator not executed; equivalent direct checks performed. No video viewed or primary manuscript authenticated. No outreach, spending, member data, rights clearance or public deployment. Next 062–063,067–069,071–074,086–088 and modern prototype in parallel. See current main for containing checkpoint.

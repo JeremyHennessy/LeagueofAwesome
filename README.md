@@ -7,8 +7,8 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 The original show is our source of character and principles, not a list of projects to repeat. [Modern League doctrine](docs/MODERN_LEAGUE.md) sets the contemporary direction, retaining and evolving core traditions such as Power Moves while proposing original missions.
 
 ## The archive
-- [Episode index](archive/episodes.json): 249 dated source records, 74 individually reviewed available texts (73 transcript-like, 1 script-like), 0 videos independently reviewed.
-- [Projects and culture](archive/projects.md): 34 entries; six in-progress project dossiers; further discovery required.
+- [Episode index](archive/episodes.json): 249 dated source records, 86 individually reviewed available texts (85 transcript-like, 1 script-like), 0 videos independently reviewed.
+- [Projects and culture](archive/projects.md): 37 entries; six in-progress project dossiers; further discovery required.
 - [Historical wiki link index](archive/wiki-links.json): 80 exact URLs discovered in source records.
 - [Sports Racer voices](archive/voices.md): analysis of the audience farewell compilation.
 - [Participatory culture and proposed design implications](archive/culture/participatory-model.md): evidence-to-product working note.

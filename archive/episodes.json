@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 73,
+    "transcript_reviews": 85,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 74,
-    "known_partial_text_reviews": 5,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–006; prior records may also have gaps."
+    "available_text_reviews": 86,
+    "known_partial_text_reviews": 6,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–007; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -890,10 +890,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3657,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host answers criticism of musical segments by turning a historical news quotation into a recurring baby-and-walnuts joke. Commentary questions intrusive information collection and technological overconfidence. The Earth Sandwich support appeal continues; the closing identifies a musical treatment of the running joke. Song words and visual performance are not reproduced or verified.",
+      "themes": "playful response to criticism; creative motifs; privacy; skepticism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Earth Sandwich",
+        "Power Moves",
+        "Viewer music",
+        "Giant babies"
+      ]
     },
     {
       "id": "zefrank-theshow-045",
@@ -902,10 +912,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3223,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A malfunctioning camera frames discussion of Internet habits, historical ethics controversies and the reputational consequences of editable online information. The host asks viewers to interpret a sign and seeks contacts in Spain for Earth Sandwich coordination. The question is evidence of a participatory prompt; no submitted sign interpretations or successful team outcome established here.",
+      "themes": "resilience; responsibility for information; creative prompts; cross-region cooperation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Earth Sandwich",
+        "Alternate interpretations of signs",
+        "Hard Chargers"
+      ]
     },
     {
       "id": "zefrank-theshow-046",
@@ -914,10 +933,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4297,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host thanks Boing Boing for publicizing the Earth Sandwich and names Spain/New Zealand as the most promising candidate team. Historical news satire questions discrepancies between public language and policy, highlights dissent, and discusses social rituals at work. Announces a Monday comment-game launch. The guest's parenting sketch is absurd comedy, not safe practical advice. Contemporary Boing Boing article S025 confirms publicity, not completion.",
+      "themes": "cooperation; freedom to dissent; language scrutiny; anticipation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Earth Sandwich",
+        "King of the Comments",
+        "Say the Opposite",
+        "Tuesday Tips"
+      ]
     },
     {
       "id": "zefrank-theshow-047",
@@ -926,10 +955,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2403,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Responds to a request about singing comment-game rules amid camera problems, announces an upcoming radio appearance for Earth Sandwich and describes an unsuccessful or unresolved Fiji/Mali coordination attempt involving a request for payment. Historical ethics commentary criticizes conduct irrespective of party. No rules transcription or confirmation that the radio appearance occurred in this record. Corrects the earlier 047 ringtone lead: this text is not about ringtone production.",
+      "themes": "coordination friction; reciprocity; resilience; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "King of the Comments",
+        "Earth Sandwich",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-048",
@@ -938,10 +976,21 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4574,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Announces a clickable King of the Comments experiment with changing daily rules. A mock camera and proposed merchandise satirize the need to buy objects to validate experiences. Invites viewer-designed shirts and ringtone/answering-message ideas, with an intended recording session. The original interactive interface, gallery, recordings and sales are unverified. Historical legal commentary asks what remedy exists when institutions evade oversight.",
+      "themes": "iterative community design; co-creation; transparent funding; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "King of the Comments",
+        "Viewer-designed shirts",
+        "Sports Racer ringtone",
+        "Placebo Camera",
+        "Earth Sandwich"
+      ]
     },
     {
       "id": "zefrank-theshow-049",
@@ -950,10 +999,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3126,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Questions why round-number milestones matter and responds to a viewer who misses the earlier content now that comments have become prominent. The show then scrutinizes historical corporate and governmental accountability. This is a useful counterexample: not every viewer welcomed increasing participation, and the Council should preserve room for passive audiences, disagreement and editorial clarity.",
+      "themes": "dissent; milestone skepticism; audience diversity; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-050",
@@ -962,10 +1019,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3798,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The fiftieth episode acknowledges the need for sustainable funding and thanks an award source while presenting a fake newcomer introduction. Historical commentary contrasts future-oriented environmental discussion and institutional separation of powers. The producer's funding and longevity concerns are historical evidence, not an endorsement of any modern monetization model.",
+      "themes": "sustainability; future orientation; checks and balances; absurdity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Virtual Interventions",
+        "Web 0.2",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-051",
@@ -974,10 +1040,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4023,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Uses neighborhood visual comedy to introduce the contrast between disaster recovery and underlying vulnerability in historical reporting about New Orleans. A viewer's costume submission is recognized. The episode questions media-driven priority setting; historical engineering and policy assertions are not independently verified. This is a prompt for modern evidence-led assistance, not a disaster-response recommendation.",
+      "themes": "resilience; evidence versus publicity; creative contribution; human needs",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Viewer costumes",
+        "Duckies"
+      ]
     },
     {
       "id": "zefrank-theshow-052",
@@ -986,10 +1061,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3370,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A mock staff meeting satirizes brainstorming and editorial process. The host questions the absence of dialogue in a historical international dispute, responds to a viewer who says newcomers miss insider jokes, and invites remixes using the Summer Jamz track. Newman's contemporary analysis corroborates the song's role in shared mythology. The TVDB summary says the comment game stopped for now, but the available transcript does not explicitly establish cessation; keep this as an unresolved catalogue claim.",
+      "themes": "dialogue; inclusive onboarding; creative remix; collaboration friction",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Summer Jamz",
+        "Bobo twins",
+        "King of the Comments",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-053",
@@ -998,10 +1083,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2988,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Continues the comic staff-meeting and written-brainstorm format, mixing irreverent discussion of language with historical press-briefing satire. The imagined staff is a performance device, not proof of an actual organizational roster. The Council can learn from the humorous treatment of collective ideation without copying the cast or excluding contributors.",
+      "themes": "brainstorming; fictional bureaucracy; language; scrutiny",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Bobo twins",
+        "Mock editorial staff",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-054",
@@ -1010,10 +1104,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 868,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Announces that viewers will help tell the host how to make a show the following week, citing confusion in the comments. The record includes a terse placeholder for a historical news item, so it is partial. This bridges the comment experiment to Fabuloso Friday but does not establish its eventual success by itself.",
+      "themes": "co-authorship; adapting format; learning from friction",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Something from the Comments",
+        "Daily prompts"
+      ]
     },
     {
       "id": "zefrank-theshow-055",
@@ -1022,10 +1125,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2463,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Confirms that the next Friday show will be created by viewers. Uses neighborhood notices as a metaphor for accessible but variable-quality publishing, and credits a viewer's observation in a discussion of historical diplomacy. Ends abruptly after disturbing news. The available record does not establish whether any omitted footage exists.",
+      "themes": "open publishing; editorial quality; viewer ideas; peaceful dialogue",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fabuloso Friday",
+        "Something from the Neighborhood",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-056",

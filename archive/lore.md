@@ -62,3 +62,11 @@ Source IDs refer to archive/episodes.json. Modern values are interpretive propos
 - **Iteration and unfinished work (078,079,082,084):** reported participation, finalists improving entries and a missing chess move illustrate creativity and coordination friction.
 
 D008 distinguishes inherited traditions from historical artifacts. Retain evidence of uncomfortable humor without treating it as a modern behavioral standard. The League is an original contemporary institution, not a restaging of the old show.
+
+## Seventh review batch — change, dissent and creative ownership
+
+- **King of the Comments (041,046–048):** proposed, announced and described as changing rules daily. Original interface and later outcome unresolved. 052 catalogue summary suggests suspension but transcript does not establish it. Use as a lesson in revisable community rules, not a game to recreate.
+- **Meaningless products (048):** the mock camera satirizes purchase as proof of experience; actual merchandise plans and contribution invitations show funding and identity can coexist. Modern participation must not require purchases.
+- **Summer Jamz and Bobo twins (052–053):** a remix invitation and mock staff brainstorm illustrate shared language and creative mythology; keep fictional roles separate from real staff.
+- **Dissent and different forms of belonging (049,052):** one viewer misses the earlier content and another reports difficulty onboarding friends. The Council must welcome both creators and quiet observers, explain traditions and listen to criticism.
+- **Sustainable creativity (050,054–055):** acknowledges funding needs and evolves toward viewer-written formats. Avoid treating historical creative participation as costless or unanimous.
