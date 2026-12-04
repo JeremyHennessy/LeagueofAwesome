@@ -123,7 +123,7 @@ for entry in entries:
     date = entry["date"]
     if not re.fullmatch(r"[0-9]{4,}-[a-z0-9-]+", eid) or eid in seen:
         raise RuntimeError("Invalid or duplicate transmission ID")
-    if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", date) or date < previous_date:
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date) or date < previous_date:
         raise RuntimeError("Transmission dates must be chronological")
     if not isinstance(entry["title"], str) or not entry["title"].strip() or not isinstance(entry["paragraphs"], list) or not entry["paragraphs"] or not all(isinstance(x, str) and x.strip() for x in entry["paragraphs"]):
         raise RuntimeError("Empty or invalid transmission")
