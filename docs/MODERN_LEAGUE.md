@@ -78,3 +78,6 @@ The owner requested GitHub Pages app planning and implementation. The first rele
 
 ## Zero-to-one implementation (D017)
 The first two proposed missions now have local editable starter examples connected to the existing Braincrack desk. The examples use public or permissioned information and a small time box, with evidence and consent boundaries. Never overwrite a participant's existing plan when selecting a different example. This is an original planning affordance, not a real-world mission launch, enrollment or proof of usefulness. Verification pending.
+
+## Character before mechanics (D018)
+See [living Council character](../council/PERSONALITY.md), synthesized across all 249 recorded episode analyses. The League's public life should be an original continuing conversation, not a collection of productivity tools. A visitor can enjoy it without completing a task. Put actual Council writing first; permit projects and mythology to arise from real exchanges. The current site does not receive replies; do not represent it as a realtime AI or a real membership community. Existing local tools are optional, not the point of belonging.
