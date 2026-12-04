@@ -22,3 +22,10 @@ Repeat on each material archive/prototype change. A green result is only evidenc
 - Structural validation passed at 16:26:40Z: 249 source records, 109 transcript-like and one script-like review, 80 historical wiki URLs. Pinned source comparison was performed separately during batch 009.
 - Actual Chromium browser checks passed 12/12 groups at 16:27:09Z: the ten baseline groups plus private Braincrack mission navigation, required fields, draft content and no submission, and experiment reset/privacy.
 - Private draft and experiment tests observed no added requests or local/session storage, not a comprehensive security certification. Desktop and mobile widths checked, not visual screenshot inspection or a full accessibility audit. Existing checkout action deprecation warning persists; no unnecessary dependency changes made. No site deployed and no active missions or members claimed.
+
+## 2026-12-04 — batch 010 and private draft portability increment 005
+
+- Tested commit: 884431b3467c20e703ee0f0db9258debf72c3fde. [Run 47377633700](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47377633700), job 145196835838. Run/job success and actual logs inspected.
+- Standalone structural validation succeeded at 16:35:25Z: 249 indexed records, 121 transcript-like reviews, one script-like review and 80 historical wiki URLs. Direct pinned-source comparison was performed separately in batch 010.
+- Actual Chromium browser checks passed 14/14 groups at 16:35:51Z. Prior 12 groups passed; two new groups verified explicit user-initiated Power Move and Braincrack file exports, exact filenames/content, no additional HTTP requests or local/session storage by the site. Reset/disabled state also tested. Exported files are user-controlled, not publication or service persistence.
+- Responsive width and keyboard skip-link checks passed; no complete visual screenshot inspection, accessibility/security audit or public deployment. The checkout action Node.js deprecation warning remains, without failure. Rerun after material changes. Documentation-only evidence revision does not alter tested application or archive files.
