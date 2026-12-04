@@ -1,0 +1,14 @@
+# Council decision register
+All entries are new revival project decisions; none represents Ze Frank's approval or a human community vote.
+
+| ID | Date | Decision | Status / authority | Rationale and reversibility |
+|---|---|---|---|---|
+| D001 | 2026-12-04 | Use LeagueofAwesome repository as canonical project history | Owner requested | Preserve commits and data; future change requires explicit migration. |
+| D002 | 2026-12-04 | Use all 249 recovered source records as working denominator | Research working decision | 248 catalogue count unresolved; preserve additional record and adjust only with documented evidence. |
+| D003 | 2026-12-04 | Treat Head Council as a fictional, disclosed AI-assisted custodian | Owner requested creative role; operating boundaries documented | Protect participant agency and avoid false affiliation; human governance can revise charter. |
+| D004 | 2026-12-04 | Source links and original summaries, not wholesale third-party texts | Rights-preserving research decision | Rights unverified; permissioned archival reproduction can be considered later. |
+| D005 | 2026-12-04 | Suggested March 17, 2027 anniversary milestone, conditional on readiness | Proposed only | Meaningful date; do not promise launch or sacrifice safeguards. |
+| D006 | 2026-12-04 | Prefer a low-cost static read-only prototype before member infrastructure | Proposed only | Minimizes irreversible costs/data processing; owner may choose another approach. |
+| D007 | 2026-12-04 | Adopt expanded workstreams and requirements as the execution plan | Owner requested plan; implementation choices provisional | Preserve old evidence and charter; update plan transparently as findings change. |
+
+Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.

@@ -1,6 +1,6 @@
 # Living status — 2026-12-04
 
-Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoint: 268bbf85353f01389fb5953a621412ff9ebdb108. This register accompanies the second review batch; verify the containing Git commit for the current checkpoint.
+Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoint: 268bbf85353f01389fb5953a621412ff9ebdb108. Second review checkpoint: 7dc0c9d60808a97464024b29917d3fb2e4abbbea. Master-plan audit completed against that checkpoint; verify the containing Git commit for the current planning revision.
 
 | Measure | Count |
 |---|---:|
@@ -31,3 +31,8 @@ Monthly source counts: 2006-03: 11; 2006-04: 20; 2006-05: 22; 2006-06: 22; 2006-
 Original website and Internet Archive collection did not open directly in initial web inspection; secondary transcript mirror is accessible. Rights for full text republication not established. Source descriptions may contain editorial/transcription errors. Original wiki and ORG page survival not yet audited. No full-project coverage claim, no member census, no contact with Ze and no external endorsement. No background execution configured by this commit.
 
 March 13 record 245 reviewed: 80 numbered farewell messages in the available transcript; historical audience testimony, not a current member census. Episode 242 transcript ends at an incomplete set-list heading. Next batch: chronological 003 onward, plus 060 and other project-rich episodes. Maintain the distinction between machine indexing and actual analytical review.
+
+## Master-plan audit (2026-12-04)
+All ten baseline files inspected. Upstream blob refetched and parsed: 985,957 HTML-description characters, 249 unique dated records. All episode ID/date/length comparisons and all 80 extracted wiki link-to-episode arrays match; 15 existing reviewed records have notes and themes. 23 project/culture rows confirmed as rows, not completed dossiers. No additional episode reviews, video inspection, wiki recovery or external contact performed in this audit. No complete project dossier under the new protocol has been established. Source quality and rights remain unresolved.
+
+The expanded master plan, research protocol, requirements and source registers, Head Council handbook, decision register, and reusable prompt control subsequent work. Run the portable validation script on a checkout; its execution status is separate from this metadata audit. Next substantive batch: 003–011 and 060 where feasible; attempt one public archival lead; update exact dispositions. The March 17, 2027 milestone and static prototype approach are proposals, not guarantees or owner-approved release dates. No recurring task, website or public campaign created.

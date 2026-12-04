@@ -14,7 +14,13 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 
 ## The Council
 - [Founding charter and first dispatch](council/CHARTER.md)
+- **[Master execution plan](docs/MASTER_EXECUTION_PLAN.md)** — the complete research, institution and website roadmap.
 - [Research execution guide](docs/EXECUTION_GUIDE.md)
+- [Research protocol](docs/RESEARCH_PROTOCOL.md) and [source register](docs/SOURCE_REGISTER.md)
+- [Living requirements](docs/REQUIREMENTS.md)
+- [Council operating handbook](council/OPERATING_GUIDE.md) and [decision log](council/DECISIONS.md)
+- [Reusable execution prompt](docs/CONTINUE_PROMPT.md)
+- [Structural validation](scripts/validate_archive.py) — run from a checkout with Python 3
 - [Custodian instructions](AGENTS.md)
 
 The Head Council is a newly created fictional, disclosed AI-assisted editorial/custodial office accountable to human participants. It is neither Ze Frank nor an official successor, and it claims no authority over people. No endorsement is established. Our archive retains source links, factual metadata and original analytical notes, not wholesale third-party scripts or recordings. Full reproduction requires rights clearance.

@@ -26,3 +26,6 @@ Once archival evidence and positioning are adequate, design a searchable, access
 - Public site, if separately implemented, tested for actual live operation, accessibility, consent and source accuracy.
 
 Next: chronological transcript review beginning 2006-03-21 (001 and 002 already reviewed); in parallel inspect 060 and the remaining project-rich episodes. Episodes 080, 103, 127, 132, 208, 242 and 245 have now been reviewed from available transcript records; verify video fidelity separately. Do not overwrite current review notes without evidence.
+
+## Expanded controlling plan — 2026-12-04
+[Master execution plan](MASTER_EXECUTION_PLAN.md) is now the detailed work queue. Original W01–W04 map directly to master W01–W04; original W05 maps to master W05, W09 and W10; original W06 maps to master W07–W08. Master W06 adds research infrastructure and quality control. Use [research protocol](RESEARCH_PROTOCOL.md), [requirements](REQUIREMENTS.md), [source register](SOURCE_REGISTER.md), [status](STATUS.md) and [reusable prompt](CONTINUE_PROMPT.md). No previous acceptance criterion is waived. Next batch remains 003–011 plus 060 as feasible.
