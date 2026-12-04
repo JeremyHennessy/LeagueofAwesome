@@ -92,3 +92,6 @@ Scope: initial viewport only; no scrolled screenshots of missions, workshop, arc
 
 ## 2026-12-04 — corrected public smoke verified
 Source 3b489fa4c9e7ba2012f28156e3991b8d84e841b1; run 47391511845, build 145246190598 and deploy 145246813517 completed successfully; actual logs inspected. 48 files, 39 rendered references, 18 packaged browser groups passed at 17:53:07Z. Public root and seven exact assets verified 17:53:36Z and 17:54:37Z. Live mobile archive/search and two private mission starters passed 17:54:35Z, no extra draft requests or site storage. Direct web open unavailable; no new screenshot inspection or full accessibility audit. No membership service.
+
+## 2026-12-04 — automated source palette release gate
+Source 5aa15b3e0982729cc87d9bd9373c2c068c092bb5; run 47397745706 completed successfully, build 145267680844 and deploy 145268561643 logs inspected. 20 selected source palette pairs passed 18:26:45Z; 48 files/39 references, 18 packaged browser groups passed 18:27:50Z. Public root/seven asset hashes verified 18:28:23Z and 18:29:25Z; live mobile archive/search and two private mission starters passed 18:29:25Z with no extra draft requests/site storage. No full rendered accessibility or screen-reader audit. Subsequent archive/plan changes not yet verified live.
