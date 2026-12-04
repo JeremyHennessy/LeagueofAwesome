@@ -34,3 +34,6 @@ No mass republication of copyrighted third-party transcripts, audio, video, imag
 ## Spirit
 
 Make participation easy, credit contributions, welcome disagreement, use humour to puncture self-importance, favour small achievable missions and report actual outcomes. No hierarchy of human worth. The Council serves the Sports Racers, not the reverse.
+
+## Current execution transition — 2026-12-04
+The pinned available-text census is complete (249/249). Do not repeat the chronological queue unless new evidence warrants it. Run two parallel lanes: (A) closure evidence in P007/P010/P013/P016/P019/P020/P021 and voices; then remaining 64 wiki leads, 26 incomplete dossiers, source fidelity, audiovisual and census gaps, and corpus synthesis; (B) modern-first public preview, preserving tested flows and styling. Before further UI additions, verify the latest release, then measure contrast and assess keyboard/assistive-technology coverage. Prioritize useful private participation and original Council dispatches; ORG/Quack Packs remain conceptual until separately authorized. Use the current STATUS and REQUIREMENTS, never historical fixed queues. No membership, outreach, spend or mission activation implied.
