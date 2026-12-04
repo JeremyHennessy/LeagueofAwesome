@@ -54,3 +54,16 @@ Repeat on each material archive/prototype change. A green result is only evidenc
 - Tested commit c15dbe16deea6bd6034fb105343511b51fa1e2ac; [run 47385033594](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47385033594), job 145222982058. Actual logs inspected, run/job success.
 - Structural validation passed at 17:15:44Z: 249 indexed, 195 transcript-like and one script-like review, 80 wiki URLs. 16/16 browser groups passed at 17:16:43Z.
 - Artifact 15866996543 (201564 bytes) uploaded; images not inspected. Not full accessibility/security or production readiness.
+
+## 2026-12-04 — actual landing viewport visual inspection
+- Source: artifact 15866996543, [run 47385033594](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47385033594), tested commit c15dbe16deea6bd6034fb105343511b51fa1e2ac. Downloaded ZIP (201564 bytes), extracted and opened all three actual PNGs. The image dimensions and SHA-256 digests below were computed from the extracted bytes.
+- The current archival commit 2f9373fc916ee01f8ec64ca7a128f5d584865cd3 has byte-identical prototype HTML/CSS/JS (verified Git blob SHAs: index.html 9ce4afd9023bd446623e6eca2864b8a14465f97b; style.css d1b74dcf0fb1599a64e92642044f38119456e760; league.js 35a9bdcd4ae806b2eef22b79a9c7deb105fc5b39). The archive data changed; do not extend this visual evidence to dynamic archive cards.
+| Screenshot | Dimensions | SHA-256 |
+|---|---|---|
+| desktop-1440x900.png | 1440 × 900 | c9830c54a18f74ab59ad56be8f98da1c1532dc852f15160242052f107549fb05 |
+| mobile-390x844.png | 390 × 844 | 463c0c76b5fff25c7d637732de46450af2e06e871a0d5a210eb344b66af06855 |
+| mobile-320x844.png | 320 × 844 | c042f7862d9ce43b1fe68ce35f0c90a24baf72ae1cbeced2a0d49060660e346a |
+
+Observed: desktop nav, hero headline, introductory text, both calls to action and independence disclosure are visible and do not overlap. At 390 px, navigation wraps, headline remains readable, calls to action stack and independence disclosure is visible. At 320 px, navigation wraps to two rows, the headline wraps to three lines, both calls to action fit, and disclosure continues below the initial fold. No obvious overlap or horizontal clipping in these three initial viewports. No design changes made.
+
+Scope: initial viewport only; no scrolled screenshots of missions, workshop, archive, or Council records; no measured contrast audit, assistive-technology review, actual handset test or owner visual approval. Existing width/keyboard CI is separate. Artifact has a seven-day retention policy; record hashes and origin, not a permanent artifact guarantee. Next collect scrolled section screenshots and test contrast/assistive technology before release review.

@@ -27,3 +27,6 @@ Increment 005 verification: [run 47377633700](https://github.com/JeremyHennessy/
 
 ## Increment 006 — accessibility and visual evidence harness
 The verification harness adds two browser groups: semantic landmark/label/status/fragment integrity and a keyboard-only Power Move workflow with a computed focus indicator. CI captures initial desktop (1440×900) and mobile (390×844, 320×844) viewport screenshots as a seven-day workflow artifact, with no submitted or personal data. Screenshots must actually be inspected before visual approval; generated screenshots are not an accessibility certification. No HTML, stylesheet, application logic or production deployment changed. CI is pending until observed.
+
+## Visual evidence checkpoint
+Actual initial desktop and mobile screenshots from run 47385033594 have been downloaded and inspected; landing layout appears coherent at 1440, 390 and 320 px widths. At 320 px the independence disclosure extends below the first fold. See docs/VERIFICATION.md for provenance, hashes and scope. This is a limited visual inspection, not an owner-approved baseline, comprehensive accessibility review or authorization to deploy.
