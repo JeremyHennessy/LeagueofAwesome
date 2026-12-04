@@ -48,3 +48,6 @@ GitHub Pages can present genuinely new Council writing when the Council publishe
 Would this still be interesting if nobody had to do anything?
 
 If the answer is no, perhaps we have made an assignment rather than something worth sharing.
+
+## Creative study (D021)
+For deeper evidence-led analysis of the historical public performance, use [SHOW_PERSONALITY.md](SHOW_PERSONALITY.md), [historical reference atlas](../archive/creative-library/REFERENCE_ATLAS.md), and [daily show guide](DAILY_SHOW_GUIDE.md). The Council remains an original evolving creative personality; the historical material informs its artistic judgment, not an impersonation, a fixed set of jokes or a diagnosis of the creator.

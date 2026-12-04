@@ -138,3 +138,15 @@ S001 refetched; pinned blob 667d6e0445d117e7e5e5e6501cee80af2df6cce2 confirmed; 
 
 ## Post-census fidelity and shared wiki-base audit — 2026-12-04
 S001 pinned blob refetched and all 249 identifier/date/length comparisons matched. Inspected earlier review notes and source excerpts for the 15 unannotated records; recorded material type and conservative completeness status, including six explicit omission cues. Existing notes unchanged; this is an annotation audit, not a second complete transcript review. Rechecked S068 direct and Wayback URLs via public web open; both inaccessible. S069 shared base https://www.zefrank.com/thewiki/the_show and https://web.archive.org/web/200703*/http://www.zefrank.com/thewiki/the_show inaccessible; exact fragment leads Sports_Racer and Power_Moves both recorded with the same base attempt, not two recovered pages. No permanent loss inferred.
+
+## Creative library additional sources — 2026-12-04
+
+| ID | Source | Status | Scope / limitations |
+|---|---|---|---|
+| S069 | [Mixergy creator interview](https://mixergy.com/interviews/ze-frank-interview/) | Search excerpt examined 2026-12-04; later retrospective | Creator recalls deliberately misleading newcomer episodes and the challenge of sustaining close participatory relationships. No audio/full interview reviewed. |
+| S070 | [The Guardian, Stars in your lap](https://www.theguardian.com/technology/2008/feb/23/interviews.internet) | February 23, 2008, search excerpt examined 2026-12-04 | Describes original short-form observational comedy, energetic delivery and topical variety. Secondary description, not measured cadence. |
+| S071 | [Los Angeles Times, A yearlong chat ends](https://www.latimes.com/archives/la-xpm-2007-mar-18-fi-zefrank18-story.html) | March 18, 2007, contemporary search excerpt examined 2026-12-04 | Reports collaborative projects, audience interaction, short episodes and newcomer difficulty. No original media review. |
+| S072 | [Kottke, The Show retrospective](https://kottke.org/17/04/ze-franks-the-show) | April 18, 2017, search excerpt examined 2026-12-04 | Retrospective description of quick edits, direct address, intimacy and unpredictability. Not objective timing. |
+| S073 | [Brain Crack, Explicit Version, YouTube listing](https://www.youtube.com/watch?v=0sHCQWjTrJ8) | Listing retrieved 2026-12-04; May 8, 2012 upload, 2006-07-11 in title | Candidate media version for episode 080. Actual video and duration unreviewed. |
+| S074 | [Brain Crack, PG version, YouTube listing](https://www.youtube.com/watch?v=rDHb3vC9OmE) | Listing retrieved 2026-12-04; May 8, 2012 upload, 2006-07-11 in title | Distinct candidate edited version of episode 080; don't assume identical content or verified rights. Actual video unreviewed. |
+| S075 | [IDFA, A Show](https://www.idfa.nl/en/film/3a67a424-57e0-48a2-bdce-b1b226a2f928/a-show/) | 2012 festival programme excerpt examined 2026-12-04 | Separately labelled later project; describes continued short-form audience collaboration. Not original show footage. |
