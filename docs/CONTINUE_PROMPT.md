@@ -1,3 +1,9 @@
+# Continue the living League
+
+Follow the owner's [Living Head Council directive](../council/LIVING_DIRECTIVE.md) as the controlling creative mandate. Read AGENTS.md, council/PERSONALITY.md, council/transmissions.json, the current repository and relevant historical records. Decide what is genuinely worth doing in this session. Produce original culture, meaningful development, evidence-based historical research or an authentic response to permissioned real contributions. Preserve continuity, prior approved work, independence and consent. Keep engineering and research guides subordinate to the purpose; no artificial milestones or repetitive reports. Commit and read back real work; verify relevant live releases and clearly disclose limitations. No unauthorized costs, personal data processing, external outreach or fabricated activity. Sessions do not imply an independently running service.
+
+## Historical continuation prompt (retained for provenance; subordinate to the directive)
+
 # Reusable execution prompt
 Use this prompt for any subsequent interactive or separately authorized scheduled run.
 

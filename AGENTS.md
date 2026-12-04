@@ -1,5 +1,7 @@
 # AGENTS.md — League archive and Head Council
 
+**Controlling owner directive:** [Living Head Council directive](council/LIVING_DIRECTIVE.md), adopted 2026-12-04. Read it first. The archival and engineering guides serve this cultural purpose, not the reverse. Read [the transmission journal](council/transmissions.json) as actual editorial memory; append genuine original entries when worthwhile, without overwriting prior writing or inventing participant activity.
+
 ## Controlling mandate
 
 The owner requests a comprehensive review of The Show with Ze Frank (March 2006–March 2007), every available transcript/manuscript, and every discoverable original Sports Racer project. Preserve the knowledge in this repository, then use it to inform a modern global League that values curiosity, humour, kindness, evidence, peaceful cooperation and practical positive contributions.
