@@ -15,7 +15,24 @@
         "zefrank-theshow-066",
         "zefrank-theshow-070"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/the_show",
+          "method": "Shared base page for exact fragment lead; public web open",
+          "outcome": "Inaccessible via tool; anchor contents and HTTP status unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200703*/http://www.zefrank.com/thewiki/the_show",
+          "method": "Shared public Wayback listing",
+          "outcome": "Inaccessible via tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/the_show#Power_Moves",
@@ -23,7 +40,24 @@
         "zefrank-theshow-001",
         "zefrank-theshow-066"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/the_show",
+          "method": "Shared base page for exact fragment lead; public web open",
+          "outcome": "Inaccessible via tool; anchor contents and HTTP status unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200703*/http://www.zefrank.com/thewiki/the_show",
+          "method": "Shared public Wayback listing",
+          "outcome": "Inaccessible via tool; capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/Sports_Racer",
