@@ -25,4 +25,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 
 | D017 | 2026-12-04 | Connect first two proposed missions to the private experiment desk | Council implementation under D008/D016 | 21 actual viewport captures showed M001/M002 had no direct action. Add editable no-account starters, preserve current fields, retain CSS; add live browser verification. No member service or campaign. Revert product files independently if tests fail. |
 
+| D018 | 2026-12-04 | Reorient the League around living personality, editorial conversation and genuine community rather than static workflows | Owner feedback: app feels static and rule-based; requests full historical processing into personality/community. Council chose a reversible editorial change. | Fresh synthesis of all 249 existing review notes; original transmission leads the existing page, no new data collection. Interactive service remains a future authorized implementation. Revert HTML content independently if unsuitable. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.
