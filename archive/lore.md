@@ -90,3 +90,14 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - **Shared invented memory (096–100):** audience contributes fictional-product songs and designs; source demonstrates collaborative imagination, not actual merchandise. See P008.
 - **Crystal Ball and Magic Satchel (090,097):** satire of uncertain prediction and unfulfilled plans; do not claim actual institutional artifacts.
 - **Adulthood and anticipation (100):** personal reflection on aging and imagined futures supports designing for adult wonder, curiosity and actual experience rather than nostalgia. Not evidence of all viewers' feelings.
+
+## Tenth review batch — agency, context and belonging
+
+- **Strangers and status (101):** mock introduction critiques competitive comparisons. Modern League should facilitate shared purposes rather than rankings.
+- **Vulnerability and infrastructure (102):** acknowledges both a server failure and the strain of daily creation. Dependability and humane pacing matter.
+- **Power Moves (109,114):** recognition emphasizes expression and iteration rather than athletic impressiveness; a previously challenged contributor returns with a duo move.
+- **Fire Eagle (108,113):** theme/animation invitation and later described opening. Original artwork and authorship not recovered.
+- **Global voices (112–115):** explicit invitation and subsequent recorded descriptions of viewer greetings. Preserve choice and permission; location is not a modern requirement.
+- **Dirty glass analogy (114):** awareness of missing or compressed details can help readers judge summaries. Provide provenance, uncertainty and drill-down rather than false precision.
+- **Attention ethics (115):** satire critiques attention seeking irrespective of whether the association is positive. Measure usefulness and trust, not outrage or notoriety.
+- **ORG (108,113; S035–S036):** distinct from dating, evolving community collaboration; participant retrospective describes member projects and access loss. Design for continuity and member control, not historical reproduction.

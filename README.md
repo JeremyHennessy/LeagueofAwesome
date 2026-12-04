@@ -10,8 +10,8 @@ The original show is our source of character and principles, not a list of proje
 [Prototype code and local preview instructions](prototype/README.md). Modern missions, Power Moves and the private Braincrack experiment desk lead the experience; archive data powers the research library. Braincrack increment and existing flows passed all 12 browser test groups. Model and browser checks passed for the tested baseline; full visual/accessibility QA and release approval pending. [Verification evidence](docs/VERIFICATION.md). Not deployed.
 
 ## The archive
-- [Episode index](archive/episodes.json): 249 dated source records, 110 individually reviewed available texts (109 transcript-like, 1 script-like), 0 videos independently reviewed.
-- [Projects and culture](archive/projects.md): 40 entries; eight in-progress project dossiers; further discovery required.
+- [Episode index](archive/episodes.json): 249 dated source records, 122 individually reviewed available texts (121 transcript-like, 1 script-like), 0 videos independently reviewed.
+- [Projects and culture](archive/projects.md): 44 entries; nine in-progress project dossiers; further discovery required.
 - [Historical wiki link index](archive/wiki-links.json): 80 exact URLs discovered in source records.
 - [Sports Racer voices](archive/voices.md): analysis of the audience farewell compilation.
 - [Participatory culture and proposed design implications](archive/culture/participatory-model.md): evidence-to-product working note.

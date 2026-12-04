@@ -44,3 +44,5 @@ Batch 007: next unresolved records 062–063,067–069,071–074,086–088. D008
 Batch 008: next 089–100. Magic Dumpster, volunteer transcription and contributor rights inform modern collaboration; no reenactment. Follow STATUS.md for precise coverage, SOURCE_REGISTER.md for retrieval evidence.
 
 Batch 009: next 101–102,104,107–115. New ORG and collaborative fiction dossiers inform modern opt-in cooperation, original creative formats and adulthood without nostalgia. Follow STATUS.md and D008.
+
+Batch 010: next 116–126,128. S035 recovered full relevant article via alternate mirror; P007 continuity and P009 audience voice evidence updated. Research post-show ORG leads separately from 2006–2007 corpus. D008: build for member agency and portability, not old account recovery. Follow current STATUS.md.

@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 109,
+    "transcript_reviews": 121,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 110,
+    "available_text_reviews": 122,
     "known_partial_text_reviews": 8,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–009; prior records may also have gaps."
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–010; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -2047,10 +2047,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3362,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The mock newcomer introduction examines how strangers use shared identities and achievements to compare status rather than form relationships. Invites viewers to share summer experiences. Historical news and a fictional analogy about confronting bacteria illustrate the pitfalls of treating complex problems as simple enemies. Do not treat the invented policy as fact.",
+      "themes": "connection beyond competition; curiosity; status critique; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Are the new viewers gone yet?",
+        "Daily prompts",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-102",
@@ -2059,10 +2068,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2966,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Reports a server failure and loss of material, then responds to a concerned viewer with unusually candid reflection on the difficulty of daily creation. Discusses fear, uncertainty, societal resilience and risk communication in the context of a historical thwarted attack. The historical risk assertions are not independently checked, and operational attack details are not reproduced. The modern lesson is honest communication, contextual evidence and protecting community continuity.",
+      "themes": "vulnerability; resilience; risk literacy; care; infrastructure continuity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-103",
@@ -2083,10 +2100,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 949,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Announces a dedicated comment day celebrating diverse voices, then includes one question before saying additional comments will be addressed during the week. Mentions a temporary comment schedule and forum as another participation route. The available record is unusually short and may omit material; no original video comparison.",
+      "themes": "participatory formats; different ways to contribute; bounded attention",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Comment Cup",
+        "Forum"
+      ]
     },
     {
       "id": "zefrank-theshow-105",
@@ -2136,10 +2162,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3680,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Uses personal illness to introduce a fictional scale satirizing how people exaggerate or minimize symptoms to obtain sympathy, avoid commitments or perform competence. The framework is a comedy device, not a validated medical measure or recommended deception strategy. The contrast between genuine needs and performance is relevant to honest participation.",
+      "themes": "honesty; vulnerability; communication incentives; self-deprecation",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Illness Communication Exaggeration Curve",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-108",
@@ -2148,10 +2182,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5072,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Introduces a theme for Ride the Fire Eagle Danger Day and invites somebody to animate it. Historical satire questions triumphalist interpretations of conflict despite human suffering. Announces that ORG signup is approaching a milestone and explicitly says its purpose is not dating but individual awesomeness. Animation, exact signup status and current-affairs assertions remain unverified.",
+      "themes": "human consequences; creative co-authorship; non-dating community; accountability",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Ride the Fire Eagle Danger Day",
+        "ORG",
+        "Fabulosos"
+      ]
     },
     {
       "id": "zefrank-theshow-109",
@@ -2160,10 +2203,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3012,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Shows two submitted power moves and distinguishes an impressive athletic trick from a more personally expressive gesture. Recognizes the latter with a nickname. Answers a viewer's college loneliness question using deliberately bad, ironic roommate advice. The humor is not practical relationship guidance; modern community design should offer kindness and consent rather than gatekeeping.",
+      "themes": "self-expression over prestige; recognition; belonging; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Power Moves",
+        "Sports Racer nicknames",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-110",
@@ -2172,10 +2224,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2971,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel comedy leads into discussion of the Fields Medal, a mathematician's refusal of recognition, and the debate over Pluto's classification. The simplified mathematical explanation is not an accurate statement of the Poincare conjecture and must not be republished as educational fact. Useful evidence for curiosity about definitions and achievement independent of awards.",
+      "themes": "curiosity; recognition versus purpose; definitions; intellectual humility",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Knowledge",
+        "Travel episodes"
+      ]
     },
     {
       "id": "zefrank-theshow-111",
@@ -2184,10 +2244,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2772,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Comic airplane etiquette frames shared spaces as a balance between rights, responsibilities and the effects of one's behavior on others. Closes with a request for original jokes rather than borrowing viral material. Some exaggerated suggestions are deliberately inappropriate and not safety or etiquette advice. Available record lacks usual closing; completeness not independently established.",
+      "themes": "reciprocity; boundaries; original creation; shared responsibility",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Travel episodes",
+        "Donut jokes"
+      ]
     },
     {
       "id": "zefrank-theshow-112",
@@ -2196,10 +2264,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3566,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Invites Sports Racers to submit their own introductions, without a date but mentioning their location. Reflects on the contrast between discovering personal online spaces and visiting mass-media destinations, and on commercialization through souvenirs. The modern lesson is opt-in voices from many places, not mandatory geolocation or a replication of a daily video format.",
+      "themes": "distributed voices; discovery; creativity; commercialization; consent",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Knowledge",
+        "I-media / We-media"
+      ]
     },
     {
       "id": "zefrank-theshow-113",
@@ -2208,10 +2285,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4579,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Available descriptions show viewer music and an introduction preceding the Fire Eagle segment; the intro sequence is attested in text but actual animation and music are not inspected. Uses Pluto's reclassification and media/political stories for satire, including criticism of divisive racial categories used for entertainment. Reminds viewers of the ORG preview and introduction invitation. Historical claims are not current advice.",
+      "themes": "co-created identity; media incentives; inclusion; skepticism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Ride the Fire Eagle Danger Day",
+        "ORG"
+      ]
     },
     {
       "id": "zefrank-theshow-114",
@@ -2220,10 +2306,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5630,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Begins with a viewer introduction and recognizes a duo power move from a previously challenged contributor. A viewer question about compressed language leads to an analogy explaining the difference between incomplete information and awareness of its omissions. The idea informs transparent summaries and drill-down evidence; the medical jokes and historical technology claims are not clinical or technical guidance.",
+      "themes": "source transparency; information literacy; collaborative iteration; creative recognition",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Group Power Moves",
+        "Something from the Comments",
+        "Dirty glass analogy"
+      ]
     },
     {
       "id": "zefrank-theshow-115",
@@ -2232,10 +2328,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5699,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Viewer-produced opening features juggling and a regional greeting. The host uses a historical criminal-news controversy to discuss brand recognition as emotional association and the incentive to capture attention regardless of sentiment. No claim about a person's actual motive is established by the satire. The modern lesson is to avoid optimizing outrage or notoriety and earn trust through experience.",
+      "themes": "original contributions; attention ethics; trust; media literacy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Viewer greetings / intros",
+        "Brand as emotional association",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-116",

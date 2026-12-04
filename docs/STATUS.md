@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 109 |
+| Individual transcript-like record reviews | 121 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 110 |
-| Remaining indexed records awaiting available-text review | 139 |
+| Total available-text reviews | 122 |
+| Remaining indexed records awaiting available-text review | 127 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 6 |
+| Wiki URLs with documented retrieval attempt | 7 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 40 |
-| Project dossiers initiated / complete | 8 / 0 |
+| Project/culture register entries | 44 |
+| Project dossiers initiated / complete | 9 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -82,3 +82,6 @@ Parent 076afb47866df01a838456c3905d991d5531683c. Added a private Braincrack expe
 
 ## Verification checkpoint — batch 009 and product increment 004
 [Run 47375976189](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47375976189) passed on e60eeca841402d1fa32f430020b2509e0f520dc9; job 145191045998 logs inspected. Standalone validator passed 249 indexed, 109 transcript-like + one script-like reviewed, 80 wiki URLs. Actual Chromium tests 12/12 groups passed, including new Braincrack private draft/navigation/required-field and reset/privacy groups. Browser checks observed no submission/storage, desktop/mobile overflow absent and no uncaught page errors. No full visual, accessibility, security or deployment verification. Current commit only updates documentation, preserving tested archive and application files. New S035 source lead: January 2008 participant retrospective describes member-led ORG projects and loss of access; search excerpt inspected, full page inaccessible. Integrate with P007 and investigate member-created projects during next research batch; no roster or identity collection. Next 101–102,104,107–115 and visual/accessibility QA. Remaining archival and launch gates unchanged.
+
+## Batch 010 — 2026-12-04
+Parent 25a330d7cd20238334d766905b63d7cbc5fc69c8. Reviewed full available texts 101–102,104,107–115: 12 new reviews; 121 transcript-like plus one script-like = 122/249 (49.0%), 127 awaiting. All 110 prior reviewed records unchanged; 8 known partial annotations, not exhaustive. 44 historical project/culture entries, including three post-show ORG leads, and nine incomplete dossiers. Full relevant S035 participant article recovered through alternate mirror and S036 contemporary article read; distinguish reported member count, access loss and plans from verified outcomes. S037 direct wiki and Wayback listing inaccessible; 7 of 80 exact wiki leads attempted, zero recovered. All IDs/dates/lengths and 80 link mappings checked against pinned source. Previous 12/12 browser baseline verified; new archive change requires CI rerun. No independent video review, rights clearance, membership or outreach, paid services or deployment. Next 116–126,128. D008 preserved; ORG research guides original modern collaboration and portability, not reconstruction of old accounts.
