@@ -115,6 +115,20 @@ try:
             assert journal_page.locator("article").first.get_attribute("id") == latest["id"]
             journal_page.close()
             passed("Canonical latest transmission, permanent links and complete editorial memory")
+            feed = json.loads((ROOT / "council/interesting.json").read_text(encoding="utf-8"))["entries"]
+            expect(page.locator("#news")).to_contain_text("The World Is Still Interesting")
+            expect(page.locator("#news article")).to_have_count(min(3, len(feed)))
+            news_page = ctx.new_page()
+            news_page.goto(url + "news/")
+            expect(news_page.get_by_role("heading", level=1)).to_have_text("The World Is Still Interesting")
+            expect(news_page.locator("article")).to_have_count(len(feed))
+            for story in feed:
+                card = news_page.locator('article[id="' + story["id"] + '"]')
+                expect(card.get_by_role("heading", level=3)).to_have_text(story["title"])
+                expect(card.get_by_role("link")).to_have_attribute("href", story["url"])
+                expect(card).to_contain_text(story["date"])
+            news_page.close()
+            passed("Real dated Council news feed and exact source links")
             from urllib.parse import urlsplit
             local_links = page.locator("a[href]").evaluate_all("(links) => links.map(a => a.href)")
             for target in sorted(set(local_links)):

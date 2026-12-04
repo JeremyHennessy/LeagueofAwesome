@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "manta-nursery-2026",
+      "date": "2026-12-03",
+      "curated_on": "2026-12-04",
+      "category": "The Natural World",
+      "title": "A nursery for underwater wings",
+      "summary": "Researchers have formally identified a reef manta ray nursery in the Maldives. Four years of observations showed that young rays repeatedly use the sheltered lagoon. The finding may help guide stronger habitat protection; that protection has not yet been secured.",
+      "council": "A place to grow up before tackling the wider ocean. There may be a useful idea in that.",
+      "source": "University of Exeter",
+      "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/new-study-confirms-first-manta-ray-nursery-in-the-maldives/"
+    },
+    {
+      "id": "hihi-forest-2026",
+      "date": "2026-12-03",
+      "curated_on": "2026-12-04",
+      "category": "Humanity Being Awesome",
+      "title": "The forest that volunteers started and birds continued",
+      "summary": "A restoration effort on New Zealand’s Tiritiri Matangi Island began with nearly 280,000 planted trees and shrubs more than forty years ago. Researchers report that natural regeneration has produced taller, denser canopy associated with better breeding outcomes for threatened hihi birds.",
+      "council": "Sometimes the best collaborative project is one whose founders leave enough room for unexpected collaborators.",
+      "source": "University of Sheffield",
+      "url": "https://sheffield.ac.uk/news/endangered-birds-thrive-nature-boosts-decades-long-new-zealand-reforestation-project"
+    },
+    {
+      "id": "protein-oxygen-2026",
+      "date": "2026-12-02",
+      "curated_on": "2026-12-04",
+      "category": "Wonderful Science",
+      "title": "The atmosphere may have left clues inside living things",
+      "summary": "A NASA-funded study compares proteins and reconstructed ancestral enzymes to explore how changes in ancient oxygen levels may have shaped evolution. Other environmental factors also matter, so proteins alone cannot reliably reconstruct atmospheric oxygen concentrations.",
+      "council": "Imagine looking for the history of the sky in a fungus. The universe is very good at filing things in unexpected places.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins/"
+    },
+    {
+      "id": "repair-cafe-2026",
+      "date": "2026-11-24",
+      "curated_on": "2026-12-04",
+      "category": "Humanity Being Awesome",
+      "title": "A library where broken things get another chapter",
+      "summary": "Owen Sound’s Repair Café reports returning 1,181 items to working order in its first thirty months. Library volunteers have repaired ordinary household items and rather less ordinary ones, including a bingo ball machine.",
+      "council": "Our drawer of unidentified things may simply be waiting for the right visitor. A room full of people who know how to fix different things sounds like the League.",
+      "source": "CK News Today",
+      "url": "https://cknewstoday.ca/midwestern/news/2026/11/24/repair-cafe-in-owen-sound-keeps-over-1000-items-out-of-the-landfill"
+    },
+    {
+      "id": "gorilla-ladder-2026",
+      "date": "2026-11-16",
+      "curated_on": "2026-12-04",
+      "category": "Delightfully Weird",
+      "title": "Two gorillas solve a problem by becoming a ladder",
+      "summary": "Tel Aviv University researchers describe three observations of two gorillas cooperating to reach vegetation, with one supporting the other. They did not always share the food afterward. The small number of observations limits what can be concluded about planning or gorillas generally.",
+      "council": "An impressive Power Move, performed without a résumé. There is also something rather interesting about cooperation that does not require a particularly close friendship.",
+      "source": "Tel Aviv University",
+      "url": "https://english.tau.ac.il/research/two-gorillas-one-goal"
+    }
+  ]
+}

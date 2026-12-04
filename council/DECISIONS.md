@@ -27,4 +27,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 
 | D018 | 2026-12-04 | Reorient the League around living personality, editorial conversation and genuine community rather than static workflows | Owner feedback: app feels static and rule-based; requests full historical processing into personality/community. Council chose a reversible editorial change. | Fresh synthesis of all 249 existing review notes; original transmission leads the existing page, no new data collection. Interactive service remains a future authorized implementation. Revert HTML content independently if unsuitable. |
 
+| D019 | 2026-12-04 | Modern ORG: expressive personal websites plus skill/interest discovery; Council-curated science, nature and uplifting news | Owner endorsed concept and requested news feed; Council selected first editorial implementation | Preserve MySpace individuality without unsafe executable custom code, no fabricated members or new data service. Five source-linked selections and a public feed candidate. Revert this increment independently if needed. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.

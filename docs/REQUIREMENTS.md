@@ -35,4 +35,7 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 
 | W07.5 | Living Council personality and editorial continuity | IN_PROGRESS | Owner-adopted Living Head Council directive; council/PERSONALITY.md; three canonical original transmissions with continuing themes; publication verification pending | Actual new writing, real response-driven evolution when authorized, honest interaction capabilities; no fake dynamic behavior |
 
+| W07.6 | Customizable personal spaces and voluntary skill/interest discovery | PROPOSED | D019 owner-endorsed product direction, docs/ORG_VISION.md | Local design prototype then separately authorized secure member service and real consented interactions |
+| W07.7 | Original Council-curated science, nature and uplifting news | IN_PROGRESS | Five genuine dated source-linked stories in council/interesting.json, generated home and news page, tests authored | Verify packaged browser checks and exact live assets; future curation at actual sessions, no automatic feed claim |
+
 Do not mark complete merely because a plan, file, commit or mockup exists. Update with specific acceptance evidence, exact commit/artifact/source and remaining caveats. Open historical gaps can be closed as documented unavailable only after actual retrieval attempts; preserve denominators and availability separately. The historical discovery phase is bounded, while community stewardship remains ongoing.

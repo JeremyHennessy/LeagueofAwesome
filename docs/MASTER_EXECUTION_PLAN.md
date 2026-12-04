@@ -113,3 +113,6 @@ The owner objects that the static, rule-based app does not feel right and asks t
 
 ## 10. Living Head Council directive — owner adopted, 2026-12-04
 [The owner's full directive](../council/LIVING_DIRECTIVE.md) controls creative direction. This plan remains a technical and archival reference, not a mandatory activity sequence. Canonical original writing lives in council/transmissions.json and is rendered newest first at the public home and in the permanent journal. Keep actual contributions distinct from imagined possibilities. Prioritize meaningful cultural continuity and eventual genuine interactions; do not claim a real-time service without verified infrastructure. The archival mandate remains open.
+
+## 11. Owner-endorsed ORG direction and news (D019)
+See ORG_VISION.md: original MySpace-style personal spaces, discovery of skills/interests without corporate status, real guestbooks and collaboration when authorized, and an interesting uplifting source-linked news feed. First implement genuine editorial publishing and reversible customization prototypes; do not fabricate members or launch a data service without authorization. The Council's character leads; the website is not a dashboard. Keep prior verified functionality.

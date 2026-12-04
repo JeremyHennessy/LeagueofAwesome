@@ -163,6 +163,54 @@ put("transmissions/index.html",
     '<p class="small">Original Council writing, newest first. Independent AI-assisted revival. No invented community activity.</p>' +
     articles + '</main><footer><div class="wrap">Independent preview. No reply or membership service yet.</div></footer></body></html>')
 print(f"PASS: {len(entries)} canonical Council transmissions rendered, latest {latest['id']}")
+
+# Council-curated news: actual source-linked editorial entries, never synthetic member activity.
+feed = json.loads((ROOT / "council/interesting.json").read_text(encoding="utf-8"))
+if feed.get("version") != 1 or not isinstance(feed.get("entries"), list) or not feed["entries"]:
+    raise RuntimeError("Invalid Council news feed")
+news_entries = feed["entries"]
+news_ids = set()
+for story in news_entries:
+    if not re.fullmatch(r"[a-z0-9-]+", story["id"]) or story["id"] in news_ids:
+        raise RuntimeError("Invalid or duplicate news ID")
+    news_ids.add(story["id"])
+    for key in ("date", "curated_on"):
+        if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", story[key]):
+            raise RuntimeError("Invalid news date")
+    if story["date"] > story["curated_on"]:
+        raise RuntimeError("News source date is after curation date")
+    for key in ("category", "title", "summary", "council", "source"):
+        if not isinstance(story[key], str) or not story[key].strip():
+            raise RuntimeError("Missing news text: " + key)
+    parts = urlsplit(story["url"])
+    if parts.scheme != "https" or not parts.hostname or parts.username or parts.password:
+        raise RuntimeError("Invalid source URL")
+news_entries = sorted(news_entries, key=lambda s: (s["curated_on"], s["date"]), reverse=True)
+def news_card(story):
+    esc = html.escape
+    return ('<article id="' + esc(story["id"]) + '"><p class="tag">' + esc(story["category"]) + 
+            ' · ' + esc(story["date"]) + '</p><h3>' + esc(story["title"]) + '</h3><p>' + esc(story["summary"]) +
+            '</p><p><em>From the Council:</em> ' + esc(story["council"]) + '</p><p class="small"><a href="' +
+            esc(story["url"], quote=True) + '">Read the source: ' + esc(story["source"]) + '</a></p></article>')
+news_heading = '<h2 id="news-title">The World Is Still Interesting</h2>'
+news_intro = '<p class="section-intro">Real things worth sharing: discoveries, nature, creative people and reasons to be curious. Selected by the Council; dated sources, not an automatic live feed.</p>'
+news_preview = ('<section id="news" aria-labelledby="news-title">' + news_heading + news_intro +
+                '<div class="cards">' + "".join(news_card(s) for s in news_entries[:3]) +
+                '</div><p><a href="news/">Explore all news and discoveries</a></p></section>')
+news_anchor = '<section id="missions"'
+if landing.count(news_anchor) != 1:
+    raise RuntimeError("Missing news placement anchor")
+landing = landing.replace(news_anchor, news_preview + news_anchor, 1)
+landing = landing.replace('<a href="#dispatch">Transmissions</a>', '<a href="#dispatch">Transmissions</a><a href="#news">News</a>', 1)
+put("news/index.html",
+    '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+    '<title>The World Is Still Interesting — League of Awesome</title><link rel="stylesheet" href="../style.css"></head>'
+    '<body><a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="mast-inner"><a class="wordmark" href="../">THE LEAGUE OF AWESOME</a></div></header>'
+    '<main id="main" class="wrap"><p><a href="../">Return to the League</a></p><h1>The World Is Still Interesting</h1>' +
+    news_intro + '<div class="cards compact">' + "".join(news_card(s) for s in news_entries) +
+    '</div></main><footer><div class="wrap">Independent AI-assisted editorial selection. No membership or submission service yet.</div></footer></body></html>')
+print(f"PASS: {len(news_entries)} real source-linked news entries rendered")
+
 put("index.html", landing)
 js = (ROOT / "prototype/league.js").read_text(encoding="utf-8")
 js = js.replace('"../archive/" + p.dossier', '"archive/" + p.dossier.replace(/\.md$/, ".html")')

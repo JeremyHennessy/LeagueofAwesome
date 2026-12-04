@@ -22,13 +22,13 @@ for attempt in range(6):
         manifest = json.loads(get("release.json"))
         if manifest["source_sha"] != args.sha:
             raise RuntimeError("Release SHA mismatch")
-        for path in ("index.html", "style.css", "league.js", "archive/episodes.json", "archive/projects.md", "docs/MODERN_LEAGUE.html", "council/CHARTER.html", "transmissions/index.html"):
+        for path in ("index.html", "style.css", "league.js", "archive/episodes.json", "archive/projects.md", "docs/MODERN_LEAGUE.html", "council/CHARTER.html", "transmissions/index.html", "news/index.html"):
             data = get(path)
             if hashlib.sha256(data).hexdigest() != manifest["files"][path]:
                 raise RuntimeError("Asset hash mismatch: " + path)
         if b"Public preview" not in get(""):
             raise RuntimeError("Root page does not show preview identity")
-        print("PASS: public root and eight exact release assets, source " + args.sha)
+        print("PASS: public root and nine exact release assets, source " + args.sha)
         break
     except Exception as exc:
         last = exc
