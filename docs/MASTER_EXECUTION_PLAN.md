@@ -116,3 +116,6 @@ The owner objects that the static, rule-based app does not feel right and asks t
 
 ## 11. Owner-endorsed ORG direction and news (D019)
 See ORG_VISION.md: original MySpace-style personal spaces, discovery of skills/interests without corporate status, real guestbooks and collaboration when authorized, and an interesting uplifting source-linked news feed. First implement genuine editorial publishing and reversible customization prototypes; do not fabricate members or launch a data service without authorization. The Council's character leads; the website is not a dashboard. Keep prior verified functionality.
+
+## 12. Modern ORG product blueprint (D020)
+Owner requested full development of the ORG concept and website outline. See [ORG master plan](ORG_MASTER_PLAN.md) and [website outline](WEBSITE_OUTLINE.md), controlling product references beneath LIVING_DIRECTIVE. The verified editorial foundation is in place (8c212dd, run 47417408387). Next implement the local personal-world studio and varied safe customization; separately gate real account/data service, discovery, groups, Council AI runtime and eventual community opening on authorization and test evidence. Preserve prior working release, historical evidence and human agency. No new provider, cost or launch authorized by planning alone.

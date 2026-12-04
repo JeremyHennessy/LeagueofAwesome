@@ -29,4 +29,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 
 | D019 | 2026-12-04 | Modern ORG: expressive personal websites plus skill/interest discovery; Council-curated science, nature and uplifting news | Owner endorsed concept and requested news feed; Council selected first editorial implementation | Preserve MySpace individuality without unsafe executable custom code, no fabricated members or new data service. Five source-linked selections and a public feed candidate. Revert this increment independently if needed. |
 
+| D020 | 2026-12-04 | Flesh out ORG product architecture, website outline and staged implementation | Owner requested full plan and website outline; Council selected proposed details | See docs/ORG_MASTER_PLAN.md and docs/WEBSITE_OUTLINE.md. Local studio next; no provider purchase, personal-data launch or final layout approval implied. Preserve 8c212dd release. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.

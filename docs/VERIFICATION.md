@@ -95,3 +95,6 @@ Source 3b489fa4c9e7ba2012f28156e3991b8d84e841b1; run 47391511845, build 14524619
 
 ## 2026-12-04 — automated source palette release gate
 Source 5aa15b3e0982729cc87d9bd9373c2c068c092bb5; run 47397745706 completed successfully, build 145267680844 and deploy 145268561643 logs inspected. 20 selected source palette pairs passed 18:26:45Z; 48 files/39 references, 18 packaged browser groups passed 18:27:50Z. Public root/seven asset hashes verified 18:28:23Z and 18:29:25Z; live mobile archive/search and two private mission starters passed 18:29:25Z with no extra draft requests/site storage. No full rendered accessibility or screen-reader audit. Subsequent archive/plan changes not yet verified live.
+
+## 2026-12-04 — editorial journal and news publication
+Source 8c212dd82a3b032058354a27b8be8a61dfbb2ad7, run 47417408387, build 145336689748 and deploy 145337273723 succeeded; inspected actual logs. At 20:20:19Z rendered three canonical transmissions and five dated source-linked news entries, 50 files/39 references; 20 packaged browser groups passed 20:20:25Z including exact news links and journal anchors. Public root/nine assets matched 20:20:43Z and 20:21:08Z; mobile archive and private mission smoke passed 20:21:08Z. No independent source-content check, actual live news interaction test, full accessibility audit or member service established by these logs.
