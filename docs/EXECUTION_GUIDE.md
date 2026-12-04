@@ -25,4 +25,4 @@ Once archival evidence and positioning are adequate, design a searchable, access
 - Lore and charter linked to source episodes; no fictional claims presented as historical fact.
 - Public site, if separately implemented, tested for actual live operation, accessibility, consent and source accuracy.
 
-Next: chronological transcript review beginning 2006-03-21 (001 and 002 already reviewed); in parallel inspect 2007-03-13 discrepancy and the project-rich episodes 060, 080, 103, 127, 132, 208 and 242. Do not overwrite current review notes without evidence.
+Next: chronological transcript review beginning 2006-03-21 (001 and 002 already reviewed); in parallel inspect 060 and the remaining project-rich episodes. Episodes 080, 103, 127, 132, 208, 242 and 245 have now been reviewed from available transcript records; verify video fidelity separately. Do not overwrite current review notes without evidence.

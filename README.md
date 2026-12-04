@@ -5,9 +5,10 @@ Independent, unofficial revival initiative inspired by *The Show with Ze Frank* 
 **Recover the history. Reconnect willing participants. Make worthwhile things together.**
 
 ## The archive
-- [Episode index](archive/episodes.json): 249 dated source records, 8 individually reviewed transcripts, 0 videos independently reviewed.
-- [Projects and culture](archive/projects.md): 20 initial entries; further discovery required.
+- [Episode index](archive/episodes.json): 249 dated source records, 15 individually reviewed transcripts, 0 videos independently reviewed.
+- [Projects and culture](archive/projects.md): 23 initial entries; further discovery required.
 - [Historical wiki link index](archive/wiki-links.json): 80 exact URLs discovered in source records.
+- [Sports Racer voices](archive/voices.md): analysis of the audience farewell compilation.
 - [Historical lore](archive/lore.md): initial evidence-linked distinctions between reality and comedy.
 - [Living status](docs/STATUS.md): verified counts, source limitations and next priorities.
 

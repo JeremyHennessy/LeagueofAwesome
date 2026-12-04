@@ -13,3 +13,11 @@
 | Head Council | council/CHARTER.md | New 2026 fictional revival office, not a verified original title. |
 
 Source IDs refer to archive/episodes.json. Modern values are interpretive proposals; no claim that every historical Sports Racer shares them.
+
+## Second batch — source-backed concepts
+
+- **Braincrack (080):** the hazard of protecting idealized ideas from real-world attempts. Modern application: build small, publish results and learn.
+- **Fire Eagle Danger Day (103, 208):** recurring topical segment; critique of alarmism and news claims. Distinguish satire from reporting.
+- **Happy Week (127, 132):** a viewer-requested theme implemented through fictional institutional rules. Modern application: community input can change the agenda, without coercive punishment.
+- **Accountability (242):** the presenter publicly acknowledges a lost challenge and honors its stakes; the Ray project is reported completed, artifact still unverified.
+- **The audience's own voice (245):** direct historical testimony of collaboration, confidence, gratitude and continuing momentum; see [voices](voices.md).

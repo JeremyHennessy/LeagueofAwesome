@@ -11,7 +11,7 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 8,
+    "transcript_reviews": 15,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0
   },
@@ -971,10 +971,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2442,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks whether ideas are running out. The host describes how hoarding imagined perfect projects inhibits experimentation and how producing imperfect work builds experience. A chess move follows. The record has a spoken month discrepancy flagged by the transcriber; the index date is July 11.",
+      "themes": "braincrack; execution over fantasy; learning by doing; Fabuloso Chess"
     },
     {
       "id": "zefrank-theshow-081",
@@ -1247,10 +1247,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4298,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Introduces the Fire Eagle Danger Day framing for a topical review, questioning fear-driven communication and highlighting an honorary Sports Racer's independent effort to improve emergency preparedness guidance. Treat the episode's news claims as historical commentary, not verified current facts.",
+      "themes": "Fire Eagle; practical public benefit; scrutinize risk messaging"
     },
     {
       "id": "zefrank-theshow-104",
@@ -1535,10 +1535,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4679,
       "wiki_link_count": 10,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer asks about finger snapping and another requests a week focused on happiness rather than political news. A fictional League rule requires the latter request be honored and assigns a vacuum-cleaner costume challenge. The episode mixes experimental demonstration, absurdity and audience control.",
+      "themes": "Happy Week; community influence; vacuum cleaner challenge; mythic oversight"
     },
     {
       "id": "zefrank-theshow-128",
@@ -1595,10 +1595,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3731,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host reports finding Ray and announces that a gift still needs to be made; a forum comment ends Happy Week and introduces an extended comic dispute with another programme. The recipient project and forum-driven programming are directly attested; personal conflict is not a model for modern outreach.",
+      "themes": "Ray project; community gifts; feedback; conflict boundaries"
     },
     {
       "id": "zefrank-theshow-133",
@@ -2507,10 +2507,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6427,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Viewer-made audio and introductions precede political satire contrasting negotiation with violence, including deliberately fictional news as a media-literacy joke. The video-for-Ray project has a February 7 submission deadline and distinct photo, singing and video contribution routes.",
+      "themes": "peaceful dialogue; media literacy; accessible contribution paths; project deadlines"
     },
     {
       "id": "zefrank-theshow-209",
@@ -2915,10 +2915,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2188,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The host announces the Ray story is complete, recognizes a puzzle contest winner, thanks supporters and acknowledges losing the chess challenge. He must fulfill the performance stakes; the available record ends at an incomplete set-list heading, so musical details require video or another source.",
+      "themes": "accountability; honoring commitments; Ray completion report; puzzle contest; archive gap"
     },
     {
       "id": "zefrank-theshow-243",
@@ -2951,10 +2951,10 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 14507,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An audience farewell compilation containing 80 numbered messages in the available transcript. Participants express gratitude, friendship extending offline, renewed hope and creative confidence, practical connections, intellectual curiosity, and the desire to continue contributing. Some remember the ORG, Human Baton, Earth Sandwich, vacuum cleaners and other activities. Individual testimony supports a community ethos but does not establish audience-wide prevalence or present-day attitudes.",
+      "themes": "community testimony; continued momentum; creativity; belonging; peaceful cooperation; practical connections"
     },
     {
       "id": "zefrank-theshow-246",
