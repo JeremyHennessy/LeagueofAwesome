@@ -30,6 +30,14 @@ thread.start()
 origin = f"http://127.0.0.1:{server.server_port}"
 url = origin + "/prototype/"
 checks = []
+screenshot_dir = os.environ.get("LEAGUE_QA_SCREENSHOTS")
+if screenshot_dir:
+    Path(screenshot_dir).mkdir(parents=True, exist_ok=True)
+
+def capture(page, name):
+    if screenshot_dir:
+        page.screenshot(path=str(Path(screenshot_dir) / name), animations="disabled", full_page=False)
+
 def passed(label):
     checks.append(label)
     print("PASS:", label, flush=True)
@@ -58,6 +66,7 @@ try:
         expect(page.locator("#video")).to_have_text(str(video))
         expect(page.locator("#projects-total")).to_have_text(str(projects))
         passed("Actual HTTP page and current archive coverage")
+        capture(page, "desktop-1440x900.png")
         expect(page.locator("#episode-list .result")).to_have_count(24)
         page.locator("#more").click()
         expect(page.locator("#episode-list .result")).to_have_count(48)
@@ -153,6 +162,7 @@ try:
             expect(mp.locator("#total")).to_have_text(str(len(episodes)))
             assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"Horizontal overflow at {width}px"
             expect(mp.get_by_role("heading", level=1)).to_be_visible()
+            capture(mp, f"mobile-{width}x844.png")
             mobile.close()
         passed("Responsive width at 390px and 320px")
         fresh = ctx.new_page()
@@ -162,6 +172,42 @@ try:
         fresh.keyboard.press("Enter")
         assert fresh.evaluate("location.hash") == "#main"
         passed("Keyboard skip link")
+        expect(fresh.get_by_role("banner")).to_have_count(1)
+        expect(fresh.get_by_role("main")).to_have_count(1)
+        expect(fresh.get_by_role("contentinfo")).to_have_count(1)
+        expect(fresh.get_by_role("navigation", name="Main navigation")).to_have_count(1)
+        expect(fresh.get_by_role("heading", level=1)).to_have_count(1)
+        expect(fresh.get_by_role("status")).to_have_count(3)
+        assert fresh.evaluate("""() => {
+            const ids = [...document.querySelectorAll("[id]")].map(e => e.id);
+            return ids.length === new Set(ids).size &&
+                [...document.querySelectorAll("input, select, textarea")].every(e => e.labels && e.labels.length > 0) &&
+                [...document.querySelectorAll('a[href^="#"]')].every(a => document.getElementById(a.getAttribute("href").slice(1)));
+        }"""), "Duplicate IDs, missing control labels, or broken fragment targets"
+        passed("Semantic landmarks, labels, status regions and fragment targets")
+        # Start at the workshop, then complete its controls using the keyboard alone.
+        fresh.get_by_label("Something I can offer", exact=True).focus()
+        fresh.keyboard.insert_text("Make a guide")
+        fresh.keyboard.press("Tab")
+        expect(fresh.get_by_label("Who or what could benefit?", exact=True)).to_be_focused()
+        fresh.keyboard.insert_text("A newcomer")
+        fresh.keyboard.press("Tab")
+        expect(fresh.get_by_label("One small next step", exact=True)).to_be_focused()
+        fresh.keyboard.insert_text("Write one clear instruction")
+        fresh.keyboard.press("Tab")
+        expect(fresh.get_by_role("button", name="Create my private draft", exact=True)).to_be_focused()
+        assert fresh.evaluate("""() => {
+            const style = getComputedStyle(document.activeElement);
+            return style.outlineStyle !== "none" && parseFloat(style.outlineWidth) > 0;
+        }"""), "Keyboard focus indicator missing"
+        fresh.keyboard.press("Enter")
+        expect(fresh.locator("#draft")).to_have_value("My power move: Make a guide\nWho or what it could help: A newcomer\nOne small next step: Write one clear instruction")
+        fresh.keyboard.press("Tab")
+        expect(fresh.locator("#draft")).to_be_focused()
+        fresh.keyboard.press("Tab")
+        expect(fresh.locator("#power-export")).to_be_focused()
+        assert fresh.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+        passed("Keyboard-only Power Move workflow and visible focus style")
         # Simulate an unavailable archive without performing any external fetch.
         failure = browser.new_context()
         monitor(failure)

@@ -19,4 +19,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 
 | D014 | 2026-12-04 | Dynamic restart from canonical unresolved records; commit verified subsets before optional work | Council execution decision under owner's plan/agent audit request | Prevent stale queues and uncommitted reviews; no change to completion or authorization gates. Revert guide-only changes if unsuitable. |
 
+| D015 | 2026-12-04 | Extend test harness with targeted accessibility checks and short-lived viewport screenshot evidence | Council implementation under delegated internal QA authority | No product or layout changes; capture initial public-data preview only; actual CI and human visual inspection required. Revert test/workflow increment if unsuitable. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.

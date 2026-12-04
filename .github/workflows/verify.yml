@@ -29,4 +29,14 @@ jobs:
           .qa-venv/bin/python -m pip install playwright==1.57.0
           .qa-venv/bin/python -m playwright install --with-deps chromium
       - name: Actual browser checks
+        env:
+          LEAGUE_QA_SCREENSHOTS: qa-screenshots
         run: .qa-venv/bin/python scripts/check_prototype.py
+      - name: Retain viewport screenshots for human review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: league-preview-viewport-evidence
+          path: qa-screenshots/*.png
+          if-no-files-found: ignore
+          retention-days: 7
