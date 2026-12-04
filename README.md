@@ -24,7 +24,7 @@ The original show is our source of character and principles, not a list of proje
 - [Research execution guide](docs/EXECUTION_GUIDE.md)
 - [Research protocol](docs/RESEARCH_PROTOCOL.md) and [source register](docs/SOURCE_REGISTER.md)
 - [Living requirements](docs/REQUIREMENTS.md)
-- [Council operating handbook](council/OPERATING_GUIDE.md) and [decision log](council/DECISIONS.md)
+- [Council operating handbook](council/OPERATING_GUIDE.md), [decision log](council/DECISIONS.md) and [proposed contributor compact](council/CONTRIBUTOR_COMPACT.md)
 - [Reusable execution prompt](docs/CONTINUE_PROMPT.md)
 - [Structural validation](scripts/validate_archive.py) — run from a checkout with Python 3
 - [Custodian instructions](AGENTS.md)

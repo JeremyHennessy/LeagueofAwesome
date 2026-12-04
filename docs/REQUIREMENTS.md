@@ -16,9 +16,9 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W04.1 | Evidence-linked historical lore | IN_PROGRESS | archive/lore.md expanded with April/June rituals; 245 farewell analysis; S009 | First appearances, glossary, timeline and contradictions |
 | W04.2 | Whole-corpus cultural synthesis | OPEN | Provisional themes; selective testimony | Codebook, counterexamples, source-linked conclusions |
 | W05.1 | Define provisional Head Council | COMPLETE | council/CHARTER.md and operating handbook | Role documented as fictional/AI-assisted, accountable to humans |
-| W05.2 | Human-reviewed charter and governance | PROPOSED | Provisional charter only | Ratification, moderation, appeal and conflict policies |
+| W05.2 | Human-reviewed charter and governance | PROPOSED | Provisional charter and draft contributor compact; not ratified | Human review, concrete moderation/appeals and conflict policies |
 | W05.3 | Dispatches, decision and correction records | IN_PROGRESS | Charter dispatch and initial DECISIONS.md | Maintain evidence and separate historical/new lore |
-| W06.1 | Repeatable repository validation | IN_PROGRESS | Full direct index/link checks; portable validator and CI entry added | Verify actual workflow outcome and rerun per material batch |
+| W06.1 | Repeatable repository validation | IN_PROGRESS | Direct pinned-source checks and standalone structural validator passed in CI run 47373908864, step 3 | Browser outcome separate; rerun structural checks per material batch |
 | W06.2 | Provenance/retrieval record | IN_PROGRESS | SOURCE_REGISTER.md expanded with retrieved and unavailable sources | Record actual dates/outcomes, rights, version and source quality |
 | W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 6 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
 | W07.1 | Website information architecture and design | IN_PROGRESS | D008 modern-first prototype at prototype/; not browser-tested or owner-approved | Executable browser harness added; inspect actual run, complete accessibility and owner review |
@@ -26,7 +26,7 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W07.3 | Live deployment and accessibility QA | PROPOSED | 0 deployments | Authorization, real browser/device tests, rollback checkpoint |
 | W08.1 | Permission and affiliation clearance | OPEN | No endorsement or rights clearance | Draft respectful request; send only with authorization |
 | W08.2 | Voluntary community reconnection | PROPOSED | No outreach and no member census | Approved public invitation, opt-in and consent |
-| W08.3 | Member service privacy/security/moderation | PROPOSED | No backend or data collection | Tested consent, deletion, abuse response and oversight |
+| W08.3 | Member service privacy/security/moderation | PROPOSED | No backend or data collection; contributor compact draft defines proposed rights/withdrawal | Tested consent, deletion, abuse response and oversight |
 | W09.1 | Mission proposals and evaluation | IN_PROGRESS | Roll Call plus three new mission concepts M001–M003; none launched | Finite scope, contribution paths, measures and human approval |
 | W09.2 | Actual completed mission | PROPOSED | 0 executed | Document consented outcome and lessons; no fabricated impact |
 | W10.1 | Sustainable operations and release discipline | IN_PROGRESS | Git baseline, initial operating plan | Costs, governance, incidents, rollback, public corrections |

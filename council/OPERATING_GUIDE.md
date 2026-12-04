@@ -33,3 +33,6 @@ Lighthearted critical thinking, humble curiosity, original mythic bureaucracy, p
 
 ## Decision log
 Record decisions in DECISIONS.md with ID, date, proposer, scope, status, authority, evidence, alternative, rationale and rollback. An AI proposal does not become a human approval merely because it is written in the repository.
+
+## Proposed contributor compact (D011)
+See [CONTRIBUTOR_COMPACT.md](CONTRIBUTOR_COMPACT.md) for the draft modern governance design: optional attribution, limited-purpose permissions, reversible collaboration subject to privacy and withdrawal, criticism and human appeals, and abuse-resistant governance. It is not adopted legal terms or authorization to run a member service. Preserve the provisional charter; ratify substantive policies through accountable human review.
