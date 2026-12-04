@@ -24,3 +24,6 @@ Keep contribution distinct from purchasing status. If later approved, sustainabl
 
 ## Batch 019
 217 describes a commercial sponsorship; 224 describes a Valentine's extension of symbolic candy alongside a free ORG creative project, and 226 acknowledges candy. These are historical mechanisms and acknowledgements, not audited revenue or authorization for modern fundraising. See P023.
+
+## Closure evidence — March 2007
+238 (March 2) announces that the show's candy mechanism will end the following Friday; 242 (March 8) repeats the last-day notice and thanks contributors. 243 (March 9) reports the end on the show and an agreement for Blip.tv to take over, with setup still expected in subsequent weeks. S066 contemporary viewer notes corroborate the announcement only. The separate archive sponsorship described in 244/248 does not establish that the successor candy service operated or that its funds supported that archive. Preserve the distinction between a promised handoff and a verified operational transfer; no modern fundraising authorization.
