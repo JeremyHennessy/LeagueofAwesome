@@ -6,3 +6,5 @@ Use this prompt for any subsequent interactive or separately authorized schedule
 Controlling owner directive D008: historical research is for personality and guidance, not replication. Build original modern projects from founding principles, retain and evolve core traditions such as Power Moves, and make the website primarily a home for current action and culture. Read docs/MODERN_LEAGUE.md. Preserve historical dossiers as research, not a revival checklist.
 
 Restart discipline (v1.2): derive the next batch from actual unresolved canonical IDs and latest STATUS.md, not a fixed historical queue. Commit the coherent reviewed subset and updated registers before optional exploration or product work; separate CI pending from passing and preserve the tested prototype baseline. No new authorization is implied.
+
+D016: execute the GitHub Pages preview delivery track in docs/PAGES_DELIVERY.md alongside archive work. Verify build, deployment and actual live result separately; preserve independent status and no member service or external outreach.

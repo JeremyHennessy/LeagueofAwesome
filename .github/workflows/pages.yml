@@ -1,0 +1,75 @@
+name: Build and publish League preview
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'prototype/**'
+      - 'archive/**'
+      - 'council/**'
+      - 'docs/**'
+      - 'scripts/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: league-pages-preview
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate canonical archive
+        run: python3 scripts/validate_archive.py
+      - name: Install pinned build and QA dependencies
+        run: |
+          python3 -m venv .pages-venv
+          .pages-venv/bin/python -m pip install Markdown==3.11.2 playwright==1.57.0
+          .pages-venv/bin/python -m playwright install --with-deps chromium
+      - name: Build curated preview
+        run: .pages-venv/bin/python scripts/build_pages.py --output _pages-test/LeagueofAwesome --sha "$GITHUB_SHA"
+      - name: Test packaged app at project subpath
+        env:
+          LEAGUE_QA_SERVE_ROOT: _pages-test
+          LEAGUE_QA_ENTRY_PATH: /LeagueofAwesome/
+          LEAGUE_QA_SCREENSHOTS: pages-screenshots
+        run: .pages-venv/bin/python scripts/check_prototype.py
+      - name: Retain scrolled viewport evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: league-pages-viewport-evidence
+          path: pages-screenshots/*.png
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Upload verified Pages package
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _pages-test/LeagueofAwesome
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Configure existing Pages source
+        uses: actions/configure-pages@v5
+      - name: Publish verified artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify live source and asset integrity
+        run: python3 scripts/check_pages_live.py --sha "$GITHUB_SHA"

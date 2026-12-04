@@ -64,3 +64,5 @@ Batch 016: next 191,192,193,194,195,196,197,198,199,200,201,202. Batch 015 CI pa
 Batch 017: next 203,204,205,206,207,209,210,211,212,213,214,215. Batch 016 CI passed; new data requires own CI. Mixed recipient response, ORG expanded-test report and January musical collaboration documented; discussion wiki unavailable.
 
 Batch 018: next 216,217,218,219,220,221,222,223,224,226,227,228. Batch 017 CI passed; new archive needs own CI. Power Moves dossier, showdown invitation, historical mythology and six leads documented; source wiki inaccessible.
+
+D016 product increment: start GitHub Pages static preview delivery; see docs/PAGES_DELIVERY.md. Next archive remains 216–224,226–228. Product builds and actual live verification must be separately observed; no community launch.

@@ -1,5 +1,5 @@
 # League of Awesome — master mandate and execution plan
-Version 1.2 | 2026-12-04 | Execution audit against d01212d1c28a778ac63f177cd71800e318a939cf
+Version 1.3 | 2026-12-04 | Execution audit against d01212d1c28a778ac63f177cd71800e318a939cf
 
 ## 0. Purpose
 Recover the documented history of the 2006–2007 Sports Racers, understand the show's participatory mechanisms and fictional League mythology, and use those findings to create an independent international community capable of worthwhile cooperative action. The user wants the AI to inhabit the mythical Head Council role. The role is original revival fiction, a disclosed AI-assisted custodian, researcher, editor, facilitator and mission proposer; it is not Ze Frank, an official successor, a sovereign, or an authority over any human. Human participants retain decision rights and consent.
@@ -8,7 +8,7 @@ The target is an institution people can voluntarily join because they enjoy crea
 
 ## 0A. Owner direction — build the next chapter, not a replica
 Owner directive D008 (2026-12-04): The historical scrape is for personality and guidance, not replication of old projects. Build for modern times using founding principles. Retain and evolve core ideas such as Power Moves and other fitting traditions; create original contemporary missions and formats. Historic challenges are evidence, not the product backlog. Do not require historical fandom or recreate the 2006 platform, old performances or protected assets.
-The modern public home should lead with today's purpose, Council voice, Power Moves, original missions and participation. The historical archive is a supporting Field Guide/Library, not the main identity. See [MODERN_LEAGUE.md](MODERN_LEAGUE.md). Prototype original experiences without deploying, collecting personal data, spending or reaching out until approved. Keep historical completeness work running separately from modern product development.
+The modern public home should lead with today's purpose, Council voice, Power Moves, original missions and participation. The historical archive is a supporting Field Guide/Library, not the main identity. See [MODERN_LEAGUE.md](MODERN_LEAGUE.md). Prototype original experiences. D016 (2026-12-04) authorizes GitHub Pages static public preview implementation and release, subject to verification; no collecting personal data, spending, outreach or community launch without separate approval. See [Pages delivery plan](PAGES_DELIVERY.md). Keep historical completeness work running separately from modern product development.
 
 ## 1. Controlling records
 Read AGENTS.md, this master guide, RESEARCH_PROTOCOL.md, REQUIREMENTS.md, STATUS.md, SOURCE_REGISTER.md and ../council/OPERATING_GUIDE.md before each substantive run. The existing EXECUTION_GUIDE.md maps the original W01–W06 to the expanded work below. The episode index, wiki-link index, project register, lore and voices are source-of-truth data, not substitutes for reviewing the underlying material. The owner-approved charter remains provisional; preserve its wording unless authorized. Record substantive changes in a decision log. Do not silently rewrite history, erase review notes, broaden permissions, or change approved design.
@@ -98,3 +98,6 @@ Product: owner-authorized working website, live release checks, accessible navig
 Evaluate every product or mission against D008 before implementation. A historical reference must support a transferable principle, not justify imitation by itself.
 
 No autonomous schedule is implied by this file. A new automation or explicit user invocation is required for further sessions.
+
+## 6. Parallel Pages delivery track (D016)
+Continue available-text review to completion while implementing the independently labelled GitHub Pages preview. Use curated static artifact and exact source/hash verification, preserve the prototype source, inspect scrolled sections and complete accessibility work. This is authorization for preview hosting, not launch of membership, recruitment, fundraising or actual missions. Read docs/PAGES_DELIVERY.md and actual CI/Pages status before each product increment.

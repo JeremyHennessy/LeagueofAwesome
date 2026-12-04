@@ -24,11 +24,12 @@ class Handler(SimpleHTTPRequestHandler):
     def log_message(self, format, *args):
         pass
 
-server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=str(ROOT)))
+serve_root = Path(os.environ.get("LEAGUE_QA_SERVE_ROOT", str(ROOT))).resolve()
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=str(serve_root)))
 thread = threading.Thread(target=server.serve_forever, daemon=True)
 thread.start()
 origin = f"http://127.0.0.1:{server.server_port}"
-url = origin + "/prototype/"
+url = origin + os.environ.get("LEAGUE_QA_ENTRY_PATH", "/prototype/")
 checks = []
 screenshot_dir = os.environ.get("LEAGUE_QA_SCREENSHOTS")
 if screenshot_dir:
@@ -67,6 +68,11 @@ try:
         expect(page.locator("#projects-total")).to_have_text(str(projects))
         passed("Actual HTTP page and current archive coverage")
         capture(page, "desktop-1440x900.png")
+        if screenshot_dir and os.environ.get("LEAGUE_QA_SERVE_ROOT"):
+            for section in ("missions", "power", "braincrack", "field", "archives", "council"):
+                page.locator("#" + section).evaluate("el => el.scrollIntoView({block: 'start'})")
+                capture(page, f"desktop-{section}.png")
+            page.evaluate("window.scrollTo(0, 0)")
         expect(page.locator("#episode-list .result")).to_have_count(24)
         page.locator("#more").click()
         expect(page.locator("#episode-list .result")).to_have_count(48)
@@ -92,6 +98,22 @@ try:
         page.get_by_label("Search historical projects and motifs", exact=True).fill("")
         expect(page.locator("#project-list .result")).to_have_count(projects)
         passed("Project search and complete register")
+        if os.environ.get("LEAGUE_QA_SERVE_ROOT"):
+            from urllib.parse import urlsplit
+            local_links = page.locator("a[href]").evaluate_all("(links) => links.map(a => a.href)")
+            for target in sorted(set(local_links)):
+                parts = urlsplit(target)
+                if target.startswith(origin + "/") and parts.path != urlsplit(url).path:
+                    response = ctx.request.get(target.split("#")[0])
+                    assert response.ok, f"Broken packaged link: {target}"
+            dossier = page.get_by_role("link", name="Research dossier", exact=True).first.get_attribute("href")
+            assert dossier.endswith(".html"), dossier
+            ref = ctx.new_page()
+            ref.goto(url + dossier)
+            expect(ref.get_by_role("link", name="Return to the League")).to_be_visible()
+            expect(ref.get_by_role("main")).to_be_visible()
+            ref.close()
+            passed("Packaged root reference and dossier links")
         expect(page.locator("#power-export")).to_be_disabled()
         expect(page.locator("#experiment-export")).to_be_disabled()
         before = len(requests)
@@ -163,6 +185,10 @@ try:
             assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"Horizontal overflow at {width}px"
             expect(mp.get_by_role("heading", level=1)).to_be_visible()
             capture(mp, f"mobile-{width}x844.png")
+            if screenshot_dir and os.environ.get("LEAGUE_QA_SERVE_ROOT"):
+                for section in ("missions", "power", "braincrack", "field", "archives", "council"):
+                    mp.locator("#" + section).evaluate("el => el.scrollIntoView({block: 'start'})")
+                    capture(mp, f"mobile-{width}-{section}.png")
             mobile.close()
         passed("Responsive width at 390px and 320px")
         fresh = ctx.new_page()

@@ -66,3 +66,6 @@ Episodes 118,120,124,126,128 suggest a contemporary product principle: support c
 
 ## Playful expression and constructive alternatives (018)
 214–215 and S047 reinforce Power Moves as anti-status play, not a ranking of people or a required gesture. Preserve the modern private workshop and welcome small useful actions or harmless expressive gestures. 205/209 suggest original observational and imaginative prompts; do not repeat old projects. 210 suggests evaluating practical transfer rather than merely rewarding practice; distinguish historical cognitive claims from evidence. 211/213 support constructive alternatives and transparent critical review before commitment. Historical Giant Baby and Little Yellow Book are fiction, not modern governance; no mandatory lore, adversaries, initiation or competition. Proposed criteria only.
+
+## GitHub Pages implementation (D016)
+The owner requested GitHub Pages app planning and implementation. The first release is an independent public-facing static preview of the current modern-first experience, using canonical archive data and rendered source-linked references. Real member functionality, shared group collaboration and public mission activation remain separate authorization and governance decisions. See [Pages delivery plan](PAGES_DELIVERY.md).

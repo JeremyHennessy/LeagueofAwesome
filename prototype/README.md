@@ -30,3 +30,6 @@ The verification harness adds two browser groups: semantic landmark/label/status
 
 ## Visual evidence checkpoint
 Actual initial desktop and mobile screenshots from run 47385033594 have been downloaded and inspected; landing layout appears coherent at 1440, 390 and 320 px widths. At 320 px the independence disclosure extends below the first fold. See docs/VERIFICATION.md for provenance, hashes and scope. This is a limited visual inspection, not an owner-approved baseline, comprehensive accessibility review or authorization to deploy.
+
+## GitHub Pages public preview (D016)
+The prototype remains the canonical local source. scripts/build_pages.py produces a curated root app plus rendered references in a separate output directory. .github/workflows/pages.yml tests the package at the repository project path, publishes only after build/test success and verifies the live release. See docs/PAGES_DELIVERY.md. No member service or actual mission launch; do not claim successful deployment until observed.

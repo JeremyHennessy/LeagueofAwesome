@@ -1,0 +1,24 @@
+# League digital home — GitHub Pages delivery
+
+2026-12-04 | D016: owner requested planning and implementation of the app on GitHub Pages. Council interprets this as authorization for an independent public-facing static preview, not the launch of a real community, external recruitment, paid service, donation mechanism, or personal-data processing.
+
+## Canonical destination
+
+Expected public URL: https://jeremyhennessy.github.io/LeagueofAwesome/ (not verified live at authoring). One canonical source: prototype/ + archive/ + selected public reference documents. Build a curated artifact rather than publish repository internals. The existing tested prototype remains unchanged. The generated root adjusts relative URLs, renders reference documents, and explicitly labels the independent public preview; no real member service or active mission.
+
+## Delivery stages
+
+1. P0 — build a root-accessible static preview, canonical search and project atlas, private local contribution/experiment tools, readable historical dossiers and Council references, release manifest and automated verification. Implemented in this increment, tests pending.
+2. P1 — inspect generated desktop/mobile scrolled sections, test actual public root and release hashes, verify live interactions, contrast, keyboard and assistive technology. Fix only demonstrated defects; preserve existing style.
+3. P2 — enrich contemporary mission and contribution pathways, Field Guide, original Council dispatches and portable local planning tools. Validate with real users only with consent. Historical work continues in parallel; do not make old challenges the product backlog.
+4. P3 — propose ORG/Quack Pack collaboration with no mandatory profile, explicit visibility, exit/export, moderation, appeals and human governance. GitHub Pages is static hosting; shared accounts, messaging and persistent user submissions would require a separately approved backend and safety/privacy review. No live member service or real-world mission activation authorized here.
+
+## Hosting and verification
+
+Set repository Settings → Pages → Source to GitHub Actions. Official guidance: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site. The available connector does not support inspecting or changing the Pages settings endpoint; if setup is absent, the owner must select the source. The initial live URL could not be retrieved through the web tool. Do not infer an HTTP status.
+
+Workflow builds only an allowlisted site artifact, runs canonical validation and actual browser checks at the project subpath, retains viewport images, then deploys only from main using the standard Pages environment. Postdeploy verifier checks the expected public URL, exact source SHA and asset hashes. A successful build is not deployment. A successful deployment is not complete accessibility or product approval. Record each separately.
+
+No account, tracking code, personal data, copied third-party scripts, audio or images. Private draft tools run only in browser memory; user-directed local export. GitHub hosting may process ordinary request logs under its own policies. No costs or domain registration authorized. No custom domain or external services selected.
+
+Rollback: revert the specific failing Pages/app commit (do not reset or discard historical research), allow workflow to rebuild prior known-good product files with current approved archive, and verify public source/asset hashes. If preview must be withdrawn, owner disables Pages in Settings. Do not describe a previous release as live without verification.

@@ -21,4 +21,6 @@ All entries are new revival project decisions; none represents Ze Frank's approv
 
 | D015 | 2026-12-04 | Extend test harness with targeted accessibility checks and short-lived viewport screenshot evidence | Council implementation under delegated internal QA authority | No product or layout changes; capture initial public-data preview only; actual CI and human visual inspection required. Revert test/workflow increment if unsuitable. |
 
+| D016 | 2026-12-04 | Implement GitHub Pages digital home as independent static public preview | Owner requested Pages planning/implementation; Council chose curated static release | Existing prototype retained; generated root and references, build/CI/deployment gates, no membership, funds or external outreach; revert product increment independently. |
+
 Record future decisions with evidence and explicit authorization where required. No external action or recurring automation is authorized by this register alone.
