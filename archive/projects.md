@@ -1,6 +1,6 @@
 # Sports Racer project and culture register
 
-2026-12-04 | 39 entries (not a complete project census; some are cultural motifs or infrastructure). A confirmed entry means historical existence is supported, not that every detail is verified. Numeric episode references use the archive ID suffix. Historical wiki URLs may be dead. No personal contact data is retained.
+2026-12-04 | 40 entries (not a complete project census; some are cultural motifs or infrastructure). A confirmed entry means historical existence is supported, not that every detail is verified. Numeric episode references use the archive ID suffix. Historical wiki URLs may be dead. No personal contact data is retained.
 
 | Project / motif | Evidence status | Episode evidence or lead | Source / lead | Research note |
 |---|---|---|---|---|
@@ -16,14 +16,14 @@
 | Power Moves | confirmed | 001,015,017,018,023,025,028,066,075,225,249 | [link](http://www.zefrank.com/thewiki/Power_Move) | Viewer-submitted gestures and nicknames; 015 names Thunder Claw, 017 invites submissions, 018 adds fictional eligibility; group moves and later practice pending. |
 | Ride the Fire Eagle Danger Day | confirmed recurring segment | 103,208; 108,113 (leads) | [link](http://www.zefrank.com/thewiki/Ride_the_Fire_Eagle_Danger_Day) | Topical review framing and viewer-made animation; investigate origins and distinguish segment from community challenge. |
 | Design the German kid a shirt | confirmed; dossier in progress | 058,059,085,245 | [link](http://www.zefrank.com/thewiki/Design_the_German_kid_a_shirt) | [P004 dossier](projects/P004-shirt-collaboration.md): initial appeal, reported funding, design invitation and July 18 unfinished-project reminder; delivery unverified. Protect recipient privacy. |
-| Magic Satchel | confirmed historical motif; later development pending | 088; 090 lead | [link](http://www.zefrank.com/thewiki/magic_satchel) | 088 establishes a diplomatic metaphor; later references unresolved. Not yet established as a project. |
-| Crystal Ball | linked lead | 097 | [link](http://www.zefrank.com/thewiki/Crystal_Ball) | Determine original meaning and scope. |
+| Magic Satchel | confirmed recurring historical motif | 088,090 | [link](http://www.zefrank.com/thewiki/magic_satchel) | 088 introduces and 090 develops diplomatic satire; not established as an actual project. |
+| Crystal Ball | confirmed historical motif | 097 | [link](http://www.zefrank.com/thewiki/Crystal_Ball) | 097 uses a metaphor about forecasting uncertainty; later references and original wiki unresolved. |
 | Snapping Fairies | linked lead | 127 | [link](http://www.zefrank.com/thewiki/Snapping_fairies) | Recover original context and distinguish from project if necessary. |
 | Happy Week | confirmed | 127,132 | [link](http://www.zefrank.com/thewiki/happy_week) | Viewer-requested thematic week enforced within the fictional League framing; inspect intervening episodes. |
 | LOA Olympics / phone dancing | mentioned in reviewed transcript | 249 retrospective; 2006-11-14 referenced | [link](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Finale references earlier challenge; inspect underlying episode. |
 | Those Brooklyn Stairs | confirmed format; not established as a project | 030; 140 (lead); S009 | [link](http://www.zefrank.com/thewiki/Those_Brooklyn_Stairs) | 030 documents a mock newcomer introduction, not a confirmed construction project. |
 | Viewer greetings / intros | confirmed | 225,249 | [link](https://blog.ted.com/ze_frank_and_hi/) | Audience-created introductions establish global participation; preserve credit and permission. |
-| Community wiki, forums and ORG | historically documented | 225 and contemporary commentary | [link](https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf) | Newman 2007, pp. 1–2, documents the forum, collaborative wiki, ORG and galleries; recover original pages and rights without copying member rosters. |
+| Community wiki, forums and ORG | historically documented; dossier in progress | 091,093,098,225; S009 | [link](https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf) | [P007 dossier](projects/P007-org.md): July 26 proposal, early previews and 2007 scholarship; interface and member count unverified. No roster extraction. |
 | ReallyReady.org public-interest project | mentioned in reviewed transcript | 103 | [historical site lead](http://reallyready.org/) | Independent preparedness guidance praised on the show; not established as a League-launched project. Recover the original and independently check attribution. |
 | Puzzle contest / Tanga | mentioned in reviewed transcript | 242 | [transcript source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Winner announced and visit promised; confirm original rules and follow-through. |
 | Sports Racer farewell messages | confirmed in transcript | 245 | [candidate archive item](https://archive.org/details/zefrank-theshow-245) | Compilation of 80 numbered messages in the source; evidence of audience relationships and community meaning. No roster or identity extraction. |
@@ -43,6 +43,7 @@
 | Mock editorial staff / Bobo twins | fictional recurring format | 052,053 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Comic representation of brainstorming; not evidence of actual employees. |
 | Magic Dumpster | confirmed collaborative workflow instruction | 063; P002 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | Move removed contributions to a separate location rather than erase them; wiki operation and retained drafts unverified. |
 | Viewer episode transcription | confirmed historical community practice | 074; S009 p. 1 | [Newman](https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf) | Host acknowledges ongoing viewer transcription; provenance, original revisions and individual credits unresolved. |
+| Fictional cereal collaborative artwork and jingles | confirmed reported contributions; dossier in progress | 096–100 | [episode source](https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json) | [P008 dossier](projects/P008-fictional-cereal.md): invented memory becomes audience song and package design contributions; no real product or sales established. |
 
 For every project, ultimately capture first call, rules, dates, contributor credits where public and appropriate, artifacts, verified outcomes, contradictions, preservation rights and a separate modern adaptation. Distinguish series projects from adjacent Ze Frank work (pre-2006 and post-2007).
 

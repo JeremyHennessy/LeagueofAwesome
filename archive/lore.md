@@ -81,3 +81,12 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - **Invisible labor (074):** contemporary acknowledgment of volunteer transcribers, supported by S009 p. 1. Do not infer every mirror record has an authenticated origin.
 - **Contributor ownership (087–088):** dated platform critique highlights commercialization and rights. Modern policy should request only necessary permission and explain it before submission.
 - **Magic Satchel (088):** diplomatic satire and emerging metaphor; original wiki unavailable, later episodes pending.
+
+## Ninth review batch — belonging, experimentation and adulthood
+
+- **ORG early formation (091,093,098):** local connection proposal and staged previews precede wider international ambitions. S009 reports an operating network in 2007; exact member count and early interface unverified. See P007.
+- **Ownership and permission (092):** historical discussion differentiates distribution, credit and commercialization; strengthens proposed contributor compact, not current legal advice.
+- **Start at the core (093):** learn by trying a manageable task before tackling the full complexity. Modern Council should explain enough for useful action while preserving nuance and welcoming corrections.
+- **Shared invented memory (096–100):** audience contributes fictional-product songs and designs; source demonstrates collaborative imagination, not actual merchandise. See P008.
+- **Crystal Ball and Magic Satchel (090,097):** satire of uncertain prediction and unfulfilled plans; do not claim actual institutional artifacts.
+- **Adulthood and anticipation (100):** personal reflection on aging and imagined futures supports designing for adult wonder, curiosity and actual experience rather than nostalgia. Not evidence of all viewers' feelings.

@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 97,
+    "transcript_reviews": 109,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 98,
-    "known_partial_text_reviews": 7,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–008; prior records may also have gaps."
+    "available_text_reviews": 110,
+    "known_partial_text_reviews": 8,
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–009; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -1799,10 +1799,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4045,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "An absurd relationship-question prompt leads into discussion of uncertainty and consumer warnings, historical research and a reported change to NASA's mission language. The host encourages a personal precaution based on contemporary reporting; this is not current health guidance. The episode illustrates how uncertainty, risk and concern for other people shape communication.",
+      "themes": "care; uncertainty; institutional purpose; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Daily prompts",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-090",
@@ -1811,10 +1819,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3642,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Develops the Magic Satchel metaphor from 088 while criticizing historical diplomacy and the difference between immediate and eventual cessation of hostilities. Focuses on human consequences of delay and the gap between proposed action and feasible commitments. A song is indicated but not transcribed. Historical claims are not independently verified; the satchel is satire, not a League artifact.",
+      "themes": "peaceful cooperation; feasibility; human consequences; satire",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "partial_known",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Magic Satchel",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-091",
@@ -1823,10 +1839,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4585,
       "wiki_link_count": 4,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Travel observations and historical news precede a viewer's proposal for meeting other Sports Racers. The host broadens it from dating toward general local interaction, announces a gradual rollout and points to sign-up in the sidebar. Direct evidence of an early ORG precursor and announcement, not a working-service verification. A comic secrecy reference does not establish real authority.",
+      "themes": "community formation; local connection; user-driven design; staged rollout",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "The ORG",
+        "League of Awesomeness",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-092",
@@ -1835,10 +1860,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 6063,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Explores ownership of amateur online media, historical copyright disputes, Creative Commons and alleged commercial reuse of the show without permission. Distinguishes creators who welcome distribution from those who object to commercial reuse. Historical accusations and legal explanations remain source claims, not current legal guidance. Modern lesson: explicit permission and attribution choices.",
+      "themes": "contributor rights; creative ownership; commercialization; informed consent",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Contributor ownership",
+        "Creative Commons",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-093",
@@ -1847,10 +1881,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 5137,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Responds to criticism of superficial explanations by arguing that people can start with the core of an unfamiliar activity, experiment, and learn relevant complexities as needed. The response uses dismissive humor; preserve the insight without treating criticism as unwelcome. Announces a preview for ORG sign-ups, not a verified complete launch.",
+      "themes": "learning by doing; approachable complexity; dissent; phased community development",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "The ORG",
+        "Hard Chargers",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-094",
@@ -1859,10 +1902,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2902,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A viewer suggestion prompts a comic change in appearance. Travel observations turn signs and routine instructions into absurd interpretations. Further evidence of comments informing creative material and playful recontextualization; no new formal project or independently observed visual artifact established. Some jokes are inappropriate as interpersonal guidance.",
+      "themes": "viewer influence; visual literacy; creative play; boundaries",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Something from the Comments",
+        "Alternate interpretations of signs"
+      ]
     },
     {
       "id": "zefrank-theshow-095",
@@ -1871,10 +1922,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2495,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Introduces a whimsical name-based day and examines historical arguments for peace and the effects of changing the order of words in diplomatic statements. Distinguishes stated intentions from what wording and timing actually commit people to. The affectionate prompt is not evidence of participation; modern interactions require consent.",
+      "themes": "language precision; peaceful resolution; accountability; consent",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Daily prompts",
+        "Forces of Reality",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-096",
@@ -1883,10 +1943,18 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2743,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Personal observations and a fabricated cereal advertisement frame historical commentary on public figures, forgiveness and antisemitism. The imaginary product is comedy rather than actual merchandise or fundraising, and becomes a later creative prompt. Do not adopt its provocative name or dated jokes as requirements for the revival. Medical and political reporting remain historical claims.",
+      "themes": "absurdity; fictional advertising; accountability; historical context",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fictional cereal motif",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-097",
@@ -1895,10 +1963,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 2267,
       "wiki_link_count": 3,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Responds to a viewer asking about the fictional cereal's song by inviting uploads to a gallery. Another question about escalating conflict becomes the Crystal Ball metaphor for uncertainty and the difficulty of peaceful solutions. The available record ends without a usual sign-off; completeness unknown. No prediction or real magical object established.",
+      "themes": "creative contribution; uncertainty; peaceful dialogue; audience input",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fictional cereal motif",
+        "Crystal Ball",
+        "Something from the Comments"
+      ]
     },
     {
       "id": "zefrank-theshow-098",
@@ -1907,10 +1984,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4378,
       "wiki_link_count": 2,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Announces another early ORG preview and describes infrastructure intended to connect Sports Racers internationally. Reports multiple audience versions of the fictional cereal song and invites additional uploads. Historical news recap and astronomy jokes follow. The existence of contributor versions is attested in the text; audio, gallery, ORG feature set and membership totals not independently inspected.",
+      "themes": "phased collaboration; collective invention; international connection; media literacy",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "The ORG",
+        "Fictional cereal motif",
+        "In Case You Missed It"
+      ]
     },
     {
       "id": "zefrank-theshow-099",
@@ -1919,10 +2005,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4760,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "Reports a viewer-created jingle and invites designs for the fictional cereal's packaging, turning an invented shared memory into collaborative creative work. The host treats episode numbering and party contributions as comedy, answers comments and disputes a partisan interpretation of his previous reporting. An inappropriate interaction-themed comment segment is historical evidence only; no participant identifiers retained or conduct endorsed.",
+      "themes": "collective imagination; creative contribution; dissent; historical boundaries",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fictional cereal motif",
+        "Something from the Comments",
+        "Hard Chargers"
+      ]
     },
     {
       "id": "zefrank-theshow-100",
@@ -1931,10 +2026,19 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 4202,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "The milestone opens with reported viewer box designs and a jingle, then shifts to a personal reflection on childhood imagination, anticipation and aging. The host distinguishes imagined future scenes from their unpredictable realities and thanks the audience. Especially relevant to an adult revival: make room for wonder without demanding a return to childhood. The spoken weekday conflicts with indexed August 8; retain the date and flag the discrepancy.",
+      "themes": "imagination; adulthood; gratitude; uncertainty; shared creativity",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Fictional cereal motif",
+        "One hundredth episode",
+        "Knowledge"
+      ]
     },
     {
       "id": "zefrank-theshow-101",

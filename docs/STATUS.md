@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 97 |
+| Individual transcript-like record reviews | 109 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 98 |
-| Remaining indexed records awaiting available-text review | 151 |
+| Total available-text reviews | 110 |
+| Remaining indexed records awaiting available-text review | 139 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
-| Wiki URLs with documented retrieval attempt | 5 |
+| Wiki URLs with documented retrieval attempt | 6 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 39 |
-| Project dossiers initiated / complete | 6 / 0 |
+| Project/culture register entries | 40 |
+| Project dossiers initiated / complete | 8 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -73,3 +73,6 @@ Draft contributor compact created under D008/D011, with historical evidence link
 
 ## Verification checkpoint — 2026-12-04
 [Run 47373908864](https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47373908864) for 10c98ba90ece8515eb5524c8890e59503f7acdd7 completed successfully. Job 145183810977 logs inspected: structural validator passed for 249 indexed records, 97 transcript-like + 1 script-like reviews and 80 wiki URLs; actual Chromium browser checks 10/10 groups passed at 16:16:11Z. See docs/VERIFICATION.md. Archive/prototype/scripts/workflow unchanged in the intervening documentation-only commit 0a3c69c04b22b35d528e13e11aea231088e1de5d. Local checkout DNS failure was bypassed through standard hosted CI. Checkout action logged Node.js deprecation warning but succeeded; no unrelated dependency changes. W06.1 repeatable validation baseline achieved, rerun per material change. W07.2 implemented browser flows verified; remains in progress for full product completion. No screenshot inspection, complete accessibility audit, owner design approval, public deployment or member processing. Next archive 089–100; next product: visual/accessible QA and modern mission development, within D008.
+
+## Batch 009 — 2026-12-04
+Parent 42bbf5652c258521d7ff6d67719ce8dffa98765c. Reviewed 089–100 in full as available: 12 additions, 109 transcript-like + 1 script-like = 110/249 (44.2%), 139 awaiting. All 98 prior reviews unchanged. Eight known partial annotations, not exhaustive. P007 ORG/community infrastructure and P008 fictional collaborative artwork dossiers added, 40 historical entries, eight dossiers incomplete. S033 historical League wiki attempts inaccessible; six of 80 leads attempted, zero recovered. S034 TED profile and S009/S016 search excerpts examined. All 249 metadata and 80 wiki mappings match pinned source. No original audiovisual inspection, rights clearance, member collection or public launch. Previous CI baseline green; new material batch requires rerun. D008 preserved. Next 101–102,104,107–115; modern product work separately.

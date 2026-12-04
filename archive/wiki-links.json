@@ -180,7 +180,25 @@
         "zefrank-theshow-020",
         "zefrank-theshow-091"
       ],
-      "status": "historical_lead_not_retrieved"
+      "status": "access_attempted_not_recovered",
+      "retrieval_attempts": [
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://www.zefrank.com/thewiki/The_League_of_Awesomeness",
+          "method": "public web open; HTTPS equivalent",
+          "outcome": "URL inaccessible via web tool; no HTTP status established"
+        },
+        {
+          "date": "2026-12-04",
+          "requested_url": "https://web.archive.org/web/200608*/http://www.zefrank.com/thewiki/The_League_of_Awesomeness",
+          "method": "public Wayback listing",
+          "outcome": "URL inaccessible via web tool; archived capture availability unknown"
+        }
+      ],
+      "alternative_sources": [
+        "https://github.com/jphastings/zefrank-theshow-20years/blob/main/episodes.json",
+        "https://web.mit.edu/comm-forum/legacy/mit5/papers/Newman-MiT5.pdf"
+      ]
     },
     {
       "url": "http://www.zefrank.com/thewiki/S-s-s-something_from_the_Comments",
