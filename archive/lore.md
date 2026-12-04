@@ -111,3 +111,9 @@ D008 distinguishes inherited traditions from historical artifacts. Retain eviden
 - **Happy Week and Ray (128):** fictional League rules, remixes, viewer vacuum images and a welcoming forum invitation frame helping others as mutually joyful. See P010. Modern participation should encourage freely chosen kindness, not demand happiness or public credit.
 - **Historical limits (119,125):** ethnic stereotypes and gendered jokes are counterexamples to universal historical inclusivity. Preserve accurate accounts without treating them as revival norms.
 - **Source gap (122):** short commemorative stage-direction record does not establish song content or visual execution.
+
+## Batch 011A — the evidence of giving back
+- **Visible follow-through (175,236):** small contributions can combine into an appreciated result. The shirt project records reported delivery; Ray's interview describes receipt and gratitude. Both are corroborated reports, not directly inspected footage.
+- **Distributed work (175; S008,S040):** the Human Baton relay grew from a participant's idea, with many independent contributions, coordinators and contingencies. The fictional grant and pin ritual frame real cooperation. Avoid historical privacy risks and physical-travel reenactment.
+- **Accessible design (175):** the currency design invitation addresses a concrete accessibility problem; no submission or adoption is established. Modern use should prioritize actual beneficiary feedback, not assume a creative suggestion solved the problem.
+- **Privacy and reciprocity (236):** the source describes both appreciative recipient testimony and an invasive identification process. Preserve the former as a lesson and reject the latter as a practice. Personal spiritual and historical assertions in the interview are testimony, not League doctrine.

@@ -11,13 +11,13 @@
     "source_records": 249,
     "unique_dates": 249,
     "description_nonempty": 249,
-    "transcript_reviews": 133,
+    "transcript_reviews": 135,
     "video_reviews": 0,
     "original_script_authenticity_verified": 0,
     "script_reviews": 1,
-    "available_text_reviews": 134,
+    "available_text_reviews": 136,
     "known_partial_text_reviews": 9,
-    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–011; prior records may also have gaps."
+    "notes": "Available-text review includes fan transcript-like records and one community script-like record; not independent audiovisual review. Explicit completeness annotations cover batches 003–011 and anchor follow-up 011A; prior records may also have gaps."
   },
   "episodes": [
     {
@@ -3157,10 +3157,21 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 3928,
       "wiki_link_count": 1,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A housekeeping episode reports that a viewer who could not afford merchandise received the collectively funded and designed shirts; stage directions describe photographs, but no images have been independently inspected. It also describes the Human Baton relay's transport/lodging gaps, a fictional grant classification, camera provision and a shared jacket-button documentation ritual. A participant offers custom sketches to encourage music-video contributions for Ray. A final invitation asks for ideas to make currency distinguishable by visually impaired people in response to historical news; no submitted designs or implementation are established.",
+      "themes": "collective assistance; tangible follow-through; distributed hospitality; creative contribution; accessibility",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Design the German kid a shirt",
+        "Human Baton / Running Fool",
+        "Video for Ray",
+        "Currency accessibility design invitation",
+        "League of Awesomeness"
+      ]
     },
     {
       "id": "zefrank-theshow-176",
@@ -3889,10 +3900,20 @@
       "archive_item_status": "candidate_url_not_individually_verified",
       "source_description_html_chars": 12721,
       "wiki_link_count": 0,
-      "review_status": "indexed_not_reviewed",
+      "review_status": "transcript_reviewed",
       "video_review_status": "not_reviewed",
-      "review_note": null,
-      "themes": null
+      "review_note": "A retrospective recounts the September remix invitation, reports nearly one hundred submissions and a later collaborative video completed two weeks earlier, and describes album-cover contributions. The host reports that viewers found the recording's creator through email and telephone tracing; preserve this as a historical privacy counterexample, not a modern practice. An extended interview presents Ray's own account of humour as a response to frustration, the recording's unplanned circulation, learning, integrity, interconnection and reciprocity. Religious, historical and other factual assertions are personal testimony, not independently verified claims. The source records his receipt of CDs/DVDs and gratitude to contributors; together with S039 this supports reported delivery, not independently viewed footage, audited counts, rights or individual consent for reuse.",
+      "themes": "creative resistance; recipient voice; reciprocity; follow-through; privacy; pluralism",
+      "review_material_type": "fan_transcript_like_record",
+      "transcript_completeness": "unknown",
+      "reviewed_on": "2026-12-04",
+      "review_source_blob_sha": "667d6e0445d117e7e5e5e6501cee80af2df6cce2",
+      "review_motifs": [
+        "Remixes for Ray",
+        "Video for Ray",
+        "Sports Racer contributions",
+        "Recipient testimony"
+      ]
     },
     {
       "id": "zefrank-theshow-237",

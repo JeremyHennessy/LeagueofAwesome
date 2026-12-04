@@ -48,3 +48,5 @@ Batch 009: next 101–102,104,107–115. New ORG and collaborative fiction dossi
 Batch 010: next 116–126,128. S035 recovered full relevant article via alternate mirror; P007 continuity and P009 audience voice evidence updated. Research post-show ORG leads separately from 2006–2007 corpus. D008: build for member agency and portability, not old account recovery. Follow current STATUS.md.
 
 Batch 011 execution audit: dynamic restart is controlling. Read actual unresolved episode statuses and latest STATUS.md; current next batch 129–131,133–141, anchors 175/236 as feasible. Older numbered queues above are historical only. Commit verified subsets before optional work; product QA remains a separate queue.
+
+Batch 011A: priority anchors 175 and 236 are now reviewed; reported shirt and Ray delivery evidence advanced, P011 Human Baton initiated. Continue 129–131,133–141 from canonical data; humanbaton.com historical lead and additional source discovery remain open. Batch 011 CI passed at a4e156b; 011A CI must be observed separately.

@@ -20,3 +20,7 @@ A reunion ought to be a new collaborative project rather than a celebrity-center
 Nothing in these statements establishes that former Sports Racers in 2026 hold particular political views, are in positions of power, or consent to recruitment. Reach people through opt-in public invitations, not identity matching or scraping old handles. Do not infer the identity of a participant from a first name or location.
 
 Do not republish the farewell transcript or identifiable participant clips without appropriate rights and consent. Link to the source and cite message numbers for auditability.
+
+## Recipient and volunteer voices — 236 and S040
+The February 28, 2007 interview record includes the recording creator's account of a family conversation that became a humorous song, his reflections on learning and reciprocity, and thanks for the creative work received. These are his stated views, not facts about religion, psychology or ancient history verified by the Council. Preserve the recipient's perspective rather than treating the gesture's value as self-evident; do not republish identifiable audio or personal details.
+The January 9, 2007 Willamette Week article (S040) includes participant accounts of volunteering, coordination and shared purpose during Human Baton. These are situated reports, not a census. The project needed practical recovery when arrangements fell through; creative participation does not eliminate the need for safety and logistics.

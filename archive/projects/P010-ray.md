@@ -4,13 +4,15 @@ Status: historical project dossier in progress; related but distinct phases, no 
 
 ## Evidence and chronology
 - 2006-09-19, episode 128 (S001): during Happy Week, the host describes a circulating personal recording and reports that Fabulosos and a viewer made remixes. He expresses a wish to find the recording's creator and give the music to him. Transcript stage directions describe viewer-created vacuum cleaner images over audio. No audio or visual artifact independently inspected. This is an early observed anchor, not proof of the first remix.
+- 2006-11-29, episode 175: a participant offers a custom sketch to people who submit video, and the host states his intention to deliver the video and remixes in person. This is a historical participation incentive, not a requirement for modern contributors.
 - Episode 208: separate later video contribution invitation, multiple contribution routes, stated February 7 deadline (previous reviewed note).
 - Episode 225: retrospective project references (previous reviewed note).
-- Episode 242: host reports completion of the Ray story (previous reviewed note); delivery not established by this record alone.
-- S039: public excerpt of proceedings text describes a delivery in person and gives February 28, 2007. The corresponding indexed episode is 236, currently awaiting full available-text review. Source numbering differs from our identifier scheme. Bibliographic edition and independent artifact verification remain open.
+- 2007-02-28, episode 236: the host reports almost 100 remix submissions, later collaborative video completion and album-cover contributions. The source records an extended interview and describes the recipient holding CDs/DVDs and thanking contributors. His own testimony gives the project a human outcome beyond the host's interpretation. Counts, footage and rights are not independently established.
+- Episode 242: host reports completion of the Ray story (previous reviewed note).
+- S039: public proceedings excerpt corroborates the reported February 28 delivery; source numbering differs from our identifiers. Bibliographic edition and full paper verification remain open.
 
 ## Mechanics and outcome
-Distributed creative responses to a personal expression of care, followed by a later video collaboration. The surviving text supports reported contributions and an intention to deliver; the scholarly excerpt is evidence of a reported delivery, not our direct observation. Original remix inventory, creative credits, actual recipient consent, footage, full video project rules and final delivery remain to be checked. Do not trace private identities or contact the family.
+Distributed creative responses to a personal expression of care, followed by a later video collaboration. The surviving text now supports reported contributions, delivery and recipient gratitude, corroborated by the scholarly excerpt; not direct observation. Original remix inventory, creative credits, permission for reuse, footage and full project rules remain to be checked. Episode 236 also reports email and telephone tracing of the recording's creator; even with the described appreciative outcome, this is a privacy counterexample. Never trace private identities or contact the family.
 
 ## Modern lesson (D008)
 A participant may choose to make another person's day easier or brighter through a small, consented creative contribution. Let beneficiaries decide whether help or public recognition is welcome. Do not reproduce this recording, search for the individual, relaunch the historical project or presume rights. This informs M001 rather than adding a reenactment to the backlog.

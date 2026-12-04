@@ -7,17 +7,17 @@ Initial commit: 4f8bd07225c2c857f6e71689b0e64f2a9a112cd7. First archive checkpoi
 | Source episode records fetched and indexed | 249 |
 | Unique dates | 249 |
 | Nonempty transcript-like description fields | 249 |
-| Individual transcript-like record reviews | 133 |
+| Individual transcript-like record reviews | 135 |
 | Individual community script-like record reviews | 1 |
-| Total available-text reviews | 134 |
-| Remaining indexed records awaiting available-text review | 115 |
+| Total available-text reviews | 136 |
+| Remaining indexed records awaiting available-text review | 113 |
 | Videos individually reviewed | 0 |
 | Original manuscript authenticity independently verified | 0 |
 | Historical wiki URL strings extracted | 80 |
 | Wiki URLs with documented retrieval attempt | 8 |
 | Wiki pages individually recovered | 0 |
-| Project/culture register entries | 45 |
-| Project dossiers initiated / complete | 10 / 0 |
+| Project/culture register entries | 47 |
+| Project dossiers initiated / complete | 11 / 0 |
 | Public membership or website deployments | 0 |
 
 The source blob SHA is 667d6e0445d117e7e5e5e6501cee80af2df6cce2. Full source was parsed; its transcript text is not copied to the public repository. Archive item links are mechanically derived identifiers, not independently verified URLs. The initial review notes describe transcripts, not video observation.
@@ -94,3 +94,6 @@ Parent 651b696b7be98ec6359cf24166b04554751f37e4. Added optional user-initiated U
 
 ## Batch 011 and execution audit — 2026-12-04
 Parent d01212d1c28a778ac63f177cd71800e318a939cf. Read full available S001 records 116–126,128 (12 additions). 133 transcript-like + 1 script-like = 134/249 (53.8%), 115 awaiting; all 122 previous reviews preserved unchanged. 122 is a short stage-direction record with missing song/performance details, bringing explicit partial annotations to nine (not exhaustive). P010 Ray dossier initiated; early remix anchor 128 distinguished from later video; 45 register entries and ten incomplete dossiers. S038 Happy Week direct and Wayback listing attempts inaccessible; 8/80 leads attempted, 0 recovered. S039 scholarly excerpt reports delivery but full paper and 236 not yet reviewed. All 249 source IDs/dates/description lengths and 80 wiki mappings matched pinned SHA; prior notes preserved; direct structural count checks passed. Existing CI 14-group baseline recorded above, this new commit needs CI rerun. No application code, approved visual baseline, public launch, member processing or external outreach changed. Updated AGENTS/master/continuation guidance to use current unresolved records instead of stale hardcoded queues; require a coherent verified subset checkpoint before optional work. Modern doctrine adds an evidence-linked practical kindness and usable accountability design principle, not a launched mission. Next archive: 129–131,133–141; priority anchors 175 (shirt outcome lead),236 (Ray delivery lead) as feasible. Next product: visual/accessibility QA of tested prototype before expansion; no deployment authorized. See current main for containing checkpoint.
+
+## Batch 011A — targeted outcome evidence and prior checkpoint CI, 2026-12-04
+Parent a4e156b97095ec5e7ec0b15cce1331e2d8d0b16f. GitHub Actions run 47379272746 completed successfully for that exact batch 011 commit (https://github.com/JeremyHennessy/LeagueofAwesome/actions/runs/47379272746); this follow-up commit requires its own CI. Read full available S001 records 175 and 236; 135 transcript-like + 1 script-like = 136/249 (54.6%), 113 awaiting. All 134 prior reviews preserved; nine known partial annotations unchanged. P004 and P010 advanced from intended/unverified delivery to corroborated reported delivery; 175 describes recipient photographs, 236 describes receipt and thanks, with S039 excerpt corroboration. P011 Human Baton initiated; contemporary S040 full article and S008 article body inspected, both support return-trip completion. Added currency accessibility invitation and office-supply photo lead, now 47 entries and 11 incomplete dossiers. All 249 metadata and 80 link mappings rechecked against pinned source. No audio/video, original photographs, financial records or individual consent for reuse established. No new application code or live deployment. Next chronological archive 129–131,133–141; recover public humanbaton.com lead and remaining project/creator sources as feasible. Product visual/accessibility QA remains separate.

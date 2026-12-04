@@ -6,21 +6,21 @@ Baseline audited 2026-12-04 against 7dc0c9d60808a97464024b29917d3fb2e4abbbea. St
 | W01.1 | Ingest initial source metadata | COMPLETE | 249 IDs, 249 dates, 80 exact wiki URLs match S001 | Recheck on source change; do not confuse with full review |
 | W01.2 | Reconcile census and additional versions | IN_PROGRESS | 249 vs 248; March 13 candidate | Verify creator/archive listing, document residual disagreement |
 | W01.3 | Identify original manuscripts, videos and rights | OPEN | 0 independently authenticated manuscripts | Source-specific status, gaps, provenance and rights |
-| W02.1 | Review all available episode texts | IN_PROGRESS | 134/249 available texts reviewed (133 transcript-like + 1 script-like); 115 awaiting | Next 129–131,133–141 and anchors 175/236 as feasible; all remaining dispositions |
+| W02.1 | Review all available episode texts | IN_PROGRESS | 136/249 available texts reviewed (135 transcript-like + 1 script-like); 113 awaiting | Next 129–131,133–141; anchors 175/236 reviewed; all remaining dispositions |
 | W02.2 | Independent audiovisual review | OPEN | 0/249 | Access and actual video observation, report partial/unavailable |
-| W02.3 | Audit review fidelity and completeness | OPEN | 119 recent reviews include material type/completeness; 019,035,036,054,056,067,070,090,122 flagged partial; earlier records need annotations | Add source and completeness fields without deleting notes |
-| W03.1 | Enumerate/classify/deduplicate projects | IN_PROGRESS | 45 entries, including non-project motifs and post-show leads | Full transcript and public source sweeps, stable IDs |
+| W02.3 | Audit review fidelity and completeness | OPEN | 121 recent reviews include material type/completeness; 019,035,036,054,056,067,070,090,122 flagged partial; earlier records need annotations | Add source and completeness fields without deleting notes |
+| W03.1 | Enumerate/classify/deduplicate projects | IN_PROGRESS | 47 entries, including non-project motifs and post-show leads | Full transcript and public source sweeps, stable IDs |
 | W03.2 | Recover historical wiki/public community sources | OPEN | 80 exact URL leads, 8 attempted, 0 recovered | Document every disposition; privacy exclusions allowed |
-| W03.3 | Full project dossiers and artifacts | OPEN | 10 in-progress dossiers P001–P010; 0 complete | Document mechanics, dates, results, rights and limitations |
-| W03.4 | Search beyond explicit wiki links | OPEN | S035–S036 ORG accounts; S039 scholarly excerpt supplies shirt and Ray outcome leads; event/successor leads recorded | Record source-class sweeps and bounded saturation |
+| W03.3 | Full project dossiers and artifacts | OPEN | 11 in-progress dossiers P001–P011; 0 complete | Document mechanics, dates, results, rights and limitations |
+| W03.4 | Search beyond explicit wiki links | OPEN | S035–S036 ORG accounts; 175/236 corroborate S039 reported outcomes; S008/S040 support Human Baton completion; historical artifact gaps remain | Record source-class sweeps and bounded saturation |
 | W04.1 | Evidence-linked historical lore | IN_PROGRESS | archive/lore.md expanded with April/June rituals; 245 farewell analysis; S009 | First appearances, glossary, timeline and contradictions |
 | W04.2 | Whole-corpus cultural synthesis | OPEN | Provisional themes; selective testimony | Codebook, counterexamples, source-linked conclusions |
 | W05.1 | Define provisional Head Council | COMPLETE | council/CHARTER.md and operating handbook | Role documented as fictional/AI-assisted, accountable to humans |
 | W05.2 | Human-reviewed charter and governance | PROPOSED | Provisional charter and draft contributor compact; not ratified | Human review, concrete moderation/appeals and conflict policies |
 | W05.3 | Dispatches, decision and correction records | IN_PROGRESS | Charter dispatch and initial DECISIONS.md | Maintain evidence and separate historical/new lore |
-| W06.1 | Repeatable repository validation | COMPLETE | Standalone validator and 14 browser groups passed in run 47377633700 for batch 010 and increment 005 | Prior baseline verified; batch 011 direct checks passed, new CI not yet observed; historical authenticity separate |
+| W06.1 | Repeatable repository validation | COMPLETE | Standalone validator and 14 browser groups passed in run 47377633700 for batch 010 and increment 005 | Batch 011 CI passed (47379272746, a4e156b); batch 011A direct checks passed, new CI not yet observed; historical authenticity separate |
 | W06.2 | Provenance/retrieval record | IN_PROGRESS | SOURCE_REGISTER.md expanded with retrieved and unavailable sources | Record actual dates/outcomes, rights, version and source quality |
-| W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 10 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
+| W06.3 | Canonical schema, crosslinks and export | OPEN | v1 JSON index plus script-review status; Markdown register and 11 stable-ID dossiers | Compatible schema extension, reproducible counts, migration test |
 | W07.1 | Website information architecture and design | IN_PROGRESS | D008 modern-first prototype; 14 browser groups passed including local draft exports; full visual review not performed | Complete visual/accessibility QA and owner review |
 | W07.2 | Searchable archive and project atlas | IN_PROGRESS | Actual canonical search/filter/pagination/project flows passed Chromium checks in run 47377633700 | Full product completion, accessibility/visual review and release authorization remain separate |
 | W07.3 | Live deployment and accessibility QA | PROPOSED | 0 deployments | Authorization, real browser/device tests, rollback checkpoint |
