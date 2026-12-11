@@ -150,3 +150,10 @@ S001 pinned blob refetched and all 249 identifier/date/length comparisons matche
 | S073 | [Brain Crack, Explicit Version, YouTube listing](https://www.youtube.com/watch?v=0sHCQWjTrJ8) | Listing retrieved 2026-12-04; May 8, 2012 upload, 2006-07-11 in title | Candidate media version for episode 080. Actual video and duration unreviewed. |
 | S074 | [Brain Crack, PG version, YouTube listing](https://www.youtube.com/watch?v=rDHb3vC9OmE) | Listing retrieved 2026-12-04; May 8, 2012 upload, 2006-07-11 in title | Distinct candidate edited version of episode 080; don't assume identical content or verified rights. Actual video unreviewed. |
 | S075 | [IDFA, A Show](https://www.idfa.nl/en/film/3a67a424-57e0-48a2-bdce-b1b226a2f928/a-show/) | 2012 festival programme excerpt examined 2026-12-04 | Separately labelled later project; describes continued short-form audience collaboration. Not original show footage. |
+
+## Earth Sandwich corroboration — 2026-12-11
+
+| ID | Source | Status | Scope / limitations |
+|---|---|---|---|
+| S076 | [Robert Krulwich, NPR (KSFR station copy)](https://www.ksfr.org/npr-news/2006-06-17/dig-a-hole-to-china-try-a-sandwich-instead) and [Ideastream station copy](https://www.ideastream.org/news/npr-news/2006-06-17/dig-a-hole-to-china-try-a-sandwich-instead) | Full contemporary article read, published June 17, 2006; audio not reviewed | Same syndicated article in both copies. Corroborates contemporary reporting of the Spain–New Zealand pairing, not a measured placement date, precise location, simultaneity, priority or media rights. |
+| S077 | [Earth Sandwich, Vimeo listing 107841](https://vimeo.com/107841) | Public listing and Scourist pointer checked; direct and archive target opens unsuccessful; playback unverified | The outgoing URL contains 2006/06/09; no article date, upload date, footage identity, provenance or rights established. Lead only. |
